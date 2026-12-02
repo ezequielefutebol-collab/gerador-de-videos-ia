@@ -1,0 +1,103 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .stage { position:absolute; left:0; top:0; width:1080px; height:1330px;
+      -webkit-box-reflect: below 0px linear-gradient(to bottom, rgba(0,0,0,0) 66%, rgba(255,255,255,0.30) 100%); }
+    .pool { position:absolute; width:420px; height:90px; margin-left:-210px; margin-top:-45px;
+      background: radial-gradient(ellipse at 50% 50%, rgba(242,181,60,0.34) 0%, rgba(242,181,60,0.12) 40%, rgba(242,181,60,0) 70%); }
+    .pill-anchor { position:absolute; width:640px; margin-left:-320px; display:flex; justify-content:center; }
+    .pill { display:inline-block; position:relative; white-space:nowrap; border-radius:999px; transform-origin:50% 100%; }
+    .pill.gold { background:#F2B53C; color:#0B0B0C; font:400 36px/1 "Archivo Black", sans-serif; padding:16px 30px 14px; letter-spacing:0.01em;
+      box-shadow: 0 0 34px rgba(242,181,60,0.28); }
+    .pill.line { background:rgba(10,10,11,0.85); color:#F4F4F2; border:2px solid #E8E8E6; font:700 30px/1 "Inter", sans-serif; padding:12px 22px; letter-spacing:0.08em; }
+    .pill.neg { background:rgba(10,10,11,0.85); color:#E5484D; border:2px solid #E5484D; font:700 28px/1 "Inter", sans-serif; padding:12px 22px; letter-spacing:0.08em; }
+    .pill.tail::after { content:""; position:absolute; left:50%; bottom:-9px; width:18px; height:18px; margin-left:-9px;
+      background:inherit; border-right:inherit; border-bottom:inherit; transform:rotate(45deg); }
+    .obj { position:absolute; border:4px solid #EDEDEB; border-radius:10px; }
+    .coin { position:absolute; width:56px; height:18px; margin-left:-28px; border-radius:50%;
+      background:#F2B53C; border:2px solid #8E5F0A; border-top-color:#FFE19A; }
+
+    .fig { position:absolute; width:0; height:0; transform-origin:0 0; --c:#F4F4F2; --b:#D8D8D4; }
+    .fig.other { --c:#7C7C80; --b:#5E5E62; }
+    .fig.far { --c:#5C5C60; --b:#47474B; }
+    .fig.hero { filter: drop-shadow(0 0 14px rgba(255,255,255,0.32)); }
+    .fig .limb { position:absolute; border-radius:999px; background:var(--c); }
+    .fig .back, .fig .back .limb { background:var(--b); }
+    .fig .thigh { width:28px; height:104px; transform-origin:50% 14px; }
+    .fig .thigh2 { width:28px; height:122px; transform-origin:50% 14px; }
+    .fig .arm { width:26px; height:86px; transform-origin:50% 13px; }
+    .fig .arm2 { width:26px; height:84px; transform-origin:50% 13px; }
+    .fig .torso { position:absolute; left:-23px; top:-136px; width:46px; height:150px; border-radius:23px; background:var(--c); }
+    .fig .head { position:absolute; left:-32px; top:-214px; width:64px; height:64px; border-radius:50%; background:var(--c); }
+
+    .bag { position:absolute; width:50px; height:56px; border:4px solid #9C9CA0; border-radius:6px 6px 10px 10px; background:rgba(10,10,11,0.6); }
+    .bag::before { content:""; position:absolute; left:10px; top:-18px; width:22px; height:16px; border:4px solid #9C9CA0; border-bottom:0; border-radius:12px 12px 0 0; }
+    .note { position:absolute; width:58px; height:30px; border:3px solid #A8A8AC; border-radius:5px; font:700 15px/24px "Inter", sans-serif; color:#A8A8AC; text-align:center; }
+    #s3-jar { left:770px; top:1180px; width:120px; height:150px; border-radius:14px 14px 30px 30px; }
+    #s3-lid { left:782px; top:1160px; width:96px; height:18px; border-radius:6px; }
+
+  </style>
+  <div id="root" data-composition-id="gasto" data-width="1080" data-height="1920">
+    <div class="stage" id="s3-stage">
+      <div class="fig other" id="s3-o1" data-layout-ignore style="left:170px;top:1184.4px"><div class="limb thigh back" id="s3-o1-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s3-o1-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s3-o1-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s3-o1-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s3-o1-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s3-o1-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s3-o1-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s3-o1-rf" style="left:0;top:60px"><div class="bag" style="left:-12px;top:70px"></div></div></div></div>
+      <div class="fig other" id="s3-o2" data-layout-ignore style="left:300px;top:1173.5px"><div class="limb thigh back" id="s3-o2-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s3-o2-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s3-o2-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s3-o2-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s3-o2-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s3-o2-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s3-o2-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s3-o2-rf" style="left:0;top:60px"><div class="bag" style="left:-12px;top:70px"></div></div></div></div>
+      <div class="fig other" id="s3-o3" data-layout-ignore style="left:430px;top:1184.4px"><div class="limb thigh back" id="s3-o3-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s3-o3-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s3-o3-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s3-o3-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s3-o3-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s3-o3-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s3-o3-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s3-o3-rf" style="left:0;top:60px"><div class="bag" style="left:-12px;top:70px"></div></div></div></div>
+      <div class="note" id="s3-n0" data-layout-ignore style="left:150px;top:1140px">R$</div><div class="note" id="s3-n1" data-layout-ignore style="left:270px;top:1130px">R$</div><div class="note" id="s3-n2" data-layout-ignore style="left:390px;top:1150px">R$</div><div class="note" id="s3-n3" data-layout-ignore style="left:200px;top:1120px">R$</div><div class="note" id="s3-n4" data-layout-ignore style="left:330px;top:1110px">R$</div><div class="note" id="s3-n5" data-layout-ignore style="left:430px;top:1130px">R$</div><div class="note" id="s3-n6" data-layout-ignore style="left:240px;top:1150px">R$</div><div class="note" id="s3-n7" data-layout-ignore style="left:360px;top:1140px">R$</div>
+      <div class="pool" style="left:650px;top:1330px"></div>
+      <div class="fig hero" id="s3-h" data-layout-ignore style="left:650px;top:1166.2px"><div class="limb thigh back" id="s3-h-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s3-h-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s3-h-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s3-h-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s3-h-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s3-h-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s3-h-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s3-h-rf" style="left:0;top:60px"></div></div></div>
+      <div class="obj" id="s3-jar"></div><div class="obj" id="s3-lid"></div>
+      <div class="coin" id="s3-coin" style="left:830px;top:1090px"></div>
+      <div class="pill-anchor" style="left:300px;top:900px"><div class="pill neg" id="s3-pf">FIM DE SEMANA</div></div>
+      <div class="pill-anchor" style="left:650px;top:872px"><div class="pill gold tail" id="s3-pr">R$ 500</div></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const POSES = {"stand": {"lt": 3, "ls": -2, "rt": -3, "rs": 2, "la": 7, "lf": -3, "ra": -7, "rf": 3}, "akimbo": {"lt": 6, "ls": -3, "rt": -6, "rs": 3, "la": 42, "lf": -100, "ra": -42, "rf": 100}, "victory": {"lt": 7, "ls": -3, "rt": -7, "rs": 3, "la": 150, "lf": 14, "ra": -150, "rf": -14}, "point": {"lt": 3, "ls": -2, "rt": -3, "rs": 2, "la": 7, "lf": -3, "ra": -96, "rf": -6}, "reach": {"lt": 3, "ls": -2, "rt": -3, "rs": 2, "la": 7, "lf": -3, "ra": -58, "rf": -24}, "carry": {"lt": 3, "ls": -2, "rt": -3, "rs": 2, "la": 14, "lf": -6, "ra": -16, "rf": 8}, "run1": {"lt": 34, "ls": 6, "rt": -30, "rs": 34, "la": -38, "lf": -30, "ra": 40, "rf": 30}, "run2": {"lt": -30, "ls": 34, "rt": 34, "rs": 6, "la": 40, "lf": 30, "ra": -38, "rf": -30}, "crouch": {"lt": 24, "ls": -44, "rt": -24, "rs": 44, "la": 24, "lf": -10, "ra": -24, "rf": 10}, "fallen": {"lt": 10, "ls": -6, "rt": -14, "rs": 8, "la": -150, "lf": 10, "ra": 150, "rf": -10}};
+      function pose(id, name, t, d, ease) {
+        const p = POSES[name];
+        for (const k in p) {
+          if (!d) tl.set("#" + id + "-" + k, { rotation: p[k] }, t);
+          else tl.to("#" + id + "-" + k, { rotation: p[k], duration: d, ease: ease || "power3.out" }, t);
+        }
+      }
+      function pop(sel, t) {
+        tl.fromTo(sel, { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.6)" }, t);
+      }
+      function enter(sel) {
+        tl.fromTo(sel, { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, ease: "power2.out" }, 0);
+      }
+
+      enter("#s3-stage");
+      ["#s3-o1", "#s3-o2", "#s3-o3"].forEach((s, i) => tl.set(s, { scale: [0.8, 0.86, 0.8][i] }, 0));
+      tl.set("#s3-h", { scale: 0.9 }, 0);
+      ["s3-o1", "s3-o2", "s3-o3"].forEach(id => pose(id, "carry", 0, 0));
+      pose("s3-h", "stand", 0, 0);
+      tl.set(".note", { opacity: 0 }, 0);
+      tl.fromTo("#s3-n0", { opacity: 0, x: 0, y: 0, rotation: 0 }, { opacity: 1, x: -30, y: -60, rotation: -20, duration: 0.25, ease: "power2.out", immediateRender: false }, 1.040);
+      tl.to("#s3-n0", { opacity: 0, x: -120, y: -420, rotation: -60, duration: 1.1, ease: "power1.in" }, 1.290);
+      tl.fromTo("#s3-n1", { opacity: 0, x: 0, y: 0, rotation: 0 }, { opacity: 1, x: -48, y: -60, rotation: -11, duration: 0.25, ease: "power2.out", immediateRender: false }, 1.200);
+      tl.to("#s3-n1", { opacity: 0, x: -190, y: -480, rotation: -39, duration: 1.1, ease: "power1.in" }, 1.450);
+      tl.fromTo("#s3-n2", { opacity: 0, x: 0, y: 0, rotation: 0 }, { opacity: 1, x: -65, y: -60, rotation: -2, duration: 0.25, ease: "power2.out", immediateRender: false }, 1.360);
+      tl.to("#s3-n2", { opacity: 0, x: -260, y: -540, rotation: -18, duration: 1.1, ease: "power1.in" }, 1.610);
+      tl.fromTo("#s3-n3", { opacity: 0, x: 0, y: 0, rotation: 0 }, { opacity: 1, x: -30, y: -60, rotation: 7, duration: 0.25, ease: "power2.out", immediateRender: false }, 1.520);
+      tl.to("#s3-n3", { opacity: 0, x: -120, y: -600, rotation: 3, duration: 1.1, ease: "power1.in" }, 1.770);
+      tl.fromTo("#s3-n4", { opacity: 0, x: 0, y: 0, rotation: 0 }, { opacity: 1, x: -48, y: -60, rotation: 16, duration: 0.25, ease: "power2.out", immediateRender: false }, 1.680);
+      tl.to("#s3-n4", { opacity: 0, x: -190, y: -420, rotation: 24, duration: 1.1, ease: "power1.in" }, 1.930);
+      tl.fromTo("#s3-n5", { opacity: 0, x: 0, y: 0, rotation: 0 }, { opacity: 1, x: -65, y: -60, rotation: 25, duration: 0.25, ease: "power2.out", immediateRender: false }, 1.840);
+      tl.to("#s3-n5", { opacity: 0, x: -260, y: -480, rotation: 45, duration: 1.1, ease: "power1.in" }, 2.090);
+      tl.fromTo("#s3-n6", { opacity: 0, x: 0, y: 0, rotation: 0 }, { opacity: 1, x: -30, y: -60, rotation: 34, duration: 0.25, ease: "power2.out", immediateRender: false }, 2.000);
+      tl.to("#s3-n6", { opacity: 0, x: -120, y: -540, rotation: 66, duration: 1.1, ease: "power1.in" }, 2.250);
+      tl.fromTo("#s3-n7", { opacity: 0, x: 0, y: 0, rotation: 0 }, { opacity: 1, x: -48, y: -60, rotation: 43, duration: 0.25, ease: "power2.out", immediateRender: false }, 2.160);
+      tl.to("#s3-n7", { opacity: 0, x: -190, y: -600, rotation: 87, duration: 1.1, ease: "power1.in" }, 2.410);
+      pop("#s3-pf", 1.947);
+      pose("s3-h", "reach", 3.0, 0.3);
+      tl.fromTo("#s3-coin", { opacity: 0, y: 0 }, { opacity: 1, duration: 0.1, immediateRender: true }, 3.44);
+      tl.to("#s3-coin", { y: 210, duration: 0.35, ease: "power2.in" }, 3.54);
+      pop("#s3-pr", 3.84);
+      pose("s3-h", "stand", 4.4, 0.35);
+      window.__timelines["gasto"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,82 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .stage { position:absolute; left:0; top:0; width:1080px; height:1330px;
+      -webkit-box-reflect: below 0px linear-gradient(to bottom, rgba(0,0,0,0) 66%, rgba(255,255,255,0.30) 100%); }
+    .pool { position:absolute; width:420px; height:90px; margin-left:-210px; margin-top:-45px;
+      background: radial-gradient(ellipse at 50% 50%, rgba(242,181,60,0.34) 0%, rgba(242,181,60,0.12) 40%, rgba(242,181,60,0) 70%); }
+    .pill-anchor { position:absolute; width:640px; margin-left:-320px; display:flex; justify-content:center; }
+    .pill { display:inline-block; position:relative; white-space:nowrap; border-radius:999px; transform-origin:50% 100%; }
+    .pill.gold { background:#F2B53C; color:#0B0B0C; font:400 36px/1 "Archivo Black", sans-serif; padding:16px 30px 14px; letter-spacing:0.01em;
+      box-shadow: 0 0 34px rgba(242,181,60,0.28); }
+    .pill.line { background:rgba(10,10,11,0.85); color:#F4F4F2; border:2px solid #E8E8E6; font:700 30px/1 "Inter", sans-serif; padding:12px 22px; letter-spacing:0.08em; }
+    .pill.neg { background:rgba(10,10,11,0.85); color:#E5484D; border:2px solid #E5484D; font:700 28px/1 "Inter", sans-serif; padding:12px 22px; letter-spacing:0.08em; }
+    .pill.tail::after { content:""; position:absolute; left:50%; bottom:-9px; width:18px; height:18px; margin-left:-9px;
+      background:inherit; border-right:inherit; border-bottom:inherit; transform:rotate(45deg); }
+    .obj { position:absolute; border:4px solid #EDEDEB; border-radius:10px; }
+    .coin { position:absolute; width:56px; height:18px; margin-left:-28px; border-radius:50%;
+      background:#F2B53C; border:2px solid #8E5F0A; border-top-color:#FFE19A; }
+
+    .fig { position:absolute; width:0; height:0; transform-origin:0 0; --c:#F4F4F2; --b:#D8D8D4; }
+    .fig.other { --c:#7C7C80; --b:#5E5E62; }
+    .fig.far { --c:#5C5C60; --b:#47474B; }
+    .fig.hero { filter: drop-shadow(0 0 14px rgba(255,255,255,0.32)); }
+    .fig .limb { position:absolute; border-radius:999px; background:var(--c); }
+    .fig .back, .fig .back .limb { background:var(--b); }
+    .fig .thigh { width:28px; height:104px; transform-origin:50% 14px; }
+    .fig .thigh2 { width:28px; height:122px; transform-origin:50% 14px; }
+    .fig .arm { width:26px; height:86px; transform-origin:50% 13px; }
+    .fig .arm2 { width:26px; height:84px; transform-origin:50% 13px; }
+    .fig .torso { position:absolute; left:-23px; top:-136px; width:46px; height:150px; border-radius:23px; background:var(--c); }
+    .fig .head { position:absolute; left:-32px; top:-214px; width:64px; height:64px; border-radius:50%; background:var(--c); }
+
+    #s6-cal { position:absolute; left:612px; top:592px; width:270px; height:258px; border:4px solid #EDEDEB; border-radius:14px; }
+    #s6-cal::before { content:""; position:absolute; left:0; right:0; top:30px; border-top:3px solid #EDEDEB; }
+    .cell { position:absolute; width:32px; height:32px; border-radius:7px; border:2px solid #5A5A5E; }
+    .tick { position:absolute; inset:-2px; border-radius:7px; background:#F2B53C; opacity:0; }
+    .tick::after { content:""; position:absolute; left:11px; top:5px; width:7px; height:14px; border:solid #0B0B0C; border-width:0 4px 4px 0; transform:rotate(45deg); }
+
+  </style>
+  <div id="root" data-composition-id="sorte" data-width="1080" data-height="1920">
+    <div class="stage" id="s6-stage">
+      <div class="fig other" id="s6-o1" data-layout-ignore style="left:170px;top:1180.8px"><div class="limb thigh back" id="s6-o1-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s6-o1-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s6-o1-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s6-o1-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s6-o1-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s6-o1-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s6-o1-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s6-o1-rf" style="left:0;top:60px"></div></div></div>
+      <div class="fig other" id="s6-o2" data-layout-ignore style="left:290px;top:1173.5px"><div class="limb thigh back" id="s6-o2-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s6-o2-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s6-o2-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s6-o2-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s6-o2-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s6-o2-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s6-o2-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s6-o2-rf" style="left:0;top:60px"></div></div></div>
+      <div class="fig other" id="s6-o3" data-layout-ignore style="left:410px;top:1180.8px"><div class="limb thigh back" id="s6-o3-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s6-o3-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s6-o3-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s6-o3-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s6-o3-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s6-o3-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s6-o3-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s6-o3-rf" style="left:0;top:60px"></div></div></div>
+      <div class="pool" style="left:745px;top:1330px"></div>
+      <div class="fig hero" id="s6-h" data-layout-ignore style="left:745px;top:1148.0px"><div class="limb thigh back" id="s6-h-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s6-h-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s6-h-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s6-h-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s6-h-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s6-h-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s6-h-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s6-h-rf" style="left:0;top:60px"></div></div></div>
+      <div id="s6-cal"><div class="cell" id="s6-c0" style="left:14px;top:46px"><div class="tick"></div></div><div class="cell" id="s6-c1" style="left:54px;top:46px"><div class="tick"></div></div><div class="cell" id="s6-c2" style="left:94px;top:46px"><div class="tick"></div></div><div class="cell" id="s6-c3" style="left:134px;top:46px"><div class="tick"></div></div><div class="cell" id="s6-c4" style="left:174px;top:46px"><div class="tick"></div></div><div class="cell" id="s6-c5" style="left:214px;top:46px"><div class="tick"></div></div><div class="cell" id="s6-c6" style="left:14px;top:86px"><div class="tick"></div></div><div class="cell" id="s6-c7" style="left:54px;top:86px"><div class="tick"></div></div><div class="cell" id="s6-c8" style="left:94px;top:86px"><div class="tick"></div></div><div class="cell" id="s6-c9" style="left:134px;top:86px"><div class="tick"></div></div><div class="cell" id="s6-c10" style="left:174px;top:86px"><div class="tick"></div></div><div class="cell" id="s6-c11" style="left:214px;top:86px"><div class="tick"></div></div><div class="cell" id="s6-c12" style="left:14px;top:126px"><div class="tick"></div></div><div class="cell" id="s6-c13" style="left:54px;top:126px"><div class="tick"></div></div><div class="cell" id="s6-c14" style="left:94px;top:126px"><div class="tick"></div></div><div class="cell" id="s6-c15" style="left:134px;top:126px"><div class="tick"></div></div><div class="cell" id="s6-c16" style="left:174px;top:126px"><div class="tick"></div></div><div class="cell" id="s6-c17" style="left:214px;top:126px"><div class="tick"></div></div><div class="cell" id="s6-c18" style="left:14px;top:166px"><div class="tick"></div></div><div class="cell" id="s6-c19" style="left:54px;top:166px"><div class="tick"></div></div><div class="cell" id="s6-c20" style="left:94px;top:166px"><div class="tick"></div></div><div class="cell" id="s6-c21" style="left:134px;top:166px"><div class="tick"></div></div><div class="cell" id="s6-c22" style="left:174px;top:166px"><div class="tick"></div></div><div class="cell" id="s6-c23" style="left:214px;top:166px"><div class="tick"></div></div><div class="cell" id="s6-c24" style="left:14px;top:206px"><div class="tick"></div></div><div class="cell" id="s6-c25" style="left:54px;top:206px"><div class="tick"></div></div><div class="cell" id="s6-c26" style="left:94px;top:206px"><div class="tick"></div></div><div class="cell" id="s6-c27" style="left:134px;top:206px"><div class="tick"></div></div><div class="cell" id="s6-c28" style="left:174px;top:206px"><div class="tick"></div></div><div class="cell" id="s6-c29" style="left:214px;top:206px"><div class="tick"></div></div></div>
+      <div class="pill-anchor" style="left:290px;top:905px"><div class="pill neg" id="s6-ps">SORTE?</div></div>
+      <div class="pill-anchor" style="left:745px;top:862px"><div class="pill gold tail" id="s6-pr">ROTINA</div></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const POSES = {"stand": {"lt": 3, "ls": -2, "rt": -3, "rs": 2, "la": 7, "lf": -3, "ra": -7, "rf": 3}, "akimbo": {"lt": 6, "ls": -3, "rt": -6, "rs": 3, "la": 42, "lf": -100, "ra": -42, "rf": 100}, "victory": {"lt": 7, "ls": -3, "rt": -7, "rs": 3, "la": 150, "lf": 14, "ra": -150, "rf": -14}, "point": {"lt": 3, "ls": -2, "rt": -3, "rs": 2, "la": 7, "lf": -3, "ra": -96, "rf": -6}, "reach": {"lt": 3, "ls": -2, "rt": -3, "rs": 2, "la": 7, "lf": -3, "ra": -58, "rf": -24}, "carry": {"lt": 3, "ls": -2, "rt": -3, "rs": 2, "la": 14, "lf": -6, "ra": -16, "rf": 8}, "run1": {"lt": 34, "ls": 6, "rt": -30, "rs": 34, "la": -38, "lf": -30, "ra": 40, "rf": 30}, "run2": {"lt": -30, "ls": 34, "rt": 34, "rs": 6, "la": 40, "lf": 30, "ra": -38, "rf": -30}, "crouch": {"lt": 24, "ls": -44, "rt": -24, "rs": 44, "la": 24, "lf": -10, "ra": -24, "rf": 10}, "fallen": {"lt": 10, "ls": -6, "rt": -14, "rs": 8, "la": -150, "lf": 10, "ra": 150, "rf": -10}};
+      function pose(id, name, t, d, ease) {
+        const p = POSES[name];
+        for (const k in p) {
+          if (!d) tl.set("#" + id + "-" + k, { rotation: p[k] }, t);
+          else tl.to("#" + id + "-" + k, { rotation: p[k], duration: d, ease: ease || "power3.out" }, t);
+        }
+      }
+      function pop(sel, t) {
+        tl.fromTo(sel, { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.6)" }, t);
+      }
+      function enter(sel) {
+        tl.fromTo(sel, { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, ease: "power2.out" }, 0);
+      }
+
+      enter("#s6-stage");
+      ["#s6-o1", "#s6-o2", "#s6-o3"].forEach((s, i) => tl.set(s, { scale: [0.82, 0.86, 0.82][i] }, 0));
+      tl.set("#s6-h", { scale: 1.0 }, 0);
+      ["s6-o1", "s6-o2", "s6-o3", "s6-h"].forEach(id => pose(id, "stand", 0, 0));
+      ["s6-o1", "s6-o2", "s6-o3"].forEach((id, i) => pose(id, "point", 0.24 + i * 0.08, 0.3));
+      pop("#s6-ps", 1.2);
+      tl.to(".tick", { opacity: 1, duration: 0.08, stagger: 0.044, ease: "none" }, 2.12);
+      pose("s6-h", "akimbo", 3.29, 0.3);
+      pop("#s6-pr", 3.44);
+      window.__timelines["sorte"] = tl;
+    })();
+  </script>
+</template>

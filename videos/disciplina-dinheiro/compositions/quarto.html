@@ -1,0 +1,93 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .stage { position:absolute; left:0; top:0; width:1080px; height:1330px;
+      -webkit-box-reflect: below 0px linear-gradient(to bottom, rgba(0,0,0,0) 66%, rgba(255,255,255,0.30) 100%); }
+    .pool { position:absolute; width:420px; height:90px; margin-left:-210px; margin-top:-45px;
+      background: radial-gradient(ellipse at 50% 50%, rgba(242,181,60,0.34) 0%, rgba(242,181,60,0.12) 40%, rgba(242,181,60,0) 70%); }
+    .pill-anchor { position:absolute; width:640px; margin-left:-320px; display:flex; justify-content:center; }
+    .pill { display:inline-block; position:relative; white-space:nowrap; border-radius:999px; transform-origin:50% 100%; }
+    .pill.gold { background:#F2B53C; color:#0B0B0C; font:400 36px/1 "Archivo Black", sans-serif; padding:16px 30px 14px; letter-spacing:0.01em;
+      box-shadow: 0 0 34px rgba(242,181,60,0.28); }
+    .pill.line { background:rgba(10,10,11,0.85); color:#F4F4F2; border:2px solid #E8E8E6; font:700 30px/1 "Inter", sans-serif; padding:12px 22px; letter-spacing:0.08em; }
+    .pill.neg { background:rgba(10,10,11,0.85); color:#E5484D; border:2px solid #E5484D; font:700 28px/1 "Inter", sans-serif; padding:12px 22px; letter-spacing:0.08em; }
+    .pill.tail::after { content:""; position:absolute; left:50%; bottom:-9px; width:18px; height:18px; margin-left:-9px;
+      background:inherit; border-right:inherit; border-bottom:inherit; transform:rotate(45deg); }
+    .obj { position:absolute; border:4px solid #EDEDEB; border-radius:10px; }
+    .coin { position:absolute; width:56px; height:18px; margin-left:-28px; border-radius:50%;
+      background:#F2B53C; border:2px solid #8E5F0A; border-top-color:#FFE19A; }
+
+    .fig { position:absolute; width:0; height:0; transform-origin:0 0; --c:#F4F4F2; --b:#D8D8D4; }
+    .fig.other { --c:#7C7C80; --b:#5E5E62; }
+    .fig.far { --c:#5C5C60; --b:#47474B; }
+    .fig.hero { filter: drop-shadow(0 0 14px rgba(255,255,255,0.32)); }
+    .fig .limb { position:absolute; border-radius:999px; background:var(--c); }
+    .fig .back, .fig .back .limb { background:var(--b); }
+    .fig .thigh { width:28px; height:104px; transform-origin:50% 14px; }
+    .fig .thigh2 { width:28px; height:122px; transform-origin:50% 14px; }
+    .fig .arm { width:26px; height:86px; transform-origin:50% 13px; }
+    .fig .arm2 { width:26px; height:84px; transform-origin:50% 13px; }
+    .fig .torso { position:absolute; left:-23px; top:-136px; width:46px; height:150px; border-radius:23px; background:var(--c); }
+    .fig .head { position:absolute; left:-32px; top:-214px; width:64px; height:64px; border-radius:50%; background:var(--c); }
+
+    .clock { position:absolute; left:470px; top:690px; width:140px; height:140px; border-radius:50%; border:5px solid #EDEDEB; }
+    .hand { position:absolute; left:50%; bottom:50%; border-radius:6px; background:#EDEDEB; transform-origin:50% 100%; }
+    #s2-hh { width:9px; height:38px; margin-left:-4.5px; }
+    #s2-mh { width:6px; height:54px; margin-left:-3px; }
+    .zz { position:absolute; font:700 34px/1 "Inter", sans-serif; color:#8C8C90; }
+
+  </style>
+  <div id="root" data-composition-id="quarto" data-width="1080" data-height="1920">
+    <div class="stage" id="s2-stage">
+      <div class="obj" style="left:80px;top:1212px;width:400px;height:58px;border-radius:12px"></div><div class="obj" style="left:80px;top:1140px;width:0;height:190px;border-width:0 0 0 5px;border-radius:0"></div><div class="obj" style="left:475px;top:1180px;width:0;height:150px;border-width:0 0 0 5px;border-radius:0"></div><div class="obj" style="left:94px;top:1180px;width:90px;height:32px;border-radius:16px;border-color:#BDBDBB"></div><div class="obj" style="left:600px;top:1212px;width:400px;height:58px;border-radius:12px"></div><div class="obj" style="left:600px;top:1140px;width:0;height:190px;border-width:0 0 0 5px;border-radius:0"></div><div class="obj" style="left:995px;top:1180px;width:0;height:150px;border-width:0 0 0 5px;border-radius:0"></div><div class="obj" style="left:614px;top:1180px;width:90px;height:32px;border-radius:16px;border-color:#BDBDBB"></div>
+      <div class="clock"><div class="hand" id="s2-hh"></div><div class="hand" id="s2-mh"></div></div>
+      <div class="fig other" id="s2-m" data-layout-ignore style="left:290px;top:1196.0px"><div class="limb thigh back" id="s2-m-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s2-m-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s2-m-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s2-m-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s2-m-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s2-m-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s2-m-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s2-m-rf" style="left:0;top:60px"></div></div></div>
+      <div class="fig hero" id="s2-h" data-layout-ignore style="left:810px;top:1196.0px"><div class="limb thigh back" id="s2-h-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s2-h-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s2-h-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s2-h-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s2-h-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s2-h-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s2-h-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s2-h-rf" style="left:0;top:60px"></div></div></div>
+      <div class="pool" id="s2-pool" style="left:810px;top:1330px"></div>
+      <div class="zz" id="s2-z1" style="left:150px;top:1120px">z</div>
+      <div class="zz" id="s2-z2" style="left:180px;top:1080px">z</div>
+      <div class="zz" id="s2-z3" style="left:212px;top:1036px">Z</div>
+      <div class="pill-anchor" style="left:540px;top:860px"><div class="pill gold" id="s2-p5">05:00</div></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const POSES = {"stand": {"lt": 3, "ls": -2, "rt": -3, "rs": 2, "la": 7, "lf": -3, "ra": -7, "rf": 3}, "akimbo": {"lt": 6, "ls": -3, "rt": -6, "rs": 3, "la": 42, "lf": -100, "ra": -42, "rf": 100}, "victory": {"lt": 7, "ls": -3, "rt": -7, "rs": 3, "la": 150, "lf": 14, "ra": -150, "rf": -14}, "point": {"lt": 3, "ls": -2, "rt": -3, "rs": 2, "la": 7, "lf": -3, "ra": -96, "rf": -6}, "reach": {"lt": 3, "ls": -2, "rt": -3, "rs": 2, "la": 7, "lf": -3, "ra": -58, "rf": -24}, "carry": {"lt": 3, "ls": -2, "rt": -3, "rs": 2, "la": 14, "lf": -6, "ra": -16, "rf": 8}, "run1": {"lt": 34, "ls": 6, "rt": -30, "rs": 34, "la": -38, "lf": -30, "ra": 40, "rf": 30}, "run2": {"lt": -30, "ls": 34, "rt": 34, "rs": 6, "la": 40, "lf": 30, "ra": -38, "rf": -30}, "crouch": {"lt": 24, "ls": -44, "rt": -24, "rs": 44, "la": 24, "lf": -10, "ra": -24, "rf": 10}, "fallen": {"lt": 10, "ls": -6, "rt": -14, "rs": 8, "la": -150, "lf": 10, "ra": 150, "rf": -10}};
+      function pose(id, name, t, d, ease) {
+        const p = POSES[name];
+        for (const k in p) {
+          if (!d) tl.set("#" + id + "-" + k, { rotation: p[k] }, t);
+          else tl.to("#" + id + "-" + k, { rotation: p[k], duration: d, ease: ease || "power3.out" }, t);
+        }
+      }
+      function pop(sel, t) {
+        tl.fromTo(sel, { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.6)" }, t);
+      }
+      function enter(sel) {
+        tl.fromTo(sel, { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, ease: "power2.out" }, 0);
+      }
+
+      enter("#s2-stage");
+      tl.set(["#s2-m", "#s2-h"], { scale: 0.85, rotation: -90 }, 0);
+      pose("s2-m", "stand", 0, 0); pose("s2-h", "stand", 0, 0);
+      tl.fromTo("#s2-pool", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 3.64);
+      tl.fromTo("#s2-hh", { rotation: 128 }, { rotation: 150, duration: 3.84, ease: "power1.inOut" }, 0);
+      tl.fromTo("#s2-mh", { rotation: 120 }, { rotation: 720, duration: 3.84, ease: "power2.inOut" }, 0);
+      ["#s2-z1", "#s2-z2", "#s2-z3"].forEach((z, i) => {
+        for (let r = 0; r < 3; r++) {
+          const t0 = 0.2 + r * 1.4 + i * 0.35;
+          tl.fromTo(z, { opacity: 0, y: 0 }, { opacity: 0.9, y: -18, duration: 0.45, ease: "power1.out", immediateRender: false }, t0);
+          tl.to(z, { opacity: 0, y: -36, duration: 0.45, ease: "power1.in" }, t0 + 0.45);
+        }
+      });
+      tl.set(["#s2-z1", "#s2-z2", "#s2-z3"], { opacity: 0 }, 0);
+      // às cinco: o herói levanta de uma vez
+      tl.to("#s2-h", { rotation: 0, y: -12, duration: 0.45, ease: "back.out(1.4)" }, 3.2);
+      pose("s2-h", "akimbo", 3.64, 0.3);
+      pop("#s2-p5", 3.84);
+      tl.fromTo("#s2-p5", { rotation: -4 }, { rotation: 4, duration: 0.08, repeat: 5, yoyo: true, ease: "none", immediateRender: false }, 4.04);
+      window.__timelines["quarto"] = tl;
+    })();
+  </script>
+</template>
