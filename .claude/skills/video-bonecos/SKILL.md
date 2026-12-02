@@ -95,6 +95,7 @@ Mostre o roteiro (frases + o que aparece em cada cena) ao usuário antes de gera
 5. **Música**: ElevenLabs Music (`eleven_music_v2_5`, instrumental, duração = vídeo). Efeitos: bundled em `.claude/skills/media-use/audio/assets/sfx/` ou ElevenLabs SFX.
 6. Desenhar palco, bonecos e objetos em SVG dentro das cenas (`compositions/<cena>.html`, uma por frase ou bloco).
 7. `check --json` → `snapshot` → revisão (`REVIEW.md`) → `render --quality delivery -o renders/<slug>.mp4`.
+   Na entrega, sempre envie junto as **5 melhores hashtags** do vídeo e salve-as em `HASHTAGS.md` (regras em `CLAUDE.md` da raiz).
 8. Baixar arquivos do ElevenLabs exige o host `elevenlabsusercontent.com` liberado no ambiente (já está).
 
 Imagens e vídeos gerados por IA **não** são necessários neste formato (e o plano Free do ElevenLabs limita imagens por dia e não gera vídeo): tudo é vetor.
