@@ -1,0 +1,185 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #050608;
+    }
+    #det-cam {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+      transform-origin: 50% 40%;
+    }
+    #det-img {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    #det-ground {
+      position: absolute;
+      left: 0;
+      top: 1240px;
+      width: 1080px;
+      height: 680px;
+      background: linear-gradient(180deg, rgba(6, 7, 9, 0) 0%, rgba(6, 7, 9, 0.78) 38%, rgba(4, 5, 6, 0.95) 100%);
+    }
+    #det-car {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 2580px;
+      height: 710px;
+      transform-origin: 1290px 705px;
+    }
+    #det-car > * {
+      position: absolute;
+    }
+    #det-shadow {
+      left: 100px;
+      top: 630px;
+      width: 2420px;
+      height: 150px;
+      background: radial-gradient(ellipse at 50% 45%, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.5) 45%, rgba(0, 0, 0, 0) 72%);
+    }
+    #det-reflex {
+      left: 0;
+      top: 702px;
+      width: 2580px;
+      height: 710px;
+    }
+    #det-body {
+      left: 0;
+      top: 0;
+      width: 2580px;
+      height: 710px;
+    }
+    #det-tail {
+      left: -300px;
+      top: 520px;
+      width: 760px;
+      height: 340px;
+      background: radial-gradient(ellipse at 55% 40%, rgba(255, 40, 30, 0.12) 0%, rgba(255, 40, 30, 0) 55%);
+      mix-blend-mode: screen;
+    }
+    #det-sheen {
+      left: 0;
+      top: 0;
+      width: 2580px;
+      height: 710px;
+      overflow: hidden;
+      -webkit-mask-image: url("assets/carro.png");
+      mask-image: url("assets/carro.png");
+      -webkit-mask-size: 100% 100%;
+      mask-size: 100% 100%;
+      mix-blend-mode: screen;
+    }
+    #det-band {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 620px;
+      height: 710px;
+      background: linear-gradient(105deg, rgba(255, 186, 110, 0) 25%, rgba(255, 186, 110, 0.34) 50%, rgba(255, 186, 110, 0) 75%);
+      -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 40%, rgba(0, 0, 0, 0) 78%);
+      mask-image: linear-gradient(180deg, #000 0%, #000 40%, rgba(0, 0, 0, 0) 78%);
+    }
+    #det-scrim {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 900px;
+      background: linear-gradient(180deg, rgba(3, 4, 6, 0.55) 0%, rgba(3, 4, 6, 0.3) 60%, rgba(3, 4, 6, 0) 100%);
+    }
+    #det-l3 {
+      position: absolute;
+      left: 120px;
+      top: 330px;
+      width: 768px;
+      font-family: "Playfair Display", serif;
+      color: #f3eee6;
+      text-shadow: 0 2px 24px rgba(0, 0, 0, 0.55);
+    }
+    #det-l3 .sm {
+      display: block;
+      font-size: 62px;
+      line-height: 1.2;
+    }
+    #det-l3 .hero {
+      display: block;
+      font-size: 150px;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: #e3a45c;
+    }
+    #det-l3 .w,
+    #det-l3 .c {
+      display: inline-block;
+    }
+    #det-black {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      opacity: 0;
+    }
+  </style>
+  <div data-hf-id="hf-p0re" id="root" data-composition-id="detalhe" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-atpu" id="det-cam">
+      <img data-color-grading="{&quot;preset&quot;:null,&quot;intensity&quot;:1,&quot;adjust&quot;:{&quot;exposure&quot;:0,&quot;contrast&quot;:0.06,&quot;highlights&quot;:0,&quot;shadows&quot;:0,&quot;whites&quot;:0,&quot;blacks&quot;:0,&quot;temperature&quot;:0,&quot;tint&quot;:0,&quot;vibrance&quot;:0,&quot;saturation&quot;:0},&quot;details&quot;:{&quot;vignette&quot;:0.35,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0.18,&quot;grainSize&quot;:0.3,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-2n7z" id="det-img" class="clip" src="assets/bokeh.jpg" data-start="0" data-duration="5" data-track-index="0" alt="">
+    </div>
+    <div data-hf-id="hf-9f1s" id="det-ground"></div>
+    <div data-hf-id="hf-olxt" id="det-car" data-layout-allow-overflow="" data-layout-ignore="">
+      <div data-hf-id="hf-rsm5" id="det-shadow"></div>
+      <img data-hf-id="hf-e32u" id="det-reflex" src="assets/carro-reflexo.png" alt="">
+      <div data-hf-id="hf-eoe7" id="det-tail"></div>
+      <img data-hf-id="hf-knn2" id="det-body" src="assets/carro.png" alt="">
+      <div data-hf-id="hf-gzbw" id="det-sheen"><div data-hf-id="hf-2vfs" id="det-band"></div></div>
+    </div>
+    <div data-hf-id="hf-7dl5" id="det-scrim"></div>
+    <div data-hf-id="hf-yfqw" id="det-l3" class="clip" data-start="0.5" data-duration="4.5" data-track-index="1">
+      <span data-hf-id="hf-y1h5" class="sm"><span data-hf-id="hf-2cyk" class="w">Até</span> <span data-hf-id="hf-4sct" class="w">que</span> <span data-hf-id="hf-v9ma" class="w">os</span></span>
+      <span data-hf-id="hf-2sdd" class="hero"><span data-hf-id="hf-tl16" class="c">r</span><span data-hf-id="hf-1xgr" class="c">e</span><span data-hf-id="hf-t6q5" class="c">s</span><span data-hf-id="hf-vkkb" class="c">u</span><span data-hf-id="hf-5i80" class="c">l</span><span data-hf-id="hf-vyvc" class="c">t</span><span data-hf-id="hf-0c8n" class="c">a</span><span data-hf-id="hf-2brs" class="c">d</span><span data-hf-id="hf-4bax" class="c">o</span><span data-hf-id="hf-4o75" class="c">s</span></span>
+      <span data-hf-id="hf-fjd9" class="sm"><span data-hf-id="hf-vszl" class="w">falem</span> <span data-hf-id="hf-1yqt" class="w">por</span> <span data-hf-id="hf-bdr0" class="w">você.</span></span>
+    </div>
+    <div data-hf-id="hf-m0ki" id="det-black"></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // Background lights drift opposite the dolly (parallax).
+      tl.fromTo("#det-cam", { x: -30, scale: 1.08 }, { x: 30, scale: 1.08, duration: 5, ease: "power1.inOut" }, 0);
+      // Lateral dolly along the parked car, from the taillight towards the door.
+      tl.fromTo("#det-car", { x: 265, y: 855, scale: 1.15 }, { x: -385, y: 855, scale: 1.15, duration: 5, ease: "power1.inOut" }, 0);
+      // One amber highlight slides across the paint.
+      tl.fromTo("#det-band", { x: 2600 }, { x: -700, duration: 3.6, ease: "sine.inOut" }, 0.3);
+      // L3: small words grey -> ink, hero word letter by letter.
+      tl.fromTo(
+        "#det-l3 .sm:first-child .w",
+        { opacity: 0, color: "#5f5a54" },
+        { opacity: 1, color: "#f3eee6", duration: 0.2, ease: "power2.out", stagger: 0.09 },
+        0.5,
+      );
+      tl.fromTo(
+        "#det-l3 .c",
+        { opacity: 0.0, filter: "blur(4px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "power3.out", stagger: 0.05 },
+        0.78,
+      );
+      tl.fromTo(
+        "#det-l3 .sm:last-child .w",
+        { opacity: 0, color: "#5f5a54" },
+        { opacity: 1, color: "#f3eee6", duration: 0.2, ease: "power2.out", stagger: 0.09 },
+        1.4,
+      );
+      // Dip to black with the music's tail.
+      tl.fromTo("#det-black", { opacity: 0 }, { opacity: 1, duration: 0.55, ease: "power2.in" }, 4.4);
+      window.__timelines["detalhe"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #050608;
+        --ink: #f3eee6;
+        --accent: #e3a45c;
+        --font-display: "Playfair Display", serif;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--ground);
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        font-family: var(--font-display);
+      }
+      #bg {
+        position: absolute;
+        inset: 0;
+        background: var(--ground);
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="15"
+      data-width="1080"
+      data-height="1920"
+      data-fps="30"
+      data-motion-blur="on"
+    >
+      <div id="bg"></div>
+
+      <div
+        id="cidade"
+        data-composition-id="cidade"
+        data-composition-src="compositions/cidade.html"
+        data-start="0"
+        data-duration="3.4"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+        style="z-index: 1"
+      ></div>
+      <div
+        id="rua"
+        data-composition-id="rua"
+        data-composition-src="compositions/rua.html"
+        data-start="3.4"
+        data-duration="6.6"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+        style="z-index: 2"
+      ></div>
+      <div
+        id="detalhe"
+        data-composition-id="detalhe"
+        data-composition-src="compositions/detalhe.html"
+        data-start="10"
+        data-duration="5"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+        style="z-index: 3"
+      ></div>
+
+      <!-- Sound effects: one lane. Peaks land one frame after the picture. -->
+      <audio
+        id="sfx-whip"
+        class="clip"
+        src="assets/audio/whoosh-cinematic.mp3"
+        data-start="2.43"
+        data-duration="2"
+        data-media-start="1.5"
+        data-track-index="2"
+        data-volume="0.5"
+      ></audio>
+      <audio
+        id="sfx-carro"
+        class="clip"
+        src="assets/audio/carro-passando.mp3"
+        data-start="5.85"
+        data-duration="3"
+        data-track-index="3"
+        data-volume="0.4"
+        data-fade-out="0.6"
+      ></audio>
+      <audio
+        id="sfx-corte"
+        class="clip"
+        src="assets/audio/whoosh-short.mp3"
+        data-start="9.87"
+        data-duration="0.55"
+        data-track-index="2"
+        data-volume="0.55"
+      ></audio>
+
+      <!-- Music: its own lane. -->
+      <audio
+        id="trilha"
+        class="clip"
+        src="assets/audio/trilha.mp3"
+        data-start="0"
+        data-duration="15"
+        data-track-index="4"
+        data-volume="1"
+        data-fade-out="0.8"
+      ></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

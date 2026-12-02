@@ -1,0 +1,202 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #050608;
+    }
+    #rua-cam {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1536px;
+      height: 2720px;
+      transform-origin: 0 0;
+    }
+    #rua-img {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1536px;
+      height: 2720px;
+    }
+    /* The car lives in the plate's own pixel space, so it rides the camera with the street. */
+    #rua-car {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 2580px;
+      height: 710px;
+      transform-origin: 1290px 705px;
+    }
+    #rua-car > * {
+      position: absolute;
+    }
+    #rua-shadow {
+      left: 100px;
+      top: 630px;
+      width: 2420px;
+      height: 150px;
+      background: radial-gradient(ellipse at 50% 45%, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.45) 45%, rgba(0, 0, 0, 0) 72%);
+    }
+    #rua-reflex {
+      left: 0;
+      top: 702px;
+      width: 2580px;
+      height: 710px;
+    }
+    #rua-body {
+      left: 0;
+      top: 0;
+      width: 2580px;
+      height: 710px;
+    }
+    .rua-wheel {
+      width: 320px;
+      height: 320px;
+    }
+    #rua-wheel-r {
+      left: 360px;
+      top: 365px;
+    }
+    #rua-wheel-f {
+      left: 1830px;
+      top: 363px;
+    }
+    #rua-sheen {
+      left: 0;
+      top: 0;
+      width: 2580px;
+      height: 710px;
+      overflow: hidden;
+      -webkit-mask-image: url("assets/carro.png");
+      mask-image: url("assets/carro.png");
+      -webkit-mask-size: 100% 100%;
+      mask-size: 100% 100%;
+      mix-blend-mode: screen;
+    }
+    .rua-band {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 460px;
+      height: 710px;
+      background: linear-gradient(105deg, rgba(255, 186, 110, 0) 25%, rgba(255, 186, 110, 0.42) 50%, rgba(255, 186, 110, 0) 75%);
+      -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 40%, rgba(0, 0, 0, 0) 78%);
+      mask-image: linear-gradient(180deg, #000 0%, #000 40%, rgba(0, 0, 0, 0) 78%);
+    }
+    #rua-pool {
+      left: 2330px;
+      top: 540px;
+      width: 1200px;
+      height: 330px;
+      background: radial-gradient(ellipse at 18% 50%, rgba(255, 236, 214, 0.32) 0%, rgba(255, 220, 180, 0.12) 40%, rgba(255, 220, 180, 0) 70%);
+      mix-blend-mode: screen;
+    }
+    #rua-tail {
+      left: -260px;
+      top: 560px;
+      width: 700px;
+      height: 260px;
+      background: radial-gradient(ellipse at 60% 45%, rgba(255, 40, 30, 0.28) 0%, rgba(255, 40, 30, 0) 65%);
+      mix-blend-mode: screen;
+    }
+    .rua-rain {
+      position: absolute;
+      inset: 0;
+      background-size: 1080px 1920px;
+      background-repeat: repeat;
+      mix-blend-mode: screen;
+      pointer-events: none;
+    }
+    #rua-rain-far {
+      background-image: url("assets/chuva-longe.png");
+      opacity: 0.35;
+    }
+    #rua-rain-near {
+      background-image: url("assets/chuva-perto.png");
+      opacity: 0.45;
+    }
+    #rua-scrim {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1000px;
+      background: linear-gradient(180deg, rgba(3, 4, 6, 0.62) 0%, rgba(3, 4, 6, 0.38) 55%, rgba(3, 4, 6, 0) 100%);
+    }
+    #rua-l2 {
+      position: absolute;
+      left: 120px;
+      top: 400px;
+      width: 768px;
+      font-family: "Playfair Display", serif;
+      color: #f3eee6;
+      text-shadow: 0 2px 24px rgba(0, 0, 0, 0.55);
+    }
+    #rua-l2 .sm {
+      display: block;
+      font-size: 62px;
+      line-height: 1.15;
+    }
+    #rua-l2 .hero {
+      display: block;
+      font-size: 136px;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      color: #e3a45c;
+    }
+  </style>
+  <div data-hf-id="hf-9c8t" id="root" data-composition-id="rua" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-bitx" id="rua-cam">
+      <img data-color-grading="{&quot;preset&quot;:null,&quot;intensity&quot;:1,&quot;adjust&quot;:{&quot;exposure&quot;:0,&quot;contrast&quot;:0.06,&quot;highlights&quot;:0,&quot;shadows&quot;:0,&quot;whites&quot;:0,&quot;blacks&quot;:0,&quot;temperature&quot;:0,&quot;tint&quot;:0,&quot;vibrance&quot;:0,&quot;saturation&quot;:0},&quot;details&quot;:{&quot;vignette&quot;:0.35,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0.18,&quot;grainSize&quot;:0.3,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-fudy" id="rua-img" class="clip" src="assets/rua.jpg" data-start="0" data-duration="6.6" data-track-index="0" alt="">
+      <div data-hf-id="hf-1c26" id="rua-car" data-layout-allow-overflow="" data-layout-ignore="">
+        <div data-hf-id="hf-em8c" id="rua-shadow"></div>
+        <img data-hf-id="hf-z5b1" id="rua-reflex" src="assets/carro-reflexo.png" alt="">
+        <div data-hf-id="hf-hxx2" id="rua-tail"></div>
+        <img data-hf-id="hf-sbmh" id="rua-body" src="assets/carro.png" alt="">
+        <img data-hf-id="hf-3j2k" id="rua-wheel-r" class="rua-wheel" data-motion-blur="off" src="assets/roda-tras.png" alt="">
+        <img data-hf-id="hf-qmj2" id="rua-wheel-f" class="rua-wheel" data-motion-blur="off" src="assets/roda-frente.png" alt="">
+        <div data-hf-id="hf-z1jn" id="rua-sheen"><div data-hf-id="hf-dp08" id="rua-band-a" class="rua-band"></div><div data-hf-id="hf-mcw3" id="rua-band-b" class="rua-band"></div></div>
+        <div data-hf-id="hf-axga" id="rua-pool"></div>
+      </div>
+    </div>
+    <div data-hf-id="hf-ucne" id="rua-rain-far" class="rua-rain"></div>
+    <div data-hf-id="hf-0s4d" id="rua-rain-near" class="rua-rain"></div>
+    <div data-hf-id="hf-wkpu" id="rua-scrim"></div>
+    <div data-hf-id="hf-2jup" id="rua-l2" class="clip" data-start="3.2" data-duration="3.3" data-track-index="1">
+      <span data-hf-id="hf-otud" id="rua-l2-a" class="sm">Você precisa</span>
+      <span data-hf-id="hf-wb3s" id="rua-l2-b" class="hero">construir.</span>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // Whip lands: the street arrives moving up, then the camera drifts right with the car.
+      tl.fromTo("#rua-cam", { x: -40, y: 40, scale: 0.86 }, { x: -50, y: -215, scale: 0.8, duration: 0.4, ease: "power3.out" }, 0);
+      tl.to("#rua-cam", { x: -145, y: -225, duration: 6.2, ease: "sine.inOut" }, 0.4);
+      // The car cruises at constant speed along the far lane (plate px: -500 -> 2300 on y = 1675 + 0.16x),
+      // growing as it comes closer. Origin is the tyre contact point.
+      tl.fromTo(
+        "#rua-car",
+        { x: -1790, y: 945, scale: 0.242, rotation: 8 },
+        { x: 1010, y: 1393, scale: 0.617, rotation: 8, duration: 6.2, ease: "none" },
+        0.4,
+      );
+      // Wheels turn with the travel (about 2170 degrees over the pass).
+      tl.fromTo(".rua-wheel", { rotation: 0 }, { rotation: 2170, duration: 6.2, ease: "none" }, 0.4);
+      // Streetlight highlights slide back along the paint as the car passes two lamps.
+      tl.fromTo("#rua-band-a", { x: 2700 }, { x: -600, duration: 2.0, ease: "sine.inOut" }, 1.0);
+      tl.fromTo("#rua-band-b", { x: 2700 }, { x: -600, duration: 2.2, ease: "sine.inOut" }, 3.7);
+      // Rain.
+      tl.fromTo("#rua-rain-far", { backgroundPosition: "0px 0px" }, { backgroundPosition: "-70px 2900px", duration: 6.6, ease: "none" }, 0);
+      tl.fromTo("#rua-rain-near", { backgroundPosition: "0px 0px" }, { backgroundPosition: "-190px 6600px", duration: 6.6, ease: "none" }, 0);
+      // L2 lands on the music hit (root 6.70 s = local 3.30 s): whole line blurs in.
+      tl.fromTo("#rua-l2-a", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 3.2);
+      tl.fromTo("#rua-l2-b", { opacity: 0, filter: "blur(12px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "expo.out" }, 3.28);
+      tl.to(["#rua-l2-a", "#rua-l2-b"], { opacity: 0, filter: "blur(8px)", duration: 0.22, ease: "power2.in", stagger: 0.05 }, 6.2);
+      window.__timelines["rua"] = tl;
+    })();
+  </script>
+</template>
