@@ -7,9 +7,9 @@ Para mudar a ordem ou incluir temas, é só editar esta lista. Tema livre = rote
 - [x] 2026-12-02 · Disciplina (cidade à noite, carro) · `videos/disciplina`
 - [x] 2026-12-02 · Disciplina e dinheiro · `videos/disciplina-dinheiro`
 - [x] 2026-12-02 · Foco e rotina · `videos/foco-rotina`
+- [x] 2026-12-06 · 1% melhor por dia · `videos/2026-12-06-um-por-cento`
 
 ## Próximos
-- [ ] Pequenos hábitos: 1% melhor por dia (1,01^365 ≈ 37,8 vezes)
 - [ ] Celular e dopamina barata
 - [ ] Consistência vence intensidade
 - [ ] Gastar para parecer rico x construir patrimônio

@@ -1,0 +1,473 @@
+{
+ "words": [
+  {
+   "text": "Você",
+   "type": "word",
+   "start": 0.0,
+   "end": 0.263
+  },
+  {
+   "text": "não",
+   "type": "word",
+   "start": 0.292,
+   "end": 0.512
+  },
+  {
+   "text": "precisa",
+   "type": "word",
+   "start": 0.536,
+   "end": 0.931
+  },
+  {
+   "text": "mudar",
+   "type": "word",
+   "start": 0.975,
+   "end": 1.282
+  },
+  {
+   "text": "de",
+   "type": "word",
+   "start": 1.316,
+   "end": 1.491
+  },
+  {
+   "text": "vida",
+   "type": "word",
+   "start": 1.511,
+   "end": 1.774
+  },
+  {
+   "text": "amanhã.",
+   "type": "word",
+   "start": 1.803,
+   "end": 2.242
+  },
+  {
+   "text": "Precisa",
+   "type": "word",
+   "start": 2.451,
+   "end": 2.825
+  },
+  {
+   "text": "ficar",
+   "type": "word",
+   "start": 2.867,
+   "end": 3.158
+  },
+  {
+   "text": "um",
+   "type": "word",
+   "start": 3.19,
+   "end": 3.356
+  },
+  {
+   "text": "por",
+   "type": "word",
+   "start": 3.375,
+   "end": 3.583
+  },
+  {
+   "text": "cento",
+   "type": "word",
+   "start": 3.606,
+   "end": 3.897
+  },
+  {
+   "text": "melhor",
+   "type": "word",
+   "start": 3.93,
+   "end": 4.262
+  },
+  {
+   "text": "hoje.",
+   "type": "word",
+   "start": 4.299,
+   "end": 4.632
+  },
+  {
+   "text": "Um",
+   "type": "word",
+   "start": 5.009,
+   "end": 5.194
+  },
+  {
+   "text": "por",
+   "type": "word",
+   "start": 5.214,
+   "end": 5.445
+  },
+  {
+   "text": "cento",
+   "type": "word",
+   "start": 5.471,
+   "end": 5.794
+  },
+  {
+   "text": "parece",
+   "type": "word",
+   "start": 5.83,
+   "end": 6.199
+  },
+  {
+   "text": "nada.",
+   "type": "word",
+   "start": 6.24,
+   "end": 6.61
+  },
+  {
+   "text": "Ninguém",
+   "type": "word",
+   "start": 6.811,
+   "end": 7.228
+  },
+  {
+   "text": "percebe.",
+   "type": "word",
+   "start": 7.274,
+   "end": 7.784
+  },
+  {
+   "text": "Ninguém",
+   "type": "word",
+   "start": 7.841,
+   "end": 8.258
+  },
+  {
+   "text": "aplaude.",
+   "type": "word",
+   "start": 8.304,
+   "end": 8.814
+  },
+  {
+   "text": "Mas",
+   "type": "word",
+   "start": 9.211,
+   "end": 9.384
+  },
+  {
+   "text": "um",
+   "type": "word",
+   "start": 9.404,
+   "end": 9.542
+  },
+  {
+   "text": "por",
+   "type": "word",
+   "start": 9.558,
+   "end": 9.731
+  },
+  {
+   "text": "cento",
+   "type": "word",
+   "start": 9.75,
+   "end": 9.993
+  },
+  {
+   "text": "melhor",
+   "type": "word",
+   "start": 10.02,
+   "end": 10.297
+  },
+  {
+   "text": "todo",
+   "type": "word",
+   "start": 10.328,
+   "end": 10.536
+  },
+  {
+   "text": "dia,",
+   "type": "word",
+   "start": 10.559,
+   "end": 10.836
+  },
+  {
+   "text": "durante",
+   "type": "word",
+   "start": 10.867,
+   "end": 11.179
+  },
+  {
+   "text": "um",
+   "type": "word",
+   "start": 11.214,
+   "end": 11.353
+  },
+  {
+   "text": "ano...",
+   "type": "word",
+   "start": 11.368,
+   "end": 11.784
+  },
+  {
+   "text": "te",
+   "type": "word",
+   "start": 11.99,
+   "end": 12.163
+  },
+  {
+   "text": "deixa",
+   "type": "word",
+   "start": 12.182,
+   "end": 12.485
+  },
+  {
+   "text": "quase",
+   "type": "word",
+   "start": 12.519,
+   "end": 12.821
+  },
+  {
+   "text": "trinta",
+   "type": "word",
+   "start": 12.855,
+   "end": 13.2
+  },
+  {
+   "text": "e",
+   "type": "word",
+   "start": 13.239,
+   "end": 13.369
+  },
+  {
+   "text": "oito",
+   "type": "word",
+   "start": 13.383,
+   "end": 13.642
+  },
+  {
+   "text": "vezes",
+   "type": "word",
+   "start": 13.671,
+   "end": 13.974
+  },
+  {
+   "text": "melhor.",
+   "type": "word",
+   "start": 14.007,
+   "end": 14.439
+  },
+  {
+   "text": "E",
+   "type": "word",
+   "start": 14.827,
+   "end": 14.941
+  },
+  {
+   "text": "um",
+   "type": "word",
+   "start": 14.954,
+   "end": 15.106
+  },
+  {
+   "text": "por",
+   "type": "word",
+   "start": 15.123,
+   "end": 15.313
+  },
+  {
+   "text": "cento",
+   "type": "word",
+   "start": 15.334,
+   "end": 15.6
+  },
+  {
+   "text": "pior",
+   "type": "word",
+   "start": 15.629,
+   "end": 15.857
+  },
+  {
+   "text": "todo",
+   "type": "word",
+   "start": 15.883,
+   "end": 16.111
+  },
+  {
+   "text": "dia...",
+   "type": "word",
+   "start": 16.136,
+   "end": 16.592
+  },
+  {
+   "text": "te",
+   "type": "word",
+   "start": 16.802,
+   "end": 16.979
+  },
+  {
+   "text": "leva",
+   "type": "word",
+   "start": 16.998,
+   "end": 17.262
+  },
+  {
+   "text": "quase",
+   "type": "word",
+   "start": 17.292,
+   "end": 17.6
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 17.634,
+   "end": 17.766
+  },
+  {
+   "text": "zero.",
+   "type": "word",
+   "start": 17.781,
+   "end": 18.133
+  },
+  {
+   "text": "Uma",
+   "type": "word",
+   "start": 18.512,
+   "end": 18.716
+  },
+  {
+   "text": "página",
+   "type": "word",
+   "start": 18.738,
+   "end": 19.064
+  },
+  {
+   "text": "lida.",
+   "type": "word",
+   "start": 19.1,
+   "end": 19.426
+  },
+  {
+   "text": "Uma",
+   "type": "word",
+   "start": 19.462,
+   "end": 19.666
+  },
+  {
+   "text": "flexão.",
+   "type": "word",
+   "start": 19.688,
+   "end": 20.095
+  },
+  {
+   "text": "Um",
+   "type": "word",
+   "start": 20.141,
+   "end": 20.303
+  },
+  {
+   "text": "real",
+   "type": "word",
+   "start": 20.322,
+   "end": 20.566
+  },
+  {
+   "text": "guardado.",
+   "type": "word",
+   "start": 20.593,
+   "end": 21.081
+  },
+  {
+   "text": "Pequeno",
+   "type": "word",
+   "start": 21.476,
+   "end": 21.852
+  },
+  {
+   "text": "demais",
+   "type": "word",
+   "start": 21.893,
+   "end": 22.227
+  },
+  {
+   "text": "pra",
+   "type": "word",
+   "start": 22.265,
+   "end": 22.473
+  },
+  {
+   "text": "impressionar.",
+   "type": "word",
+   "start": 22.497,
+   "end": 23.165
+  },
+  {
+   "text": "Forte",
+   "type": "word",
+   "start": 23.399,
+   "end": 23.709
+  },
+  {
+   "text": "demais",
+   "type": "word",
+   "start": 23.743,
+   "end": 24.097
+  },
+  {
+   "text": "pra",
+   "type": "word",
+   "start": 24.137,
+   "end": 24.358
+  },
+  {
+   "text": "ignorar.",
+   "type": "word",
+   "start": 24.383,
+   "end": 24.87
+  },
+  {
+   "text": "Faz",
+   "type": "word",
+   "start": 25.264,
+   "end": 25.468
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 25.49,
+   "end": 25.613
+  },
+  {
+   "text": "seu",
+   "type": "word",
+   "start": 25.626,
+   "end": 25.831
+  },
+  {
+   "text": "um",
+   "type": "word",
+   "start": 25.853,
+   "end": 26.017
+  },
+  {
+   "text": "por",
+   "type": "word",
+   "start": 26.035,
+   "end": 26.239
+  },
+  {
+   "text": "cento",
+   "type": "word",
+   "start": 26.261,
+   "end": 26.547
+  },
+  {
+   "text": "hoje.",
+   "type": "word",
+   "start": 26.579,
+   "end": 26.906
+  },
+  {
+   "text": "Amanhã,",
+   "type": "word",
+   "start": 27.102,
+   "end": 27.627
+  },
+  {
+   "text": "repete.",
+   "type": "word",
+   "start": 27.686,
+   "end": 28.163
+  }
+ ],
+ "source": "kokoro:pm_alex"
+}
