@@ -256,6 +256,10 @@ class Video:
         data-duration="{self.dur[s]}" data-track-index="1" data-track-kind="graphics" data-width="{W}" data-height="{H}" style="z-index:{i + 2}"></div>'''
                  for i, s in enumerate(self.order)]
         END = self.end
+        # narr_dur=None: vídeo sem narração (formato "frase"; o tempo das palavras vem de um transcript.json escrito à mão).
+        narr_html = ("" if narr_dur is None else
+                     f'      <audio id="narracao" class="clip" src="assets/audio/narracao.mp3" data-start="{self.off}" '
+                     f'data-duration="{narr_dur}" data-track-index="3" data-volume="{narr_vol}"></audio>\n')
         fade_js = (f'      tl.fromTo("#fade", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.45, ease: "power2.in" }}, {round(END - 0.5, 2)});\n' if fade else "")
         index = f"""<!doctype html>
 <html lang="pt-BR">
@@ -293,8 +297,7 @@ class Video:
         data-duration="{END}" data-track-index="2" data-track-kind="captions" data-width="{W}" data-height="{H}" style="z-index:40"></div>
       <div id="fade"></div>
 
-      <audio id="narracao" class="clip" src="assets/audio/narracao.mp3" data-start="{self.off}" data-duration="{narr_dur}" data-track-index="3" data-volume="{narr_vol}"></audio>
-      <audio id="trilha" class="clip" src="assets/audio/trilha.mp3" data-start="0" data-duration="{min(music_dur, END)}" data-track-index="4" data-volume="{music_vol}" data-fade-out="1.2"></audio>
+{narr_html}      <audio id="trilha" class="clip" src="assets/audio/trilha.mp3" data-start="0" data-duration="{min(music_dur, END)}" data-track-index="4" data-volume="{music_vol}" data-fade-out="1.2"></audio>
 {chr(10).join(sfx_html)}
     </div>
     <script>

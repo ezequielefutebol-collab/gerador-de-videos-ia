@@ -1,0 +1,67 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; }
+    .cap { position:absolute; left:120px; top:300px; width:768px; text-align:center; }
+    .w { color:#4A4A4F; display:inline-block; }
+    .l1 { font:700 40px/1.25 "Inter", sans-serif; letter-spacing:-0.01em; }
+    .l2.big { margin-top:10px; font:400 68px/1.06 "Archivo Black", sans-serif; text-transform:uppercase; letter-spacing:-0.01em; }
+    .l2.serif { margin-top:6px; font:italic 400 84px/1.1 "Playfair Display", serif; }
+    .l2 .w { text-shadow: 0 0 22px rgba(255,255,255,0.10); }
+  </style>
+  <div id="root" data-composition-id="legendas" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="cap clip" id="cap0" data-start="0" data-duration="2.62" data-track-index="0"><div class="l2 big"><span class="w" id="w0" style="color:#F4F4F2;opacity:0.72">“Pra</span> <span class="w" id="w1" style="color:#F4F4F2;opacity:0.72">você</span> <span class="w" id="w2" style="color:#F4F4F2;opacity:0.72">é</span> <span class="w" id="w3" style="color:#F2B53C;opacity:0.72">fácil?”</span></div></div>
+    <div class="cap clip" id="cap1" data-start="2.62" data-duration="3.2" data-track-index="0"><div class="l1"><span class="w" id="w4">Fácil</span> <span class="w" id="w5">é</span> <span class="w" id="w6">desistir.</span></div><div class="l2 big"><span class="w" id="w7">Eu</span> <span class="w" id="w8">escolhi</span> <span class="w" id="w9">o</span> <span class="w" id="w10">difícil.</span></div></div>
+    <div class="cap clip" id="cap2" data-start="5.82" data-duration="3.4" data-track-index="0"><div class="l1"><span class="w" id="w11">Eles</span> <span class="w" id="w12">veem</span> <span class="w" id="w13">o</span> <span class="w" id="w14">carro.</span></div><div class="l2 big"><span class="w" id="w15">Não</span> <span class="w" id="w16">veem</span> <span class="w" id="w17">as</span> <span class="w" id="w18">madrugadas.</span></div></div>
+    <div class="cap clip" id="cap3" data-start="9.22" data-duration="3.8" data-track-index="0"><div class="l1"><span class="w" id="w19">E</span> <span class="w" id="w20">aí,</span> <span class="w" id="w21">concorda?</span></div><div class="l2 big"><span class="w" id="w22">Comenta</span> <span class="w" id="w23">aqui.</span></div></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.to("#w0", { opacity: 1, duration: 0.1, ease: "none" }, 0.15);
+      tl.to("#w1", { opacity: 1, duration: 0.1, ease: "none" }, 0.37);
+      tl.to("#w2", { opacity: 1, duration: 0.1, ease: "none" }, 0.59);
+      tl.to("#w3", { opacity: 1, duration: 0.1, ease: "none" }, 0.81);
+      tl.to("#w4", { color: "#F4F4F2", duration: 0.1, ease: "none" }, 2.7);
+      tl.fromTo("#w4", { filter: "blur(4px)" }, { filter: "blur(0px)", duration: 0.12, ease: "power2.out", immediateRender: false }, 2.7);
+      tl.to("#w5", { color: "#F4F4F2", duration: 0.1, ease: "none" }, 2.96);
+      tl.fromTo("#w5", { filter: "blur(4px)" }, { filter: "blur(0px)", duration: 0.12, ease: "power2.out", immediateRender: false }, 2.96);
+      tl.to("#w6", { color: "#F4F4F2", duration: 0.1, ease: "none" }, 3.22);
+      tl.fromTo("#w6", { filter: "blur(4px)" }, { filter: "blur(0px)", duration: 0.12, ease: "power2.out", immediateRender: false }, 3.22);
+      tl.to("#w7", { color: "#F4F4F2", duration: 0.1, ease: "none" }, 3.48);
+      tl.fromTo("#w7", { filter: "blur(4px)" }, { filter: "blur(0px)", duration: 0.12, ease: "power2.out", immediateRender: false }, 3.48);
+      tl.to("#w8", { color: "#F4F4F2", duration: 0.1, ease: "none" }, 3.74);
+      tl.fromTo("#w8", { filter: "blur(4px)" }, { filter: "blur(0px)", duration: 0.12, ease: "power2.out", immediateRender: false }, 3.74);
+      tl.to("#w9", { color: "#F4F4F2", duration: 0.1, ease: "none" }, 4.0);
+      tl.fromTo("#w9", { filter: "blur(4px)" }, { filter: "blur(0px)", duration: 0.12, ease: "power2.out", immediateRender: false }, 4.0);
+      tl.to("#w10", { color: "#F2B53C", duration: 0.1, ease: "none" }, 4.26);
+      tl.fromTo("#w10", { filter: "blur(4px)" }, { filter: "blur(0px)", duration: 0.12, ease: "power2.out", immediateRender: false }, 4.26);
+      tl.to("#w11", { color: "#F4F4F2", duration: 0.1, ease: "none" }, 5.9);
+      tl.fromTo("#w11", { filter: "blur(4px)" }, { filter: "blur(0px)", duration: 0.12, ease: "power2.out", immediateRender: false }, 5.9);
+      tl.to("#w12", { color: "#F4F4F2", duration: 0.1, ease: "none" }, 6.16);
+      tl.fromTo("#w12", { filter: "blur(4px)" }, { filter: "blur(0px)", duration: 0.12, ease: "power2.out", immediateRender: false }, 6.16);
+      tl.to("#w13", { color: "#F4F4F2", duration: 0.1, ease: "none" }, 6.42);
+      tl.fromTo("#w13", { filter: "blur(4px)" }, { filter: "blur(0px)", duration: 0.12, ease: "power2.out", immediateRender: false }, 6.42);
+      tl.to("#w14", { color: "#F4F4F2", duration: 0.1, ease: "none" }, 6.68);
+      tl.fromTo("#w14", { filter: "blur(4px)" }, { filter: "blur(0px)", duration: 0.12, ease: "power2.out", immediateRender: false }, 6.68);
+      tl.to("#w15", { color: "#F4F4F2", duration: 0.1, ease: "none" }, 6.94);
+      tl.fromTo("#w15", { filter: "blur(4px)" }, { filter: "blur(0px)", duration: 0.12, ease: "power2.out", immediateRender: false }, 6.94);
+      tl.to("#w16", { color: "#F4F4F2", duration: 0.1, ease: "none" }, 7.2);
+      tl.fromTo("#w16", { filter: "blur(4px)" }, { filter: "blur(0px)", duration: 0.12, ease: "power2.out", immediateRender: false }, 7.2);
+      tl.to("#w17", { color: "#F4F4F2", duration: 0.1, ease: "none" }, 7.46);
+      tl.fromTo("#w17", { filter: "blur(4px)" }, { filter: "blur(0px)", duration: 0.12, ease: "power2.out", immediateRender: false }, 7.46);
+      tl.to("#w18", { color: "#F2B53C", duration: 0.1, ease: "none" }, 7.72);
+      tl.fromTo("#w18", { filter: "blur(4px)" }, { filter: "blur(0px)", duration: 0.12, ease: "power2.out", immediateRender: false }, 7.72);
+      tl.to("#w19", { color: "#F4F4F2", duration: 0.1, ease: "none" }, 9.3);
+      tl.fromTo("#w19", { filter: "blur(4px)" }, { filter: "blur(0px)", duration: 0.12, ease: "power2.out", immediateRender: false }, 9.3);
+      tl.to("#w20", { color: "#F4F4F2", duration: 0.1, ease: "none" }, 9.56);
+      tl.fromTo("#w20", { filter: "blur(4px)" }, { filter: "blur(0px)", duration: 0.12, ease: "power2.out", immediateRender: false }, 9.56);
+      tl.to("#w21", { color: "#F4F4F2", duration: 0.1, ease: "none" }, 9.82);
+      tl.fromTo("#w21", { filter: "blur(4px)" }, { filter: "blur(0px)", duration: 0.12, ease: "power2.out", immediateRender: false }, 9.82);
+      tl.to("#w22", { color: "#F2B53C", duration: 0.1, ease: "none" }, 10.08);
+      tl.fromTo("#w22", { filter: "blur(4px)" }, { filter: "blur(0px)", duration: 0.12, ease: "power2.out", immediateRender: false }, 10.08);
+      tl.to("#w23", { color: "#F4F4F2", duration: 0.1, ease: "none" }, 10.34);
+      tl.fromTo("#w23", { filter: "blur(4px)" }, { filter: "blur(0px)", duration: 0.12, ease: "power2.out", immediateRender: false }, 10.34);
+      window.__timelines["legendas"] = tl;
+    })();
+  </script>
+</template>
