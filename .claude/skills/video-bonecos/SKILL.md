@@ -76,13 +76,28 @@ nomeia o conceito. O texto da fala aparece no topo, palavra por palavra, sincron
 
 ## Estrutura do roteiro (escreva sempre um roteiro novo)
 
-1. **Gancho** (0-3 s): uma ordem provocativa já na tela no frame 0 (ex.: "Seja obcecado...").
-2. **Cena concreta**: o protagonista fazendo o trabalho que ninguém vê (mesa, madrugada, relógio).
-3. **Conta/prova**: um número que cresce (1 hora por dia = 365 horas por ano).
-4. **Contraste**: "o outro" tem talento / os espertos / o concorrente... e o protagonista tem fome/disciplina.
-5. **O preço**: rejeição, humilhação, ficar duro; mostrado sem drama, como parte do processo.
-6. **Virada e recompensa**: moedas empilhando, coroa, troféu, cadeira vazia do outro.
-7. **Fecho**: uma frase curta que fica (2 s+ na tela), seguida de corte seco ou fade curto.
+Regra do usuário: **todo vídeo abre com uma pergunta-gancho, prende a atenção até o fim e fecha com uma pergunta
+para gerar comentários.** Esqueleto (35-45 s, 85-105 palavras):
+
+1. **Gancho-pergunta** (0-2,5 s, primeira frase): uma pergunta direta, específica e que incomoda, sobre a vida de quem
+   assiste ("Por que quem ganha menos que você junta mais dinheiro?", "Quantas horas o seu celular te roubou hoje?").
+   Nada genérico ("Você quer ter sucesso?"). O vídeo **precisa responder** a pergunta: nada de isca falsa.
+   Na tela: a pergunta **já acesa no frame 0** (é a capa no feed; `captions` com `prelit=(0,)`, o padrão), uma
+   interrogação dourada grande atrás do herói (`qmark`) e o herói reagindo (mão no queixo/braços cruzados).
+2. **Promessa / laço aberto** (logo depois, 1 frase): diga o que vem e segure a resposta para o fim
+   ("A resposta está num número que quase ninguém faz a conta.", "No final eu te mostro o que muda tudo.").
+3. **Desenvolvimento com ritmo**: cena nova a cada 2-3 s; cada frase muda algo na tela (objeto, etiqueta, número, pose).
+   Use contraste (cinza x branco, vermelho x dourado) e um número concreto que cresce.
+4. **Quebra de padrão no meio** (~40-55% do vídeo): uma frase curta que reacende a atenção
+   ("Mas aqui vem a parte que ninguém te conta."), com uma mudança visual forte (flash branco único do vídeo, zoom, cena invertida).
+5. **Resposta/virada** (~70-80%): entrega o que o gancho prometeu, com o número ou a imagem mais forte (impacto sonoro aqui).
+6. **Pergunta para comentários** (últimos 4-5 s): pergunta fácil de responder em uma palavra ou número, ligada ao tema
+   ("Qual hábito de 1% você começa hoje? Comenta aqui.", "Quantas horas de tela você teve hoje? Responde aqui embaixo.").
+   Na tela: o balão de comentário (`comment`) com a pergunta curta, entrando com pop, e o herói apontando para ele.
+   Fica no ar até o fim (≥ 2,5 s), sem fade antes; sem fade-out longo (o último frame é o balão).
+
+Regras de retenção: frases curtas (≤ 12 palavras); nada de introdução ("Olá", "Neste vídeo"); o primeiro segundo já tem
+movimento; nenhum trecho de 3 s sem mudança visual; nada de prometer o que o vídeo não entrega.
 
 Mostre o roteiro (frases + o que aparece em cada cena) ao usuário antes de gerar voz e mídia, a menos que ele peça para ir direto.
 
@@ -95,7 +110,7 @@ Mostre o roteiro (frases + o que aparece em cada cena) ao usuário antes de gera
 5. **Música**: ElevenLabs Music (`eleven_music_v2_5`, instrumental, duração = vídeo). Efeitos: bundled em `.claude/skills/media-use/audio/assets/sfx/` ou ElevenLabs SFX.
 6. Desenhar palco, bonecos e objetos dentro das cenas (`compositions/<cena>.html`, uma por frase ou bloco). Use a biblioteca
    `tools/bonecos.py` (`Video`, `fig`, `pill`, `pool`, `clock`, poses, legenda, mixagem): o `build.py` de cada vídeo só define
-   roteiro, cenas e efeitos. Modelo completo: `videos/foco-rotina/build.py`. Zona segura de texto: x ≤ 780 abaixo de y 840.
+   roteiro, cenas e efeitos. Modelo completo (com gancho e pergunta final): `videos/2026-12-06-um-por-cento/build.py`. Zona segura de texto: x ≤ 780 abaixo de y 840.
 7. `check --json` → `snapshot` → revisão (`REVIEW.md`) → `render --quality delivery -o renders/<slug>.mp4`.
    Na entrega, sempre envie junto as **5 melhores hashtags** do vídeo e salve-as em `HASHTAGS.md` (regras em `CLAUDE.md` da raiz).
 8. Baixar arquivos do ElevenLabs exige o host `elevenlabsusercontent.com` liberado no ambiente (já está).
@@ -116,7 +131,9 @@ Uma tarefa agendada abre uma sessão nova todo dia e pede um vídeo. Siga estes 
 1. **Repositório**: trabalhe na branch `claude/heygen-hyperframes-skill-7v2rt1` de `ezequielefutebol-collab/gerador-de-videos-ia`
    (é onde estão esta skill, `tools/` e `biblioteca/`). Se o repositório não estiver na sessão, anexe com `add_repo` (push) e clone.
 2. **Tema**: o primeiro item sem `[x]` em `videos/PAUTA.md`. Pasta: `videos/AAAA-MM-DD-<slug-do-tema>`.
-3. **Roteiro original** (pt-BR, falando com "você"): 6-8 cenas, 70-85 palavras, 30-35 s; todo número conferido com conta.
+3. **Roteiro original** (pt-BR, falando com "você"), seguindo "Estrutura do roteiro": pergunta-gancho na 1ª frase,
+   laço aberto, quebra de padrão no meio e **pergunta para comentários no fim**; 7-9 cenas, 85-105 palavras, 35-45 s;
+   todo número conferido com conta.
    Salve em `roteiro.txt`: **uma frase curta por linha**, linha em branco entre cenas (o corte de cena cai ali).
 4. **Narração e trilha** (nunca gerar cobrança):
    - Se as ferramentas do ElevenLabs estiverem disponíveis e `account_get_usage` mostrar **≥ 1.200** créditos livres
@@ -127,10 +144,11 @@ Uma tarefa agendada abre uma sessão nova todo dia e pede um vídeo. Siga estes 
      `transcript.json`) e `python3 tools/trilha.py videos/<pasta> <duração do vídeo>` (biblioteca, sem créditos).
 5. **Cenas**: `init` do HyperFrames na pasta, copie `gsap.min.js` de `videos/foco-rotina/assets/vendor/`, copie os SFX que
    usar de `.claude/skills/media-use/audio/assets/sfx/`, escreva `build.py` com `tools/bonecos.py`
-   (modelo: `videos/foco-rotina/build.py`; ajuste `narr_dur`, `music_dur` e os índices de palavra ao novo transcript).
+   (modelo: `videos/2026-12-06-um-por-cento/build.py`, com `qmark` e `comment`; ajuste `narr_dur`, `music_dur` e os índices de palavra ao novo transcript).
 6. **Qualidade**: `check --json` sem erros; `snapshot` de todas as cenas; corrija P0/P1 (texto cortado, etiqueta sobre boneco,
    fora da zona segura); `render --quality delivery`; confira com `ffprobe` e `audio --json` (sem clipping, −16 a −12 LUFS).
 7. **Entrega**: `HASHTAGS.md` (5 hashtags, regras do `CLAUDE.md` da raiz), `REVIEW.md` curto, marque o tema em `PAUTA.md`,
    commit e push na mesma branch (antes: `git fetch origin <branch> && git merge --no-edit FETCH_HEAD`).
-   Envie o MP4 com `SendUserFile` e termine com uma mensagem curta: título, o roteiro em tópicos e as 5 hashtags prontas para copiar.
+   Envie o MP4 com `SendUserFile` e termine com uma mensagem curta: título, a pergunta-gancho, o roteiro em tópicos,
+   a pergunta para comentários (sugira fixá-la como 1º comentário) e as 5 hashtags prontas para copiar.
 8. Se algo falhar sem conserto (render, rede), entregue o que deu e diga em uma linha o que faltou; nunca invente resultado.

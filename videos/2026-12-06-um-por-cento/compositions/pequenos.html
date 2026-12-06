@@ -15,6 +15,16 @@
       background:inherit; border-right:inherit; border-bottom:inherit; transform:rotate(45deg); }
     .obj { position:absolute; border:4px solid #EDEDEB; border-radius:10px; }
     .coin { position:absolute; width:56px; height:18px; margin-left:-28px; border-radius:50%; background:#F2B53C; border:2px solid #8E5F0A; border-top-color:#FFE19A; }
+    .qmark { position:absolute; text-align:center; font-family:"Archivo Black", sans-serif; line-height:1; color:#F2B53C;
+      opacity:0.22; text-shadow:0 0 60px rgba(242,181,60,0.35); transform-origin:50% 60%; }
+    .comment { position:absolute; display:flex; align-items:center; gap:22px; padding:24px 30px; border-radius:30px;
+      background:#F4F4F2; box-shadow:0 0 40px rgba(255,255,255,0.18); transform-origin:15% 100%; }
+    .comment::after { content:""; position:absolute; left:48px; bottom:-20px; border:12px solid transparent;
+      border-top:14px solid #F4F4F2; border-left:14px solid #F4F4F2; }
+    .comment .cico { flex:0 0 auto; width:64px; height:48px; border-radius:16px; background:#F2B53C; display:flex;
+      align-items:center; justify-content:center; gap:7px; }
+    .comment .cico i { width:9px; height:9px; border-radius:50%; background:#0B0B0C; }
+    .comment .ctext { font:400 38px/1.12 "Archivo Black", sans-serif; color:#0B0B0C; text-transform:uppercase; }
     .clock { position:absolute; border-radius:50%; border:5px solid #EDEDEB; }
     .hand { position:absolute; left:50%; bottom:50%; border-radius:6px; background:#EDEDEB; transform-origin:50% 100%; }
     .hand.hh { width:9px; margin-left:-4.5px; }
@@ -43,10 +53,10 @@
 
   </style>
   <div id="root" data-composition-id="pequenos" data-width="1080" data-height="1920">
-    <div class="stage" id="s5-stage">
-      <div class="card" id="s5-c1" style="top:660px"><div class="ico book"></div><div class="t">1 PÁGINA</div></div><div class="card" id="s5-c2" style="top:778px"><div class="ico bell"></div><div class="t">1 FLEXÃO</div></div><div class="card" id="s5-c3" style="top:896px"><div class="ico "><div class="coin"></div></div><div class="t">R$ 1</div></div>
-      <div class="pool" id="s5-pool" style="left:540px;top:1330px;width:420px;margin-left:-210px;"></div>
-      <div class="fig hero" id="s5-h" data-layout-ignore style="left:540px;top:1199.0px"><div class="limb thigh back" id="s5-h-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s5-h-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s5-h-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s5-h-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s5-h-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s5-h-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s5-h-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s5-h-rf" style="left:0;top:60px"></div></div></div>
+    <div class="stage" id="s8-stage">
+      <div class="card" id="s8-c1" style="top:660px"><div class="ico book"></div><div class="t">1 PÁGINA</div></div><div class="card" id="s8-c2" style="top:778px"><div class="ico bell"></div><div class="t">1 FLEXÃO</div></div><div class="card" id="s8-c3" style="top:896px"><div class="ico "><div class="coin"></div></div><div class="t">R$ 1</div></div>
+      <div class="pool" style="left:540px;top:1330px;width:420px;margin-left:-210px;"></div>
+      <div class="fig hero" id="s8-h" data-layout-ignore style="left:540px;top:1199.0px"><div class="limb thigh back" id="s8-h-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s8-h-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s8-h-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s8-h-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s8-h-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s8-h-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s8-h-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s8-h-rf" style="left:0;top:60px"></div></div></div>
     </div>
   </div>
   <script>
@@ -67,13 +77,11 @@
         tl.fromTo(sel, { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, ease: "power2.out" }, 0);
       }
 
-      enter("#s5-stage");
-      tl.set("#s5-h", { scale: 0.72 }, 0); pose("s5-h", "stand", 0, 0);
-      pop("#s5-c1", 0.08);
-      pop("#s5-c2", 1.03);
-      pose("s5-h", "crouch", 1.256, 0.18); pose("s5-h", "stand", 1.476, 0.2);
-      pop("#s5-c3", 1.709);
-      pose("s5-h", "akimbo", 2.161, 0.3);
+      enter("#s8-stage");
+      tl.set("#s8-h", { scale: 0.72 }, 0); pose("s8-h", "stand", 0, 0);
+      pop("#s8-c1", 0.08); pop("#s8-c2", 1.03); pop("#s8-c3", 1.709);
+      pose("s8-h", "crouch", 1.03, 0.18); pose("s8-h", "stand", 1.25, 0.2);
+      pose("s8-h", "akimbo", 2.161, 0.3);
       window.__timelines["pequenos"] = tl;
     })();
   </script>

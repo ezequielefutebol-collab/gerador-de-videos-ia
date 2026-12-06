@@ -15,6 +15,16 @@
       background:inherit; border-right:inherit; border-bottom:inherit; transform:rotate(45deg); }
     .obj { position:absolute; border:4px solid #EDEDEB; border-radius:10px; }
     .coin { position:absolute; width:56px; height:18px; margin-left:-28px; border-radius:50%; background:#F2B53C; border:2px solid #8E5F0A; border-top-color:#FFE19A; }
+    .qmark { position:absolute; text-align:center; font-family:"Archivo Black", sans-serif; line-height:1; color:#F2B53C;
+      opacity:0.22; text-shadow:0 0 60px rgba(242,181,60,0.35); transform-origin:50% 60%; }
+    .comment { position:absolute; display:flex; align-items:center; gap:22px; padding:24px 30px; border-radius:30px;
+      background:#F4F4F2; box-shadow:0 0 40px rgba(255,255,255,0.18); transform-origin:15% 100%; }
+    .comment::after { content:""; position:absolute; left:48px; bottom:-20px; border:12px solid transparent;
+      border-top:14px solid #F4F4F2; border-left:14px solid #F4F4F2; }
+    .comment .cico { flex:0 0 auto; width:64px; height:48px; border-radius:16px; background:#F2B53C; display:flex;
+      align-items:center; justify-content:center; gap:7px; }
+    .comment .cico i { width:9px; height:9px; border-radius:50%; background:#0B0B0C; }
+    .comment .ctext { font:400 38px/1.12 "Archivo Black", sans-serif; color:#0B0B0C; text-transform:uppercase; }
     .clock { position:absolute; border-radius:50%; border:5px solid #EDEDEB; }
     .hand { position:absolute; left:50%; bottom:50%; border-radius:6px; background:#EDEDEB; transform-origin:50% 100%; }
     .hand.hh { width:9px; margin-left:-4.5px; }
@@ -32,20 +42,20 @@
     .fig .torso { position:absolute; left:-23px; top:-136px; width:46px; height:150px; border-radius:23px; background:var(--c); }
     .fig .head { position:absolute; left:-32px; top:-214px; width:64px; height:64px; border-radius:50%; background:var(--c); }
 
-    #s2-block { position:absolute; left:600px; top:1308px; width:64px; height:22px; border-radius:5px; background:#F2B53C;
+    #s4-block { position:absolute; left:600px; top:1308px; width:64px; height:22px; border-radius:5px; background:#F2B53C;
       box-shadow:0 0 20px rgba(242,181,60,0.35); transform-origin:50% 100%; }
 
   </style>
   <div id="root" data-composition-id="nada" data-width="1080" data-height="1920">
-    <div class="stage" id="s2-stage">
-      <div class="fig other" id="s2-o1" data-layout-ignore style="left:170px;top:1184.4px"><div class="limb thigh back" id="s2-o1-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s2-o1-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s2-o1-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s2-o1-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s2-o1-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s2-o1-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s2-o1-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s2-o1-rf" style="left:0;top:60px"></div></div></div>
-      <div class="fig other" id="s2-o2" data-layout-ignore style="left:290px;top:1177.1px"><div class="limb thigh back" id="s2-o2-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s2-o2-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s2-o2-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s2-o2-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s2-o2-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s2-o2-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s2-o2-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s2-o2-rf" style="left:0;top:60px"></div></div></div>
-      <div class="fig other" id="s2-o3" data-layout-ignore style="left:880px;top:1184.4px"><div class="limb thigh back" id="s2-o3-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s2-o3-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s2-o3-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s2-o3-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s2-o3-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s2-o3-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s2-o3-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s2-o3-rf" style="left:0;top:60px"></div></div></div>
+    <div class="stage" id="s4-stage">
+      <div class="fig other" id="s4-o1" data-layout-ignore style="left:170px;top:1184.4px"><div class="limb thigh back" id="s4-o1-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s4-o1-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s4-o1-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s4-o1-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s4-o1-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s4-o1-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s4-o1-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s4-o1-rf" style="left:0;top:60px"></div></div></div>
+      <div class="fig other" id="s4-o2" data-layout-ignore style="left:290px;top:1177.1px"><div class="limb thigh back" id="s4-o2-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s4-o2-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s4-o2-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s4-o2-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s4-o2-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s4-o2-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s4-o2-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s4-o2-rf" style="left:0;top:60px"></div></div></div>
+      <div class="fig other" id="s4-o3" data-layout-ignore style="left:880px;top:1184.4px"><div class="limb thigh back" id="s4-o3-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s4-o3-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s4-o3-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s4-o3-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s4-o3-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s4-o3-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s4-o3-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s4-o3-rf" style="left:0;top:60px"></div></div></div>
       <div class="pool" style="left:540px;top:1330px;width:420px;margin-left:-210px;"></div>
-      <div class="fig hero" id="s2-h" data-layout-ignore style="left:520px;top:1148.0px"><div class="limb thigh back" id="s2-h-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s2-h-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s2-h-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s2-h-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s2-h-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s2-h-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s2-h-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s2-h-rf" style="left:0;top:60px"></div></div></div>
-      <div id="s2-block"></div>
-      <div class="pill-anchor" style="left:632px;top:1176px"><div class="pill gold tail" id="s2-p1">+1%</div></div>
-      <div class="pill-anchor" style="left:300px;top:905px"><div class="pill line" id="s2-p0">0 APLAUSOS</div></div>
+      <div class="fig hero" id="s4-h" data-layout-ignore style="left:520px;top:1148.0px"><div class="limb thigh back" id="s4-h-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s4-h-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s4-h-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s4-h-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s4-h-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s4-h-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s4-h-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s4-h-rf" style="left:0;top:60px"></div></div></div>
+      <div id="s4-block"></div>
+      <div class="pill-anchor" style="left:632px;top:1176px"><div class="pill gold tail" id="s4-p1">+1%</div></div>
+      <div class="pill-anchor" style="left:300px;top:905px"><div class="pill line" id="s4-p0">0 APLAUSOS</div></div>
     </div>
   </div>
   <script>
@@ -66,15 +76,15 @@
         tl.fromTo(sel, { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, ease: "power2.out" }, 0);
       }
 
-      enter("#s2-stage");
-      ["#s2-o1", "#s2-o2", "#s2-o3"].forEach((s, i) => tl.set(s, { scale: [0.8, 0.84, 0.8][i] }, 0));
-      tl.set("#s2-h", { scale: 1 }, 0);
-      ["s2-o1", "s2-o2", "s2-o3"].forEach(id => pose(id, "crossed", 0, 0));
-      pose("s2-h", "reach", 0, 0);
-      tl.fromTo("#s2-block", { scaleY: 0 }, { scaleY: 1, duration: 0.3, ease: "back.out(2)" }, 0.15);
-      pop("#s2-p1", 0.542);
-      pose("s2-h", "stand", 1.311, 0.3);
-      pop("#s2-p0", 3.375);
+      enter("#s4-stage");
+      ["#s4-o1", "#s4-o2", "#s4-o3"].forEach((s, i) => tl.set(s, { scale: [0.8, 0.84, 0.8][i] }, 0));
+      tl.set("#s4-h", { scale: 1 }, 0);
+      ["s4-o1", "s4-o2", "s4-o3"].forEach(id => pose(id, "crossed", 0, 0));
+      pose("s4-h", "reach", 0, 0);
+      tl.fromTo("#s4-block", { scaleY: 0 }, { scaleY: 1, duration: 0.3, ease: "back.out(2)" }, 0.1);
+      pop("#s4-p1", 0.542);
+      pose("s4-h", "stand", 1.311, 0.3);
+      pop("#s4-p0", 2.912);
       window.__timelines["nada"] = tl;
     })();
   </script>

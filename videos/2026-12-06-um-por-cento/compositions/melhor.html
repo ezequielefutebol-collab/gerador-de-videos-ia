@@ -15,6 +15,16 @@
       background:inherit; border-right:inherit; border-bottom:inherit; transform:rotate(45deg); }
     .obj { position:absolute; border:4px solid #EDEDEB; border-radius:10px; }
     .coin { position:absolute; width:56px; height:18px; margin-left:-28px; border-radius:50%; background:#F2B53C; border:2px solid #8E5F0A; border-top-color:#FFE19A; }
+    .qmark { position:absolute; text-align:center; font-family:"Archivo Black", sans-serif; line-height:1; color:#F2B53C;
+      opacity:0.22; text-shadow:0 0 60px rgba(242,181,60,0.35); transform-origin:50% 60%; }
+    .comment { position:absolute; display:flex; align-items:center; gap:22px; padding:24px 30px; border-radius:30px;
+      background:#F4F4F2; box-shadow:0 0 40px rgba(255,255,255,0.18); transform-origin:15% 100%; }
+    .comment::after { content:""; position:absolute; left:48px; bottom:-20px; border:12px solid transparent;
+      border-top:14px solid #F4F4F2; border-left:14px solid #F4F4F2; }
+    .comment .cico { flex:0 0 auto; width:64px; height:48px; border-radius:16px; background:#F2B53C; display:flex;
+      align-items:center; justify-content:center; gap:7px; }
+    .comment .cico i { width:9px; height:9px; border-radius:50%; background:#0B0B0C; }
+    .comment .ctext { font:400 38px/1.12 "Archivo Black", sans-serif; color:#0B0B0C; text-transform:uppercase; }
     .clock { position:absolute; border-radius:50%; border:5px solid #EDEDEB; }
     .hand { position:absolute; left:50%; bottom:50%; border-radius:6px; background:#EDEDEB; transform-origin:50% 100%; }
     .hand.hh { width:9px; margin-left:-4.5px; }
@@ -32,19 +42,19 @@
     .fig .torso { position:absolute; left:-23px; top:-136px; width:46px; height:150px; border-radius:23px; background:var(--c); }
     .fig .head { position:absolute; left:-32px; top:-214px; width:64px; height:64px; border-radius:50%; background:var(--c); }
 
-    #s3-chart { position:absolute; left:0; top:0; width:1080px; height:1330px; overflow:visible; }
-    #s3-count { font-size:58px; padding:18px 36px 16px; }
+    #s6-chart { position:absolute; left:0; top:0; width:1080px; height:1330px; overflow:visible; }
+    #s6-count { font-size:58px; padding:18px 36px 16px; }
 
   </style>
   <div id="root" data-composition-id="melhor" data-width="1080" data-height="1920">
-    <div class="stage" id="s3-stage">
-      <svg id="s3-chart" viewBox="0 0 1080 1330">
+    <div class="stage" id="s6-stage">
+      <svg id="s6-chart" viewBox="0 0 1080 1330">
         <polyline points="220,690 220,1250 890,1250" fill="none" stroke="#8C8C90" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-        <polyline id="s3-curve" points="220.0,1250.0 228.8,1249.3 237.5,1248.5 246.3,1247.7 255.1,1246.8 263.8,1245.9 272.6,1245.0 281.4,1244.0 290.1,1243.0 298.9,1241.9 307.7,1240.7 316.4,1239.5 325.2,1238.2 334.0,1236.9 342.7,1235.5 351.5,1234.0 360.3,1232.5 369.0,1230.8 377.8,1229.1 386.6,1227.3 395.3,1225.4 404.1,1223.4 412.9,1221.4 421.6,1219.2 430.4,1216.9 439.2,1214.4 447.9,1211.9 456.7,1209.2 465.5,1206.4 474.2,1203.4 483.0,1200.3 491.8,1197.0 500.5,1193.6 509.3,1190.0 518.1,1186.2 526.8,1182.2 535.6,1178.0 544.4,1173.6 553.2,1169.0 561.9,1164.1 570.7,1159.0 579.5,1153.6 588.2,1148.0 597.0,1142.0 605.8,1135.8 614.5,1129.2 623.3,1122.3 632.1,1115.1 640.8,1107.5 649.6,1099.5 658.4,1091.0 667.1,1082.2 675.9,1072.9 684.7,1063.1 693.4,1052.9 702.2,1042.1 711.0,1030.7 719.7,1018.8 728.5,1006.3 737.3,993.1 746.0,979.3 754.8,964.7 763.6,949.5 772.3,933.4 781.1,916.5 789.9,898.8 798.6,880.1 807.4,860.5 816.2,839.9 824.9,818.2 833.7,795.5 842.5,771.6 851.2,746.4 860.0,720.0" fill="none" stroke="#F2B53C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+        <polyline id="s6-curve" points="220.0,1250.0 228.8,1249.3 237.5,1248.5 246.3,1247.7 255.1,1246.8 263.8,1245.9 272.6,1245.0 281.4,1244.0 290.1,1243.0 298.9,1241.9 307.7,1240.7 316.4,1239.5 325.2,1238.2 334.0,1236.9 342.7,1235.5 351.5,1234.0 360.3,1232.5 369.0,1230.8 377.8,1229.1 386.6,1227.3 395.3,1225.4 404.1,1223.4 412.9,1221.4 421.6,1219.2 430.4,1216.9 439.2,1214.4 447.9,1211.9 456.7,1209.2 465.5,1206.4 474.2,1203.4 483.0,1200.3 491.8,1197.0 500.5,1193.6 509.3,1190.0 518.1,1186.2 526.8,1182.2 535.6,1178.0 544.4,1173.6 553.2,1169.0 561.9,1164.1 570.7,1159.0 579.5,1153.6 588.2,1148.0 597.0,1142.0 605.8,1135.8 614.5,1129.2 623.3,1122.3 632.1,1115.1 640.8,1107.5 649.6,1099.5 658.4,1091.0 667.1,1082.2 675.9,1072.9 684.7,1063.1 693.4,1052.9 702.2,1042.1 711.0,1030.7 719.7,1018.8 728.5,1006.3 737.3,993.1 746.0,979.3 754.8,964.7 763.6,949.5 772.3,933.4 781.1,916.5 789.9,898.8 798.6,880.1 807.4,860.5 816.2,839.9 824.9,818.2 833.7,795.5 842.5,771.6 851.2,746.4 860.0,720.0" fill="none" stroke="#F2B53C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
-      <div class="fig hero" id="s3-h" data-layout-ignore style="left:130px;top:1217.2px"><div class="limb thigh back" id="s3-h-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s3-h-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s3-h-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s3-h-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s3-h-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s3-h-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s3-h-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s3-h-rf" style="left:0;top:60px"></div></div></div>
-      <div class="pill-anchor" style="left:660px;top:1172px"><div class="pill line" id="s3-pd">365 DIAS</div></div>
-      <div class="pill-anchor" style="left:430px;top:760px"><div class="pill gold" id="s3-count">1,0x</div></div>
+      <div class="fig hero" id="s6-h" data-layout-ignore style="left:130px;top:1217.2px"><div class="limb thigh back" id="s6-h-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s6-h-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s6-h-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s6-h-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s6-h-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s6-h-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s6-h-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s6-h-rf" style="left:0;top:60px"></div></div></div>
+      <div class="pill-anchor" style="left:660px;top:1172px"><div class="pill line" id="s6-pd">365 DIAS</div></div>
+      <div class="pill-anchor" style="left:430px;top:760px"><div class="pill gold" id="s6-count">1,0x</div></div>
     </div>
   </div>
   <script>
@@ -65,18 +75,18 @@
         tl.fromTo(sel, { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, ease: "power2.out" }, 0);
       }
 
-      enter("#s3-stage");
-      tl.set("#s3-h", { scale: 0.62 }, 0); pose("s3-h", "stand", 0, 0);
-      const cv = document.querySelector("#s3-curve"); const len = cv.getTotalLength();
-      tl.fromTo(cv, { strokeDasharray: len, strokeDashoffset: len }, { strokeDashoffset: 0, duration: 2.59, ease: "power1.in" }, 0.273);
-      pop("#s3-pd", 2.083);
-      pose("s3-h", "point", 2.859, 0.3);
-      pop("#s3-count", 2.859);
-      const c3 = { v: 1 }; const el3 = document.querySelector("#s3-count");
-      tl.fromTo(c3, { v: 1 }, { v: 37.8, duration: 1.83, ease: "power2.in",
-        onUpdate: () => { el3.textContent = c3.v.toFixed(1).replace(".", ",") + "x"; } }, 3.051);
-      tl.fromTo("#s3-count", { scale: 1 }, { scale: 1.1, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 4.876);
-      pose("s3-h", "victory", 4.8260000000000005, 0.35);
+      enter("#s6-stage");
+      tl.set("#s6-h", { scale: 0.62 }, 0); pose("s6-h", "stand", 0, 0);
+      const cv = document.querySelector("#s6-curve"); const len = cv.getTotalLength();
+      tl.fromTo(cv, { strokeDasharray: len, strokeDashoffset: len }, { strokeDashoffset: 0, duration: 2.50, ease: "power1.in" }, 0.238);
+      pop("#s6-pd", 1.942);
+      pose("s6-h", "point", 2.735, 0.3);
+      pop("#s6-count", 2.735);
+      const c6 = { v: 1 }; const el6 = document.querySelector("#s6-count");
+      tl.fromTo(c6, { v: 1 }, { v: 37.8, duration: 1.82, ease: "power2.in",
+        onUpdate: () => { el6.textContent = c6.v.toFixed(1).replace(".", ",") + "x"; } }, 2.927);
+      tl.fromTo("#s6-count", { scale: 1 }, { scale: 1.1, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 4.752);
+      pose("s6-h", "victory", 4.702, 0.35);
       window.__timelines["melhor"] = tl;
     })();
   </script>

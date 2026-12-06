@@ -1,12 +1,11 @@
-# REVIEW: 1% melhor por dia (vídeo de 06/12)
+# REVIEW: 1% melhor por dia (vídeo de 06/12, v2 com gancho e pergunta final)
 
-Render: `renders/um-por-cento.mp4`, 1080x1920, 30 fps, 30,7 s, 5,1 MB. Primeiro vídeo da rotina diária, feito à mão.
+Render: `renders/um-por-cento.mp4`, 1080x1920, 30 fps, 33,7 s. **Modelo da rotina diária** (`build.py` com `qmark` e `comment`).
 
-- Voz grátis local (Kokoro `pm_alex`, `tools/narrar_local.py`): créditos do ElevenLabs esgotados até 27/12.
-  Tempos por frase exatos; palavras dentro da frase estimadas pelo tamanho.
-- Trilha da biblioteca: `tensao-piano-ascendente.mp3` (`tools/trilha.py`).
-- Contas: 1,01^365 = 37,8 (narrado "quase trinta e oito vezes"); 0,99^365 = 0,026 (contador mostra 0,03x).
-- `check`: 0 erros. Avisos mantidos: contraste das palavras ainda não faladas; legenda inteira num arquivo.
-- Som medido, não ouvido: −14,6 LUFS, true peak −1 dBTP, sem clipping.
-- Corrigido na revisão: etiqueta "365 DIAS" no topo da tela (chaves extras no Python → `top:{576}px`), "+1% HOJE" fora da
-  zona segura, cartão "R$ 1" curto demais para ler.
+Estrutura: pergunta-gancho acesa no frame 0 ("Como ficar trinta e oito vezes melhor em um ano?") → "Sem talento. Sem sorte.
+Sem virada." → laço aberto ("A resposta é tão pequena que quase todo mundo ignora.") → 1% que ninguém aplaude → quebra de
+padrão com flash e fórmula ("Mas faz a conta comigo.", 1,01^365) → resposta: 37,8x (curva) → 0,03x (bateria) → página,
+flexão, real → pergunta para comentários no balão ("Qual é o seu 1% de hoje?") até o último frame, sem fade.
+
+- Voz grátis (Kokoro `pm_alex`); trilha da biblioteca. Contas: 1,01^365 = 37,8; 0,99^365 = 0,026.
+- `check`: 0 erros (aviso mantido: legenda inteira num arquivo). Som medido: −14,8 LUFS, true peak −1 dBTP, sem clipping.

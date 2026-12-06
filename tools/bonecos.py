@@ -50,6 +50,17 @@ def pool(x, y=F, w=420, pid=None, opacity=None):
     o = f"opacity:{opacity};" if opacity is not None else ""
     return f'<div class="pool"{i} style="left:{x}px;top:{y}px;width:{w}px;margin-left:{-w // 2}px;{o}"></div>'
 
+def qmark(qid, x, y, size=260):
+    """Interrogação dourada grande atrás do herói, para o gancho-pergunta (centrada em x, topo em y)."""
+    return (f'<div class="qmark" id="{qid}" style="left:{x - size // 2}px;top:{y}px;width:{size}px;font-size:{size}px">?</div>')
+
+
+def comment(cid, text, x, y, w=640):
+    """Balão de comentário (pergunta final para gerar comentários). Centrado em x, topo em y. Texto ≤ 2 linhas."""
+    return (f'<div class="comment" id="{cid}" style="left:{x - w // 2}px;top:{y}px;width:{w}px">'
+            f'<div class="cico"><i></i><i></i><i></i></div><div class="ctext">{text}</div></div>')
+
+
 def clock(cid, x, y, d=140):
     return (f'<div class="clock" style="left:{x - d // 2}px;top:{y - d // 2}px;width:{d}px;height:{d}px">'
             f'<div class="hand hh" id="{cid}-hh" style="height:{d * 0.27:.0f}px"></div>'
@@ -71,6 +82,16 @@ COMMON_CSS = f"""
       background:inherit; border-right:inherit; border-bottom:inherit; transform:rotate(45deg); }}
     .obj {{ position:absolute; border:4px solid #EDEDEB; border-radius:10px; }}
     .coin {{ position:absolute; width:56px; height:18px; margin-left:-28px; border-radius:50%; background:{GOLD}; border:2px solid #8E5F0A; border-top-color:#FFE19A; }}
+    .qmark {{ position:absolute; text-align:center; font-family:"Archivo Black", sans-serif; line-height:1; color:{GOLD};
+      opacity:0.22; text-shadow:0 0 60px rgba(242,181,60,0.35); transform-origin:50% 60%; }}
+    .comment {{ position:absolute; display:flex; align-items:center; gap:22px; padding:24px 30px; border-radius:30px;
+      background:{INK}; box-shadow:0 0 40px rgba(255,255,255,0.18); transform-origin:15% 100%; }}
+    .comment::after {{ content:""; position:absolute; left:48px; bottom:-20px; border:12px solid transparent;
+      border-top:14px solid {INK}; border-left:14px solid {INK}; }}
+    .comment .cico {{ flex:0 0 auto; width:64px; height:48px; border-radius:16px; background:{GOLD}; display:flex;
+      align-items:center; justify-content:center; gap:7px; }}
+    .comment .cico i {{ width:9px; height:9px; border-radius:50%; background:#0B0B0C; }}
+    .comment .ctext {{ font:400 38px/1.12 "Archivo Black", sans-serif; color:#0B0B0C; text-transform:uppercase; }}
     .clock {{ position:absolute; border-radius:50%; border:5px solid #EDEDEB; }}
     .hand {{ position:absolute; left:50%; bottom:50%; border-radius:6px; background:#EDEDEB; transform-origin:50% 100%; }}
     .hand.hh {{ width:9px; margin-left:-4.5px; }}
@@ -155,18 +176,25 @@ class Video:
         """Coloca o efeito para o pico cair 1 frame depois da imagem."""
         self.sfx.append((sid, f, round(picture_t + 0.033 - peak, 3), vol, dur))
 
-    def captions_html(self, groups):
+    def captions_html(self, groups, prelit=(0,)):
+        """prelit: grupos já acesos no frame 0 (o gancho vira a capa do vídeo); a palavra só ganha força ao ser falada."""
         groups_html, js = [], []
         for gi, (l1, l2, style, keys) in enumerate(groups):
             sid = self.order[gi]
             s0, d = self.start[sid], self.dur[sid]
+            lit = gi in prelit
             def words_html(rng, cls):
                 if not rng:
                     return ""
                 spans = []
                 for i in range(rng[0], rng[1] + 1):
+                    c = keys.get(i, INK)
+                    if lit:
+                        spans.append(f'<span class="w" id="w{i}" style="color:{c};opacity:0.72">{self.words[i]["text"]}</span>')
+                        js.append(f'tl.to("#w{i}", {{ opacity: 1, duration: 0.1, ease: "none" }}, {self.wt(i)});')
+                        continue
                     spans.append(f'<span class="w" id="w{i}">{self.words[i]["text"]}</span>')
-                    js.append(f'tl.to("#w{i}", {{ color: "{keys.get(i, INK)}", duration: 0.1, ease: "none" }}, {self.wt(i)});')
+                    js.append(f'tl.to("#w{i}", {{ color: "{c}", duration: 0.1, ease: "none" }}, {self.wt(i)});')
                     js.append(f'tl.fromTo("#w{i}", {{ filter: "blur(4px)" }}, {{ filter: "blur(0px)", duration: 0.12, ease: "power2.out", immediateRender: false }}, {self.wt(i)});')
                 return f'<div class="{cls}">{" ".join(spans)}</div>'
             groups_html.append(f'    <div class="cap clip" id="cap{gi}" data-start="{s0}" data-duration="{d}" data-track-index="0">'
@@ -208,14 +236,14 @@ class Video:
             x += w + rnd.randint(4, 26)
         return f'<svg xmlns="http://www.w3.org/2000/svg" width="{W + 160}" height="{base}" viewBox="-80 0 {W + 160} {base}">{"".join(rects)}</svg>'
 
-    def write(self, captions, music_dur, narr_dur, narr_vol=0.75, music_vol=0.18, sky_seed=(3, 9)):
+    def write(self, captions, music_dur, narr_dur, narr_vol=0.75, music_vol=0.18, sky_seed=(3, 9), prelit=(0,), fade=True):
         R = self.root
         os.makedirs(os.path.join(R, "compositions"), exist_ok=True)
         open(os.path.join(R, "assets/skyline-longe.svg"), "w").write(self.skyline(sky_seed[0], 380, 760, "#1C1C1F", "#26262A"))
         open(os.path.join(R, "assets/skyline-perto.svg"), "w").write(self.skyline(sky_seed[1], 200, 520, "#202024", "#2C2C31"))
         for s, html in self.scenes.items():
             open(os.path.join(R, "compositions", f"{s}.html"), "w").write(html)
-        open(os.path.join(R, "compositions", "legendas.html"), "w").write(self.captions_html(captions))
+        open(os.path.join(R, "compositions", "legendas.html"), "w").write(self.captions_html(captions, prelit))
         lanes_end, sfx_html = {}, []
         for sid, f, t0, vol, d in sorted(self.sfx, key=lambda s: s[2]):
             lane = 5
@@ -228,6 +256,7 @@ class Video:
         data-duration="{self.dur[s]}" data-track-index="1" data-track-kind="graphics" data-width="{W}" data-height="{H}" style="z-index:{i + 2}"></div>'''
                  for i, s in enumerate(self.order)]
         END = self.end
+        fade_js = (f'      tl.fromTo("#fade", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.45, ease: "power2.in" }}, {round(END - 0.5, 2)});\n' if fade else "")
         index = f"""<!doctype html>
 <html lang="pt-BR">
   <head>
@@ -273,8 +302,7 @@ class Video:
       const tl = gsap.timeline({{ paused: true }});
       tl.fromTo("#sky-far", {{ x: 0 }}, {{ x: -30, duration: {END}, ease: "none" }}, 0);
       tl.fromTo("#sky-near", {{ x: 0 }}, {{ x: -70, duration: {END}, ease: "none" }}, 0);
-      tl.fromTo("#fade", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.45, ease: "power2.in" }}, {round(END - 0.5, 2)});
-      window.__timelines["main"] = tl;
+{fade_js}      window.__timelines["main"] = tl;
     </script>
   </body>
 </html>

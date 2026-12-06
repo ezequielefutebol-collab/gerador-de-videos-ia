@@ -15,6 +15,16 @@
       background:inherit; border-right:inherit; border-bottom:inherit; transform:rotate(45deg); }
     .obj { position:absolute; border:4px solid #EDEDEB; border-radius:10px; }
     .coin { position:absolute; width:56px; height:18px; margin-left:-28px; border-radius:50%; background:#F2B53C; border:2px solid #8E5F0A; border-top-color:#FFE19A; }
+    .qmark { position:absolute; text-align:center; font-family:"Archivo Black", sans-serif; line-height:1; color:#F2B53C;
+      opacity:0.22; text-shadow:0 0 60px rgba(242,181,60,0.35); transform-origin:50% 60%; }
+    .comment { position:absolute; display:flex; align-items:center; gap:22px; padding:24px 30px; border-radius:30px;
+      background:#F4F4F2; box-shadow:0 0 40px rgba(255,255,255,0.18); transform-origin:15% 100%; }
+    .comment::after { content:""; position:absolute; left:48px; bottom:-20px; border:12px solid transparent;
+      border-top:14px solid #F4F4F2; border-left:14px solid #F4F4F2; }
+    .comment .cico { flex:0 0 auto; width:64px; height:48px; border-radius:16px; background:#F2B53C; display:flex;
+      align-items:center; justify-content:center; gap:7px; }
+    .comment .cico i { width:9px; height:9px; border-radius:50%; background:#0B0B0C; }
+    .comment .ctext { font:400 38px/1.12 "Archivo Black", sans-serif; color:#0B0B0C; text-transform:uppercase; }
     .clock { position:absolute; border-radius:50%; border:5px solid #EDEDEB; }
     .hand { position:absolute; left:50%; bottom:50%; border-radius:6px; background:#EDEDEB; transform-origin:50% 100%; }
     .hand.hh { width:9px; margin-left:-4.5px; }
@@ -33,13 +43,11 @@
     .fig .head { position:absolute; left:-32px; top:-214px; width:64px; height:64px; border-radius:50%; background:var(--c); }
 
   </style>
-  <div id="root" data-composition-id="hoje" data-width="1080" data-height="1920">
-    <div class="stage" id="s1-stage">
-      <div class="fig other" id="s1-o" data-layout-ignore style="left:300px;top:1169.8px"><div class="limb thigh back" id="s1-o-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s1-o-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s1-o-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s1-o-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s1-o-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s1-o-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s1-o-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s1-o-rf" style="left:0;top:60px"></div></div></div>
-      <div class="pool" id="s1-pool" style="left:640px;top:1330px;width:420px;margin-left:-210px;"></div>
-      <div class="fig hero" id="s1-h" data-layout-ignore style="left:640px;top:1148.0px"><div class="limb thigh back" id="s1-h-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s1-h-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s1-h-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s1-h-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s1-h-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s1-h-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s1-h-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s1-h-rf" style="left:0;top:60px"></div></div></div>
-      <div class="pill-anchor" style="left:300px;top:900px"><div class="pill line tail" id="s1-pa">AMANHÃ</div></div>
-      <div class="pill-anchor" style="left:640px;top:850px"><div class="pill gold tail" id="s1-ph">+1% HOJE</div></div>
+  <div id="root" data-composition-id="comenta" data-width="1080" data-height="1920">
+    <div class="stage" id="s9-stage">
+      <div class="comment" id="s9-c" style="left:240px;top:700px;width:640px"><div class="cico"><i></i><i></i><i></i></div><div class="ctext">Qual é o seu 1% de hoje?</div></div>
+      <div class="pool" id="s9-pool" style="left:300px;top:1330px;width:420px;margin-left:-210px;"></div>
+      <div class="fig hero" id="s9-h" data-layout-ignore style="left:300px;top:1166.2px"><div class="limb thigh back" id="s9-h-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s9-h-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s9-h-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s9-h-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s9-h-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s9-h-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s9-h-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s9-h-rf" style="left:0;top:60px"></div></div></div>
     </div>
   </div>
   <script>
@@ -60,15 +68,13 @@
         tl.fromTo(sel, { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, ease: "power2.out" }, 0);
       }
 
-      tl.set("#s1-o", { scale: 0.88 }, 0); tl.set("#s1-h", { scale: 1 }, 0);
-      pose("s1-o", "crossed", 0, 0); pose("s1-h", "stand", 0, 0);
-      tl.fromTo("#s1-stage", { scale: 1 }, { scale: 1.035, duration: 5.129, ease: "none", transformOrigin: "60% 80%" }, 0);
-      pop("#s1-pa", 2.003);
-      tl.to(["#s1-o", "#s1-pa"], { opacity: 0.35, duration: 0.3 }, 2.651);
-      tl.fromTo("#s1-pool", { opacity: 0.3 }, { opacity: 1, duration: 0.5 }, 4.499);
-      pose("s1-h", "akimbo", 4.399, 0.3);
-      pop("#s1-ph", 4.499);
-      window.__timelines["hoje"] = tl;
+      enter("#s9-stage");
+      tl.set("#s9-h", { scale: 0.9 }, 0); pose("s9-h", "stand", 0, 0);
+      tl.fromTo("#s9-c", { scale: 0.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.45, ease: "back.out(1.7)" }, 0.493);
+      pose("s9-h", "point", 0.593, 0.3);
+      tl.fromTo("#s9-pool", { opacity: 0.4 }, { opacity: 1, duration: 0.5 }, 2.607);
+      tl.fromTo("#s9-c", { scale: 1 }, { scale: 1.05, duration: 0.14, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 2.607);
+      window.__timelines["comenta"] = tl;
     })();
   </script>
 </template>

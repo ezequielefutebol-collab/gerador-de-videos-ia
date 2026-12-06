@@ -15,6 +15,16 @@
       background:inherit; border-right:inherit; border-bottom:inherit; transform:rotate(45deg); }
     .obj { position:absolute; border:4px solid #EDEDEB; border-radius:10px; }
     .coin { position:absolute; width:56px; height:18px; margin-left:-28px; border-radius:50%; background:#F2B53C; border:2px solid #8E5F0A; border-top-color:#FFE19A; }
+    .qmark { position:absolute; text-align:center; font-family:"Archivo Black", sans-serif; line-height:1; color:#F2B53C;
+      opacity:0.22; text-shadow:0 0 60px rgba(242,181,60,0.35); transform-origin:50% 60%; }
+    .comment { position:absolute; display:flex; align-items:center; gap:22px; padding:24px 30px; border-radius:30px;
+      background:#F4F4F2; box-shadow:0 0 40px rgba(255,255,255,0.18); transform-origin:15% 100%; }
+    .comment::after { content:""; position:absolute; left:48px; bottom:-20px; border:12px solid transparent;
+      border-top:14px solid #F4F4F2; border-left:14px solid #F4F4F2; }
+    .comment .cico { flex:0 0 auto; width:64px; height:48px; border-radius:16px; background:#F2B53C; display:flex;
+      align-items:center; justify-content:center; gap:7px; }
+    .comment .cico i { width:9px; height:9px; border-radius:50%; background:#0B0B0C; }
+    .comment .ctext { font:400 38px/1.12 "Archivo Black", sans-serif; color:#0B0B0C; text-transform:uppercase; }
     .clock { position:absolute; border-radius:50%; border:5px solid #EDEDEB; }
     .hand { position:absolute; left:50%; bottom:50%; border-radius:6px; background:#EDEDEB; transform-origin:50% 100%; }
     .hand.hh { width:9px; margin-left:-4.5px; }
@@ -32,19 +42,22 @@
     .fig .torso { position:absolute; left:-23px; top:-136px; width:46px; height:150px; border-radius:23px; background:var(--c); }
     .fig .head { position:absolute; left:-32px; top:-214px; width:64px; height:64px; border-radius:50%; background:var(--c); }
 
-    #s7-card { position:absolute; left:340px; top:700px; width:400px; height:110px; border:4px solid #EDEDEB; border-radius:20px;
-      background:rgba(10,10,11,0.85); transform-origin:50% 50%; }
-    .day { position:absolute; left:0; right:0; top:34px; text-align:center; font:400 40px/1 "Archivo Black", sans-serif; }
-    #s7-d1 { color:#F4F4F2; } #s7-d2 { color:#F2B53C; opacity:0; }
-    #s7-ring { position:absolute; left:280px; top:870px; width:520px; height:520px; }
+    #s3-dot { position:absolute; left:691px; top:1312px; width:18px; height:18px; border-radius:4px; background:#F2B53C;
+      box-shadow:0 0 16px rgba(242,181,60,0.5); }
+    #s3-lens { position:absolute; left:590px; top:1030px; width:220px; height:220px; border-radius:50%; border:8px solid #EDEDEB;
+      background:rgba(255,255,255,0.04); transform-origin:50% 50%; }
+    #s3-lens::after { content:""; position:absolute; left:170px; top:190px; width:16px; height:110px; border-radius:8px; background:#EDEDEB;
+      transform:rotate(-40deg); transform-origin:50% 0; }
 
   </style>
-  <div id="root" data-composition-id="repete" data-width="1080" data-height="1920">
-    <div class="stage" id="s7-stage">
-      <svg id="s7-ring" viewBox="0 0 520 520"><circle cx="260" cy="260" r="244" fill="none" stroke="#F2B53C" stroke-width="5" stroke-linecap="round" stroke-dasharray="1380 154" transform="rotate(-80 260 260)"/><polygon points="236,0 276,16 236,36" fill="#F2B53C" transform="translate(-6 -2)"/></svg>
-      <div class="pool" id="s7-pool" style="left:540px;top:1330px;width:560px;margin-left:-280px;"></div>
-      <div class="fig hero" id="s7-h" data-layout-ignore style="left:540px;top:1166.2px"><div class="limb thigh back" id="s7-h-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s7-h-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s7-h-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s7-h-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s7-h-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s7-h-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s7-h-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s7-h-rf" style="left:0;top:60px"></div></div></div>
-      <div id="s7-card"><div class="day" id="s7-d1">HOJE +1%</div><div class="day" id="s7-d2">AMANHÃ +1%</div></div>
+  <div id="root" data-composition-id="promessa" data-width="1080" data-height="1920">
+    <div class="stage" id="s3-stage">
+      <div class="fig other" id="s3-o1" data-layout-ignore style="left:-120px;top:1184.4px"><div class="limb thigh back" id="s3-o1-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s3-o1-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s3-o1-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s3-o1-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s3-o1-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s3-o1-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s3-o1-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s3-o1-rf" style="left:0;top:60px"></div></div></div>
+      <div class="fig other" id="s3-o2" data-layout-ignore style="left:-260px;top:1177.1px"><div class="limb thigh back" id="s3-o2-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s3-o2-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s3-o2-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s3-o2-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s3-o2-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s3-o2-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s3-o2-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s3-o2-rf" style="left:0;top:60px"></div></div></div>
+      <div class="pool" style="left:420px;top:1330px;width:420px;margin-left:-210px;"></div>
+      <div class="fig hero" id="s3-h" data-layout-ignore style="left:420px;top:1157.1px"><div class="limb thigh back" id="s3-h-lt" style="left:-24px;top:-14px"><div class="limb thigh back2" id="s3-h-ls" style="left:0;top:74px"></div></div><div class="limb arm back" id="s3-h-la" style="left:-40px;top:-131px"><div class="limb arm back2" id="s3-h-lf" style="left:0;top:60px"></div></div><div class="torso"></div><div class="head"></div><div class="limb thigh" id="s3-h-rt" style="left:-4px;top:-14px"><div class="limb thigh2" id="s3-h-rs" style="left:0;top:74px"></div></div><div class="limb arm" id="s3-h-ra" style="left:14px;top:-131px"><div class="limb arm2" id="s3-h-rf" style="left:0;top:60px"></div></div></div>
+      <div id="s3-dot"></div>
+      <div id="s3-lens"></div>
     </div>
   </div>
   <script>
@@ -65,17 +78,16 @@
         tl.fromTo(sel, { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, ease: "power2.out" }, 0);
       }
 
-      enter("#s7-stage");
-      tl.set("#s7-h", { scale: 0.9 }, 0); pose("s7-h", "stand", 0, 0);
-      pop("#s7-card", 0.669);
-      pose("s7-h", "akimbo", 1.295, 0.3);
-      tl.to("#s7-card", { scaleY: 0, duration: 0.12, ease: "power2.in" }, 1.918);
-      tl.set("#s7-d1", { opacity: 0 }, 2.038); tl.set("#s7-d2", { opacity: 1 }, 2.038);
-      tl.to("#s7-card", { scaleY: 1, duration: 0.2, ease: "back.out(2)" }, 2.038);
-      tl.fromTo("#s7-ring", { opacity: 0, rotation: -120, scale: 0.8 }, { opacity: 1, rotation: 0, scale: 1, duration: 0.9, ease: "power3.out" }, 2.502);
-      tl.fromTo("#s7-pool", { opacity: 0.35 }, { opacity: 1, duration: 0.6 }, 2.502);
-      pose("s7-h", "victory", 2.452, 0.4, "back.out(1.3)");
-      window.__timelines["repete"] = tl;
+      enter("#s3-stage");
+      tl.set(["#s3-o1"], { scale: 0.8 }, 0); tl.set(["#s3-o2"], { scale: 0.84 }, 0); tl.set("#s3-h", { scale: 0.95 }, 0);
+      pose("s3-h", "point", 0, 0); pose("s3-o1", "run1", 0, 0); pose("s3-o2", "run2", 0, 0);
+      tl.fromTo("#s3-lens", { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.6)" }, 0.769);
+      tl.fromTo(["#s3-o1", "#s3-o2"], { x: 0 }, { x: 1500, duration: 2.94, ease: "none" }, 0.1);
+      for (let i = 0; i < 13; i++) {
+        pose("s3-o1", i % 2 ? "run1" : "run2", 0.1 + i * 0.22, 0.2, "none");
+        pose("s3-o2", i % 2 ? "run2" : "run1", 0.1 + i * 0.22, 0.2, "none");
+      }
+      window.__timelines["promessa"] = tl;
     })();
   </script>
 </template>
