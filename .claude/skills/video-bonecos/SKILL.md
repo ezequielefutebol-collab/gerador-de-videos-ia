@@ -108,3 +108,29 @@ Imagens e vídeos gerados por IA **não** são necessários neste formato (e o p
 - Fotos realistas, 3D, gradientes coloridos, glassmorphism, emojis no lugar de objetos desenhados.
 - Mais de duas cores de destaque; vermelho usado como enfeite.
 - Legenda fora da faixa segura ou texto que se move depois de pousar.
+
+## Rotina diária automática (tarefa agendada, sem ninguém olhando)
+
+Uma tarefa agendada abre uma sessão nova todo dia e pede um vídeo. Siga estes passos sem parar para perguntar:
+
+1. **Repositório**: trabalhe na branch `claude/heygen-hyperframes-skill-7v2rt1` de `ezequielefutebol-collab/gerador-de-videos-ia`
+   (é onde estão esta skill, `tools/` e `biblioteca/`). Se o repositório não estiver na sessão, anexe com `add_repo` (push) e clone.
+2. **Tema**: o primeiro item sem `[x]` em `videos/PAUTA.md`. Pasta: `videos/AAAA-MM-DD-<slug-do-tema>`.
+3. **Roteiro original** (pt-BR, falando com "você"): 6-8 cenas, 70-85 palavras, 30-35 s; todo número conferido com conta.
+   Salve em `roteiro.txt`: **uma frase curta por linha**, linha em branco entre cenas (o corte de cena cai ali).
+4. **Narração e trilha** (nunca gerar cobrança):
+   - Se as ferramentas do ElevenLabs estiverem disponíveis e `account_get_usage` mostrar **≥ 1.200** créditos livres
+     (`character_limit − character_count`): voz `ZXKUhnlfUSVLfD9wLfyd` (eleven_v4, 1 take), Scribe para os tempos, trilha
+     `eleven_music_v2_5` instrumental com a duração do vídeo (fluxo igual a `videos/foco-rotina`).
+   - Senão (padrão hoje): `pip install -q kokoro-onnx soundfile`, depois
+     `python3 tools/narrar_local.py videos/<pasta> videos/<pasta>/roteiro.txt` (voz `pm_alex`, gera `narracao.mp3` +
+     `transcript.json`) e `python3 tools/trilha.py videos/<pasta> <duração do vídeo>` (biblioteca, sem créditos).
+5. **Cenas**: `init` do HyperFrames na pasta, copie `gsap.min.js` de `videos/foco-rotina/assets/vendor/`, copie os SFX que
+   usar de `.claude/skills/media-use/audio/assets/sfx/`, escreva `build.py` com `tools/bonecos.py`
+   (modelo: `videos/foco-rotina/build.py`; ajuste `narr_dur`, `music_dur` e os índices de palavra ao novo transcript).
+6. **Qualidade**: `check --json` sem erros; `snapshot` de todas as cenas; corrija P0/P1 (texto cortado, etiqueta sobre boneco,
+   fora da zona segura); `render --quality delivery`; confira com `ffprobe` e `audio --json` (sem clipping, −16 a −12 LUFS).
+7. **Entrega**: `HASHTAGS.md` (5 hashtags, regras do `CLAUDE.md` da raiz), `REVIEW.md` curto, marque o tema em `PAUTA.md`,
+   commit e push na mesma branch (antes: `git fetch origin <branch> && git merge --no-edit FETCH_HEAD`).
+   Envie o MP4 com `SendUserFile` e termine com uma mensagem curta: título, o roteiro em tópicos e as 5 hashtags prontas para copiar.
+8. Se algo falhar sem conserto (render, rede), entregue o que deu e diga em uma linha o que faltou; nunca invente resultado.
