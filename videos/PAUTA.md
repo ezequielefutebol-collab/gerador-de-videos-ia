@@ -8,9 +8,9 @@ Para mudar a ordem ou incluir temas, é só editar esta lista. Tema livre = rote
 - [x] 2026-12-02 · Disciplina e dinheiro · `videos/disciplina-dinheiro`
 - [x] 2026-12-02 · Foco e rotina · `videos/foco-rotina`
 - [x] 2026-12-06 · 1% melhor por dia · `videos/2026-12-06-um-por-cento`
+- [x] 2026-12-07 · Celular e dopamina barata · MP4 entregue na sessão automática; arquivos do projeto perdidos (push recusado)
 
 ## Próximos
-- [ ] Celular e dopamina barata
 - [ ] Consistência vence intensidade
 - [ ] Gastar para parecer rico x construir patrimônio
 - [ ] Ler 10 páginas por dia (3.650 páginas por ano)
