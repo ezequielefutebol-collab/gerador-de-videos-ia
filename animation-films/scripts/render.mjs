@@ -4,6 +4,7 @@
 //   npm run render -- 33                 -> quick preview of style 33 (720x900) in out/
 //   npm run render -- ukiyo-e --final    -> full quality 2160x2700 master in out/
 //   npm run render -- 33 --frames        -> 6 check frames + one contact sheet in out/
+//   npm run render -- my-film --frames --at 60,300,890  -> chosen check frames (longer films)
 //   npm run render -- 33 --still 75      -> one PNG of frame 75
 //   npm run render -- all                -> previews of every style
 //   npm run render -- my-film --final    -> your own film from src/films (by its id)
@@ -27,7 +28,7 @@ const STYLES = [...catalog.matchAll(/^\s*s\("(\d\d)", "([a-z0-9-]+)", "([^"]+)",
 const args = process.argv.slice(2);
 const flag = (name) => args.includes(name);
 const value = (name) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] : undefined; };
-const picks = args.filter((a, i) => !a.startsWith("--") && !(i > 0 && ["--still", "--crf", "--out"].includes(args[i - 1])));
+const picks = args.filter((a, i) => !a.startsWith("--") && !(i > 0 && ["--still", "--crf", "--out", "--at"].includes(args[i - 1])));
 
 if (flag("--list") || !picks.length) {
   let fam = "";
@@ -70,14 +71,15 @@ for (const s of list) {
     console.log(`Saved ${out}`);
   } else if (flag("--frames")) {
     // Six frames across the story: before the kettle, tilting, mid-pour, nearly full, kettle leaving, steam.
-    const frames = [0, 20, 50, 75, 105, 149];
+    // --at 60,140,300 picks the frames (for films longer than 5 s); default: the six beats of the 5-second story.
+    const frames = value("--at") ? value("--at").split(",").map(Number) : [0, 20, 50, 75, 105, 149];
     const dir = path.join("out", `${s.id}_frames`);
     mkdirSync(path.join(root, dir), { recursive: true });
     for (const f of frames) run(["still", entry, s.id, path.join(dir, `${String(f).padStart(3, "0")}.png`), `--frame=${f}`, "--scale=0.5"]);
     const sheet = path.join("out", `${s.id}_sheet.png`);
     const inputs = frames.flatMap((f) => ["-i", path.join(dir, `${String(f).padStart(3, "0")}.png`)]);
     // The sheet needs a full ffmpeg on your PATH (Remotion's built-in one can't stack images). Without it you still get the 6 PNGs.
-    const r = spawnSync("ffmpeg", ["-y", "-loglevel", "error", ...inputs, "-filter_complex", "hstack=inputs=6", sheet], { cwd: root, stdio: "ignore" });
+    const r = spawnSync("ffmpeg", ["-y", "-loglevel", "error", ...inputs, "-filter_complex", `hstack=inputs=${frames.length}`, sheet], { cwd: root, stdio: "ignore" });
     console.log(r.status === 0 ? `Saved ${dir}/ and the contact sheet ${sheet}` : `Saved 6 frames in ${dir}/ (no ffmpeg found, so no contact sheet)`);
   } else {
     const final = flag("--final");

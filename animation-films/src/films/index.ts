@@ -11,6 +11,7 @@
 // Render it with:  npx remotion render src/index.ts my-coffee-film out/my-coffee-film.mp4 --scale=2 --crf=16
 import type React from "react";
 import { IdeiaCodigoPixelArt } from "./ideia-codigo-pixel-art";
+import { IdeiaSaudeStickFigure } from "./ideia-saude-stick-figure";
 
 export type Film = {
   id: string; // letters, numbers and dashes only
@@ -22,4 +23,5 @@ export type Film = {
 
 export const FILMS: Film[] = [
   { id: "ideia-codigo-pixel-art", component: IdeiaCodigoPixelArt },
+  { id: "ideia-saude-stick-figure", component: IdeiaSaudeStickFigure, durationInFrames: 900 }, // 30 s
 ];

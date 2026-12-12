@@ -41,6 +41,8 @@ Trabalhe em `animation-films/` e não pare para perguntar, a não ser que a idei
    - textos (só nos estilos 51, 52, 64, 70, 71, 84 e 85) curtos, corretos e dentro do quadro. A fonte pixel só tem A–Z ! . e espaço (sem acentos).
 5. **Final:** `npm run render -- <id> --final` (2160×2700, crf 16, ~20 s). Confira com `ffprobe` e uma tira de frames do MP4 (`ffmpeg -vf "select='not(mod(n\,15))',scale=270:-1,tile=10x1"`), copie para `renders/<id>.mp4` e entregue o arquivo ao usuário. Ofereça outro estilo ("agora em papercut").
 
+**Vídeo mais longo (10, 30, 60 s):** não estique a história de 5 s. Escreva `src/films/<ideia>-<N>s-story.ts` com a própria `storyAt(f)` e a tabela de beats no topo (gancho nos primeiros 3 s, uma virada, a construção, o resultado e um final que celebre), registre o filme com `durationInFrames` (30 s = 900) e confira com `npm run render -- <id> --frames --at 60,140,180,300,500,625,740,800,890` (escolha um frame por beat). Exemplo pronto: `ideia-saude-30s-story.ts` + `ideia-saude-stick-figure.tsx`. O render final de 30 s leva alguns minutos: rode em background.
+
 **Refazer em outro estilo:** mesma ideia, mesma tabela de beats e mesmo `-shapes.ts`, novo `src/films/<ideia>-<novo-estilo>.tsx`. Estilos 3D (57, 58, 59, 62, 80) usam meshes: veja `src/styles/3d/mesh.ts`.
 
 ## Regras de código e conteúdo
