@@ -23,7 +23,7 @@ O Chrome e o proxy já estão resolvidos em `remotion.config.ts` + `scripts/chro
 
 ## Regra de uso de contexto (obrigatória)
 **Nunca carregue os 39 estilos no contexto de uma vez.** Não leia `src/styles/**` inteiro, nem o README de 34 KB, nem o `catalog.ts` todo.
-1. **Estilo não especificado?** Rode `npm run list` (uma linha por estilo), sugira 3 que combinem com a ideia e pergunte.
+1. **Estilo não especificado?** Rode `npm run list` (uma linha por estilo), sugira 3 que combinem com a ideia e pergunte. Para *mostrar* os estilos, envie as folhas prontas `animation-styles/gallery/estilos-1..4.jpg` (frame 75 de cada estilo, com legenda); fotos individuais em `animation-styles/gallery/<NN>-<slug>.jpg`. Não precisa renderizar.
 2. **Estilo escolhido:** ache só o arquivo dele: `grep -n '"<slug>"' src/catalog.ts` → o campo de arquivo (ex. `screens/pixel.tsx`) → leia **apenas** `src/styles/<arquivo>` e os helpers que ele importa. Para refazer uma ideia que já existe, leia também `src/films/<ideia>-shapes.ts`.
 3. Mapeamento solto: "8-bit" → 64 pixel-art-rpg, "giz" → 02 chalkboard, "japonês" → 33 ukiyo-e, "massinha" → 62 claymation, "filme antigo" → 70/71, "sci-fi" → 84 hologram-hud, "papel recortado" → 24 red-papercut.
 
