@@ -1,0 +1,103 @@
+{
+ "accent": "red",
+ "seed": 7,
+ "scenes": [
+  {
+   "type": "product_hook",
+   "dur": 3.6,
+   "image": "produto.png",
+   "line1": "Esse pote pode",
+   "line2": "mudar seu treino",
+   "price": "R$ 39,90",
+   "say": "Esse pote de quarenta reais pode mudar o seu treino."
+  },
+  {
+   "type": "question",
+   "dur": 2.9,
+   "line1": "Treina pesado e a",
+   "accent1": "força",
+   "pill": "força travada",
+   "pill_icon": "dot",
+   "line2": "não",
+   "accent2": "sobe?",
+   "say": "Treina pesado e a força não sobe?"
+  },
+  {
+   "type": "statement",
+   "dur": 3.0,
+   "small": "Não é só treino.",
+   "big": "Falta",
+   "accent": "creatina?",
+   "say": "Não é só treino. Pode faltar creatina."
+  },
+  {
+   "type": "steps",
+   "dur": 7.0,
+   "header": "O que ela oferece",
+   "header_sub": "creatina monohidratada pura",
+   "items": [
+    {
+     "title": "Mais força",
+     "sub": "Treinos curtos e intensos",
+     "value": "↑",
+     "unit": "potência",
+     "icon": "dumbbell"
+    },
+    {
+     "title": "Mais repetições",
+     "sub": "Rende mais em cada série",
+     "value": "↑",
+     "unit": "reps",
+     "icon": "bolt"
+    },
+    {
+     "title": "100% pura",
+     "sub": "Monohidratada, sem sabor",
+     "value": "300 g",
+     "icon": "drop"
+    },
+    {
+     "title": "Rende muito",
+     "sub": "3 a 5 g por dia",
+     "value": "≈ 60",
+     "unit": "doses",
+     "icon": "clock"
+    }
+   ],
+   "say": "A creatina ajuda no desempenho em exercícios curtos e intensos, como a musculação. Mais força, mais repetições."
+  },
+  {
+   "type": "product_offer",
+   "dur": 6.0,
+   "image": "produto.png",
+   "badge": "300 g",
+   "title": "Creatina monohidratada",
+   "rating": 4.9,
+   "sold": "100 mil+ vendidos",
+   "price": 39.9,
+   "per_dose": "≈ R$ 0,67 por dose de 5 g",
+   "say": "Essa é monohidratada pura: trezentos gramas, cerca de sessenta doses, nota quatro vírgula nove."
+  },
+  {
+   "type": "tip",
+   "dur": 5.0,
+   "screen": "Rotina",
+   "section": "Creatina diária",
+   "setting": "3 a 5 g todo dia",
+   "setting_sub": "Inclusive nos dias sem treino",
+   "toast": "Constância",
+   "meter": "Reserva no músculo",
+   "meter_tag": "≈ 4 semanas",
+   "say": "Dica: tome de três a cinco gramas todo dia, até sem treinar."
+  },
+  {
+   "type": "end",
+   "dur": 3.0,
+   "image": "produto.png",
+   "text": "Quer o link?",
+   "text2": "Consulte um nutricionista",
+   "button": "Comenta EU QUERO",
+   "say": "Quer o link? Comenta eu quero."
+  }
+ ]
+}
