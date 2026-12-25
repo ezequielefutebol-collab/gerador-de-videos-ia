@@ -6,8 +6,11 @@ Com o conector de Instagram do Windsor (`get_data`, `last_28dT`), leia por post:
 media_reach, media_reel_avg_watch_time (ms), media_reel_skip_rate, media_shares, media_saved, media_like_count, media_comments_count.
 - **Abertura:** `skip_rate` é a % que pulou nos 3 primeiros segundos. Alto em relação aos outros posts = trocar o tipo de gancho.
 - **Onde largam:** a API não dá a curva segundo a segundo. Compare o tempo médio com o roteiro e diga em que cena a média cai. É estimativa; apresente assim.
-- **Horário:** a API não informa seguidores online. Compare o alcance de posts com 48 h ou mais, agrupados por horário de Brasília.
-  Comece com 12h e 17h. Só declare um horário melhor com pelo menos 8 posts em cada; antes disso, diga que ainda está medindo.
+- **Horário:** a API não informa seguidores online. Compare o alcance de posts com 48 h ou mais, por horário de Brasília (use a mediana).
+  Começa em 12h e 17h. Com 8 posts ou mais em cada horário, se um render pelo menos 25% menos que o outro, troque o pior pelo próximo
+  candidato: 19h, 21h, 7h, 9h. Mantenha o melhor. Repita a comparação a cada 8 posts do horário novo. Para trocar, mude o horário da
+  tarefa "Publicar vídeo 1" ou "Publicar vídeo 2" com `update_trigger` e avise o usuário (a bio pode citar horários).
+  Se o usuário mandar print dos horários ativos do app, isso vale mais que a estimativa.
 - Mude uma coisa por vez (gancho, duração, com ou sem voz, ou horário), para saber o que causou a diferença.
 - Registre a conclusão em `APRENDIZADOS.md`, sem nome da conta nem números. Se o conector falhar, diga isso e siga para os vídeos.
 
@@ -26,5 +29,15 @@ A API não mede hashtag isolada, então não afirme que uma "funcionou".
 
 ## 4. Entregar
 Marque a pauta, acrescente a legenda em `legendas.md`, commit e push na branch. Envie os 2 MP4 com legenda e hashtags em bloco de código
-e um resumo curto da análise. **Não publique sem o ok do usuário na conversa.** Com o ok: `instagram_create_video_post`, vídeo pela URL
-raw.githubusercontent.com do commit, `is_ai_generated` true se houver voz sintética. Se der timeout, confira `get_action_history` e `get_data` antes de repetir.
+e um resumo curto da análise. Ponha os dois em `FILA.json` (ordem de publicação) e faça push:
+`{"data": "AAAA-MM-DD", "slot": 1 ou 2, "arquivo": "palito/videos/x.mp4", "commit": "<hash completo que contém o vídeo>", "legenda": "...", "capa_ms": 3000, "ia": true, "status": "pronto", "link": null}`
+
+## 5. Publicar (automático, autorizado pelo usuário em 2026-12-25)
+Só os 2 vídeos do dia, só na conta definida na tarefa, um por horário.
+1. Atualize a branch e pegue em `FILA.json` o item de hoje com o slot da tarefa e status "pronto". Se não houver, não publique outro no lugar: avise.
+2. Veja em `get_data` se essa legenda já saiu nos últimos 3 dias. Se saiu, só corrija o status.
+3. Confirme que `https://raw.githubusercontent.com/<dono>/<repo>/<commit>/<arquivo>` responde 200 e publique com `instagram_create_video_post`
+   (legenda, `thumb_offset` = capa_ms, `is_ai_generated` = ia).
+4. Timeout não é falha: confira `get_action_history` e `get_data` antes de qualquer nova tentativa. No máximo 1 nova tentativa, e só se confirmado que não saiu.
+5. Grave status "publicado" e o link, faça push e avise o usuário em uma linha com o link.
+Se o usuário pedir para segurar ou trocar um vídeo, mude o status para "segurar" e não publique.
