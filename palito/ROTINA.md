@@ -1,5 +1,5 @@
 # Rotina diária: 2 vídeos
-Um motivacional e um de curiosidade, ambos com bonecos palito, em português do Brasil.
+Dois motivacionais com bonecos palito, em português do Brasil. Os dois do dia devem ter ganchos e metáforas diferentes.
 
 ## 1. Analisar
 Com o conector de Instagram do Windsor (`get_data`, `last_28dT`), leia por post: timestamp, media_id, media_caption, media_views,
@@ -8,7 +8,7 @@ media_reach, media_reel_avg_watch_time (ms), media_reel_skip_rate, media_shares,
 - **Onde largam:** a API não dá a curva segundo a segundo. Compare o tempo médio com o roteiro e diga em que cena a média cai. É estimativa; apresente assim.
 - **Horário:** a API não informa seguidores online. Compare o alcance de posts com 48 h ou mais, agrupados por horário de Brasília.
   Comece com 12h e 17h. Só declare um horário melhor com pelo menos 8 posts em cada; antes disso, diga que ainda está medindo.
-- Mude uma coisa por vez (gancho, duração, tema ou horário), para saber o que causou a diferença.
+- Mude uma coisa por vez (gancho, duração, com ou sem voz, ou horário), para saber o que causou a diferença.
 - Registre a conclusão em `APRENDIZADOS.md`, sem nome da conta nem números. Se o conector falhar, diga isso e siga para os vídeos.
 
 ## 2. Criar
