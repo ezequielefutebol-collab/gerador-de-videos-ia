@@ -30,7 +30,7 @@ A API não mede hashtag isolada, então não afirme que uma "funcionou".
 ## 4. Entregar
 Marque a pauta, acrescente a legenda em `legendas.md`, commit e push na branch. Envie os 2 MP4 com legenda e hashtags em bloco de código
 e um resumo curto da análise. Ponha os dois em `FILA.json` (ordem de publicação) e faça push:
-`{"data": "AAAA-MM-DD", "slot": 1 ou 2, "arquivo": "palito/videos/x.mp4", "commit": "<hash completo que contém o vídeo>", "legenda": "...", "capa_ms": 3000, "ia": true, "status": "pronto", "link": null}`
+`{"data": "AAAA-MM-DD", "slot": 1 ou 2, "arquivo": "palito/videos/x.mp4", "commit": "<hash completo que contém o vídeo>", "legenda": "...", "capa_ms": 3000, "ia": true, "status": "pronto", "link": null, "story": null}`
 
 ## 5. Publicar (automático, autorizado pelo usuário em 2026-12-25)
 Só os 2 vídeos do dia, só na conta definida na tarefa, um por horário.
@@ -39,5 +39,8 @@ Só os 2 vídeos do dia, só na conta definida na tarefa, um por horário.
 3. Confirme que `https://raw.githubusercontent.com/<dono>/<repo>/<commit>/<arquivo>` responde 200 e publique com `instagram_create_video_post`
    (legenda, `thumb_offset` = capa_ms, `is_ai_generated` = ia).
 4. Timeout não é falha: confira `get_action_history` e `get_data` antes de qualquer nova tentativa. No máximo 1 nova tentativa, e só se confirmado que não saiu.
-5. Grave status "publicado" e o link, faça push e avise o usuário em uma linha com o link.
+5. Com o Reels confirmado no ar, publique o mesmo vídeo nos Stories com `instagram_create_story` (mesma URL; máximo 60 s e 100 MB).
+   Autorizado pelo usuário em 2026-12-25. Uma vez por vídeo: se `story` já tiver um id, não repita. Em timeout, confira antes
+   `get_action_history` e `get_data` (story_id, story_timestamp). Se o Reels não saiu, não poste o story. Se só o story falhar, avise e não mexa no Reels.
+6. Grave status "publicado", o link e o id do story, faça push e avise o usuário em uma linha com o link.
 Se o usuário pedir para segurar ou trocar um vídeo, mude o status para "segurar" e não publique.
