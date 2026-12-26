@@ -9,7 +9,11 @@
   "ia": true,
   "status": "pronto",
   "link": null,
-  "story": null
+  "story": null,
+  "gancho": "situação",
+  "musica": "b",
+  "voz": true,
+  "duracao": 26
  },
  {
   "data": "2026-12-26",
@@ -21,6 +25,10 @@
   "ia": true,
   "status": "pronto",
   "link": null,
-  "story": null
+  "story": null,
+  "gancho": "afirmação",
+  "musica": "a",
+  "voz": false,
+  "duracao": 25
  }
 ]

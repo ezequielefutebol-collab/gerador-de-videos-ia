@@ -14,6 +14,15 @@ media_reach, media_reel_avg_watch_time (ms), media_reel_skip_rate, media_shares,
 - Mude uma coisa por vez (gancho, duração, com ou sem voz, ou horário), para saber o que causou a diferença.
 - Registre a conclusão em `APRENDIZADOS.md`, sem nome da conta nem números. Se o conector falhar, diga isso e siga para os vídeos.
 
+### Decisão pelos números (autonomia dada pelo usuário em 2026-12-26)
+Escolha sozinho música, tema, gancho e horário; não peça para o usuário escolher. Todo dia, nesta ordem:
+1. **3 primeiros segundos:** ordene os posts por `skip_rate` (vem em fração: 0.40 = 40%). Compare o que muda entre os melhores e os piores
+   usando `gancho`, `musica` e `voz` da `FILA.json`. O gancho de hoje parte do melhor; o do pior não se repete.
+2. **Onde largam:** tempo médio ÷ duração, e a cena do roteiro nesse segundo (estimativa). Antes desse ponto, ponha uma virada visual ou corte a cena.
+   Se o usuário mandar print da curva de retenção do app, use a queda real no lugar da estimativa.
+3. **Engajamento:** (curtidas + comentários + salvamentos + compartilhamentos) ÷ alcance. Só compare posts com 24 h ou mais.
+4. Os 2 vídeos do dia diferem em uma variável de propósito (tipo de gancho ou estilo de música). Menos de 6 posts por opção = "ainda testando".
+
 ## 2. Criar
 - Leia `README.md`, `APRENDIZADOS.md`, `PAUTA.md`, `engine.py` e use `palavra.py` (narrado) e `chama.py` (sem voz) como modelo.
 - Roteiro original, 25 a 45 s. Não copie roteiro, personagem ou marca de outro criador. Fatos conferidos em fonte confiável.
@@ -36,7 +45,7 @@ A API não mede hashtag isolada, então não afirme que uma "funcionou".
 ## 4. Entregar
 Marque a pauta, acrescente a legenda em `legendas.md`, commit e push na branch. Envie os 2 MP4 com legenda e hashtags em bloco de código
 e um resumo curto da análise. Ponha os dois em `FILA.json` (ordem de publicação) e faça push:
-`{"data": "AAAA-MM-DD", "slot": 1 ou 2, "arquivo": "palito/videos/x.mp4", "commit": "<hash completo que contém o vídeo>", "legenda": "...", "capa_ms": 3000, "ia": true, "status": "pronto", "link": null, "story": null}`
+`{"data": "AAAA-MM-DD", "slot": 1 ou 2, "arquivo": "palito/videos/x.mp4", "commit": "<hash completo que contém o vídeo>", "legenda": "...", "capa_ms": 3000, "ia": true, "status": "pronto", "link": null, "story": null, "gancho": "pergunta|afirmação|situação", "musica": "a|b|c|engine", "voz": true, "duracao": 26}`
 
 ## 5. Publicar (automático, autorizado pelo usuário em 2026-12-25)
 Só os 2 vídeos do dia, só na conta definida na tarefa, um por horário.
