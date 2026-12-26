@@ -20,6 +20,12 @@ media_reach, media_reel_avg_watch_time (ms), media_reel_skip_rate, media_shares,
 - Gancho nos 2 primeiros segundos, uma virada no meio e uma pergunta no final. Texto entre y=330 e y=760; nada importante abaixo de y=1600.
 - Voz: ElevenLabs `creative_generate_speech`, `eleven_v4`, voice_id `ZXKUhnlfUSVLfD9wLfyd`, `generations_count` 1, uma única chamada por vídeo.
   Só com 2.000 créditos livres ou mais; senão, faça sem voz. A resposta final traz a URL do áudio e o tempo de cada palavra. Baixe para `audio/`.
+- Música (estilo aprovado pelo usuário em 2026-12-26): uma faixa original por vídeo no ElevenLabs, `creative_generate_in_flow`, `node_type` music,
+  `eleven_music_v2_5`, `model_parameters` {"duration_seconds": 30, "instrumental": true}, ~225 créditos, uma chamada por vídeo. Não cite nem imite artista ou música.
+  Estilos: (a) trap escuro gótico, sinos/órgão, 808 distorcido, 140 BPM; (b) treino/motivação, arpejo de sintetizador escuro, grave pulsante, 120 BPM,
+  virada heroica; (c) hip hop cinematográfico que fica triunfante. Não usar lenta, triste, com eco (reprovada). Pedir melodia forte já no primeiro
+  segundo e virada no segundo exato da virada do vídeo. Sem voz: música em -14 LUFS. Com voz: voz em -15 LUFS, música em -20 LUFS com sidechain leve.
+  Substitui a trilha sintetizada do `engine.py`. Se a geração falhar, use a do `engine.py`. Com música de IA, `ia` = true na fila.
 - Confira quadros com `engine.py folha` (cada cena: sobreposição, texto cortado, rosto coberto), corrija, renderize os dois em paralelo.
 - Verifique o MP4: 1080x1920, áudio presente, volume, arquivo abaixo de 40 MB.
 
