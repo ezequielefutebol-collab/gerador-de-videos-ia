@@ -4,8 +4,8 @@ Use o primeiro item sem [x] da lista e marque depois de entregar. Com menos de 5
 ## Motivacional
 - [x] Sua palavra
 - [x] A chama
-- [ ] Relógio que atrasa 1 minuto por dia: onde você está daqui a um ano?
-- [ ] Ferrugem: o que um pouco por dia destrói sem barulho
+- [x] Relógio que atrasa 1 minuto por dia: onde você está daqui a um ano?
+- [x] Ferrugem: o que um pouco por dia destrói sem barulho
 - [ ] Pressa x Paciência montando a mesma torre de cartas
 - [ ] Cada "não" recebido vira uma tábua da ponte
 - [ ] O celular como personagem que puxa você de volta para a cama

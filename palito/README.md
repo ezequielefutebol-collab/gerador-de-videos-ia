@@ -3,6 +3,7 @@
 - `engine.py` — motor: boneco articulado, letreiros, brilho neon, trilha sintetizada, renderização paralela.
 - `palavra.py` — "Sua palavra" (50 s), narrado. Voz ElevenLabs em `audio/`, com o tempo de cada palavra em `palavra.json`.
 - `chama.py` — "A chama" (33 s), só trilha e texto.
+- `relogio.py` — "O relógio" (26 s), narrado. `ferrugem.py` — "Ferrugem" (25 s), sem voz.
 - `legendas.md` — legendas e hashtags prontas. `videos/` — MP4 finais (1080x1920, 30 fps).
 
 ```bash
