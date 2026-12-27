@@ -14,7 +14,7 @@ Use o primeiro item sem [x] da lista e marque depois de entregar. Com menos de 5
 - [ ] Todos olham para o chão; só um percebe a porta aberta
 - [ ] A mochila cheia de "depois eu faço"
 - [ ] Você de hoje e você de amanhã discutindo quem lava a louça
-- [ ] Balde furado: encher mais rápido não resolve
-- [ ] A porta que só abre por dentro
+- [x] Balde furado: encher mais rápido não resolve
+- [x] A porta que só abre por dentro
 - [ ] Você compara o seu bastidor com o palco dos outros
 - [ ] O mapa perfeito de quem nunca saiu do lugar

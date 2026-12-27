@@ -41,3 +41,28 @@ Mas ferrugem sai do mesmo jeito que entra: um pouco por dia.
 👇 O que tá te enferrujando? Conta aqui.
 
 #motivação #disciplina #foco #procrastinação #mudançadehábitos
+
+## A porta
+Ele empurrou, chutou e esperou um ano. A porta nunca esteve trancada. 🚪
+
+Às vezes não falta força. Falta parar, dar um passo pra trás e tentar de outro jeito.
+
+Insistir é bom. Insistir no mesmo erro só cansa.
+
+👇 O que você continua empurrando? Conta aqui.
+
+#motivação #mentalidade #foco #autoconhecimento #resiliência
+
+## O balde furado
+Você corre, se esforça, traz mais água... e o balde nunca enche. 🪣
+
+Talvez o problema não seja falta de esforço. Seja o furo:
+1. Dormir tarde
+2. Dizer sim pra tudo
+3. Se comparar com todo mundo
+
+Não precisa consertar a vida inteira hoje. Tampa um só.
+
+👇 Qual furo você vai tampar primeiro: 1, 2 ou 3?
+
+#motivação #disciplina #hábitos #produtividade #desenvolvimentopessoal

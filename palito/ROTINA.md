@@ -34,7 +34,8 @@ Escolha sozinho música, tema, gancho e horário; não peça para o usuário esc
   Estilos: (a) trap escuro gótico, sinos/órgão, 808 distorcido, 140 BPM; (b) treino/motivação, arpejo de sintetizador escuro, grave pulsante, 120 BPM,
   virada heroica; (c) hip hop cinematográfico que fica triunfante. Não usar lenta, triste, com eco (reprovada). Pedir melodia forte já no primeiro
   segundo e virada no segundo exato da virada do vídeo. Sem voz: música em -14 LUFS. Com voz: voz em -15 LUFS, música em -20 LUFS com sidechain leve.
-  Substitui a trilha sintetizada do `engine.py`. Se a geração falhar, use a do `engine.py`. Com música de IA, `ia` = true na fila.
+  Substitui a trilha sintetizada do `engine.py`. Se a geração falhar, use a do `engine.py`. Vídeo narrado: `python3 engine.py nome saida.mp4` e depois
+  `mixar.sh` põe a música sob a voz (modelos: `balde.py`, `porta.py`). Não suba a faixa de música avulsa. Com música de IA, `ia` = true na fila.
 - Confira quadros com `engine.py folha` (cada cena: sobreposição, texto cortado, rosto coberto), corrija, renderize os dois em paralelo.
 - Verifique o MP4: 1080x1920, áudio presente, volume, arquivo abaixo de 40 MB.
 
