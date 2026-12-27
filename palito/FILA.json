@@ -30,5 +30,37 @@
   "musica": "a",
   "voz": false,
   "duracao": 25
+ },
+ {
+  "data": "2026-12-27",
+  "slot": 1,
+  "arquivo": "palito/videos/porta.mp4",
+  "commit": "86a5369e189dd6f31576f5f4913a29af93bd3464",
+  "legenda": "Ele empurrou, chutou e esperou um ano. A porta nunca esteve trancada. 🚪\n\nÀs vezes não falta força. Falta parar, dar um passo pra trás e tentar de outro jeito.\n\nInsistir é bom. Insistir no mesmo erro só cansa.\n\n👇 O que você continua empurrando? Conta aqui.\n\n#motivação #mentalidade #foco #autoconhecimento #resiliência",
+  "capa_ms": 1400,
+  "ia": true,
+  "status": "pronto",
+  "link": null,
+  "story": null,
+  "gancho": "pergunta",
+  "musica": "b",
+  "voz": true,
+  "duracao": 20
+ },
+ {
+  "data": "2026-12-27",
+  "slot": 2,
+  "arquivo": "palito/videos/balde.mp4",
+  "commit": "86a5369e189dd6f31576f5f4913a29af93bd3464",
+  "legenda": "Você corre, se esforça, traz mais água... e o balde nunca enche. 🪣\n\nTalvez o problema não seja falta de esforço. Seja o furo:\n1. Dormir tarde\n2. Dizer sim pra tudo\n3. Se comparar com todo mundo\n\nNão precisa consertar a vida inteira hoje. Tampa um só.\n\n👇 Qual furo você vai tampar primeiro: 1, 2 ou 3?\n\n#motivação #disciplina #hábitos #produtividade #desenvolvimentopessoal",
+  "capa_ms": 600,
+  "ia": true,
+  "status": "pronto",
+  "link": null,
+  "story": null,
+  "gancho": "situação",
+  "musica": "b",
+  "voz": true,
+  "duracao": 22
  }
 ]
