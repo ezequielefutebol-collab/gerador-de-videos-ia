@@ -12,3 +12,5 @@ De perto, o medo era só uma criança assustada. Não precisa vencer ele. Leva e
 
 #motivação #medo #coragem #superação #mentalidade
 ```
+
+Publicado: https://www.instagram.com/reel/Dhdl89MRqM8/ (Reel) e Story 18247101442320409.
