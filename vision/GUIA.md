@@ -52,3 +52,6 @@ Os vídeos da The Vision vão primeiro para o usuário ver. Só publicar ou pôr
 
 ## Já feitos (não repetir ideia)
 - Medo: cresce quando você recua, encolhe quando você avança, e no fim é uma criança igual a você. "Leva ele junto."
+
+## Onde estão os vídeos de referência
+Repositório privado `referencias-videos`, do mesmo dono, pasta `videos/`. Numa conversa nova, é preciso ligar esse repositório (`add_repo`). Nunca copiar os arquivos para cá, que é público.
