@@ -248,7 +248,7 @@ def update(t):
     elif t < 18.45: p = V((1.5, hy+1.75, .24)); q = V((0, HEEL+.5, .27)); lens = 31; fst = 2.8; foc = V((.1, HEEL+.7, .1)); 
     elif t < 21.1: p = V((lerp(1.6, 1.3, k(18.4, 21)), hy-3.6, .75)); q = V((0, 1.5, lerp(5.6, 4.0, k(18.4, 21)))); lens = 22; fst = 8; foc = H+V((0, 0, 1))
     elif t < 24.3: p = V((lerp(2.3, 1.5, k(21.1, 24.3)), hy+lerp(3.3, 2.8, k(21.1, 24.3)), .8)); q = V((-.1, hy+.1, 1.08)); lens = 34; fst = 3.2; foc = H+V((0, .2, 1.2)); roll = -2
-    elif t < 26.9: p = V((-1.45, hy-lerp(3.4, 2.5, k(24.3, 26.6)), lerp(1.0, 1.75, k(24.3, 26.6)))); q = V((.05, FEAR_Y, lerp(1.25, .8, k(24.3, 26.6)))); lens = 34; fst = 4.; foc = V((0, FEAR_Y, 1))
+    elif t < 26.9: p = V((-2.3, hy-lerp(3.4, 2.7, k(24.3, 26.6)), lerp(1.0, 1.75, k(24.3, 26.6)))); q = V((.05, FEAR_Y, lerp(1.25, .8, k(24.3, 26.6)))); lens = 34; fst = 4.; foc = V((0, FEAR_Y, 1))
     elif t < 29.6: p = V((-1.55, FEAR_Y-1.5+.3*k(26.9, 29.6), 1.3)); q = V((.06, FEAR_Y-.08, .68)); lens = 37; fst = 2.8; foc = fJ['head']
     elif t < 33.: p = V((lerp(4.3, 3.6, k(29.6, 33)), (hy+FEAR_Y)/2-.35, .85)); q = V((0, (hy+FEAR_Y)/2+.02, .78)); lens = 41; fst = 2.8; foc = V((0, (hy+FEAR_Y)/2, .8))
     else: p = V((0, STOP-3.1-.7*k(33, 38), lerp(.85, 1.5, k(33, 38)))); q = V((0, STOP+9, lerp(1.7, 2.35, k(33, 38)))); lens = 33; fst = 5.6; foc = V((0, hy, 1))

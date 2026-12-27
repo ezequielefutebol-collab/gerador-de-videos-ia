@@ -23,7 +23,7 @@ def overlay(t, d):
     for a, b in show:
         if a <= t < b:
             al = (1 if a == 0 else seg(t, a, a+.12))*(1-seg(t, 29., 29.4)); x, y = d['fear'][0]*1080, (1-d['fear'][1])*1920
-            x = min(max(x, 190), 890); y = min(max(y-26, 330), 1500); h = d['h']; used = True; near = 26.9 <= t
+            x = min(max(x, 190), 890); y = min(max(y-26, 292), 1500); h = d['h']; used = True; near = 26.9 <= t
             rel = seg(t, 26.9, 27.2); s = 1+.16*max(0, 1-abs(t-round(t*FPS)/FPS))*0
             txt(c, 'MEDO', x, y-74, 50, (1, .2, .22), al, 'Black', 5); txt(c, f'{h:.1f} m'.replace('.', ','), x, y-14, 62, (1, 1, 1), al, 'ExtraBold')
     # frases curtas
