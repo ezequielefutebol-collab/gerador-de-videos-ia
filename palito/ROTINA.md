@@ -24,6 +24,8 @@ Escolha sozinho música, tema, gancho e horário; não peça para o usuário esc
 4. Os 2 vídeos do dia diferem em uma variável de propósito (tipo de gancho ou estilo de música). Menos de 6 posts por opção = "ainda testando".
 
 ## 2. Criar
+- **Leia primeiro `vision/GUIA.md`** (padrão criativo permanente pedido pelo usuário em 2026-12-27): vale para história, gancho, imagem, texto, som em camadas,
+  linha do tempo antes de produzir e conferência final. Onde medida, duração ou publicação forem diferentes, nos diários vale esta rotina.
 - Leia `README.md`, `APRENDIZADOS.md`, `PAUTA.md`, `engine.py` e use `palavra.py` (narrado) e `chama.py` (sem voz) como modelo.
 - Roteiro original, 25 a 45 s. Não copie roteiro, personagem ou marca de outro criador. Fatos conferidos em fonte confiável.
 - Gancho nos 2 primeiros segundos, uma virada no meio e uma pergunta no final. Texto entre y=330 e y=760; nada importante abaixo de y=1600.
