@@ -49,6 +49,7 @@ conferir. O áudio é medido, não ouvido: dizer isso.
 
 ## 9. Publicação
 Os vídeos da The Vision vão primeiro para o usuário ver. Só publicar ou pôr na fila diária quando ele mandar.
+- "Medo": publicação no Instagram autorizada pelo usuário em 2026-12-27, assim que ficar pronto e conferido (Reels e Stories, uma vez). Vale só para este vídeo.
 
 ## Já feitos (não repetir ideia)
 - Medo: cresce quando você recua, encolhe quando você avança, e no fim é uma criança igual a você. "Leva ele junto."
