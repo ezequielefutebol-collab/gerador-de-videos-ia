@@ -39,20 +39,21 @@ def casco_marca():
         u = x/M; q = max(0, 1-abs(u)**2.1)
         t = 46*(1-abs(u)**2); h = 116+52*q
         return (x+ (1-y/120)*u*abs(u)*16, t+(y/120)*h)
-    can = [warp(g, f) for g in can]
+    limpa = lambda g: tinta(g, 2, 3)
+    can = [limpa(warp(g, f)) for g in can]
     ac = centro(linha([L[k] for k in ('A', 'C', 'A2', 'I')], [5, 5, 8]))
     e = .92
     def g2(x, y): x *= e; return (x, 236+y*e-(x/M)**2*96)
-    ac = [warp(g, g2) for g in ac]
+    ac = [limpa(warp(g, g2)) for g in ac]
     c, i = ac[1].bounds, ac[3].bounds
     ced = af.translate(af.rotate(canoa(0, 0, 46, 22, 0), 32, origin=(0, 0)), (c[0]+c[2])/2, c[3]+13)
     # acento: remo-folha, entra no vão entre o casco e o I
     ac[3] = af.scale(ac[3], 1, .74, origin=((i[0]+i[2])/2, i[3]))
     ti = af.translate(af.rotate(canoa(0, 0, 50, 23, 0), 56, origin=(0, 0)), (i[0]+i[2])/2+7, i[1]+9)
-    frutas = [baga(-46, -2, 33, -12), baga(24, -5, 35, 8), baga(-10, -57, 33, 0)]
+    frutas = [baga(-46, -2, 33, -12), baga(24, -5, 35, -62), baga(-10, -57, 33, 0)]
     fo = [folha(63, -58, 88, 36, 50)]
     frutas = solta(frutas, 3.5)
-    frutas[1] = frutas[1].difference(fo[0].convex_hull.buffer(3.5))
+    frutas[1] = frutas[1].difference(fo[0].convex_hull.buffer(3.5)).buffer(-1.2).buffer(1.2)
     return [('roxo', U(*can)), ('roxo', U(*frutas)), ('verde', U(*fo, *ac, ced, ti))]
 
 def casco_simbolo():
@@ -63,10 +64,10 @@ def casco_simbolo():
     h = tinta(P(topo+base[::-1]), 2, 0)
     risco = pena([(x*150, 66*(1-x*x)-6*x+23*(1-abs(x)**3)) for x in np.linspace(-.8, .84, 9)], [1.5, 7, 8, 7.5, 1.5], None)
     h = h.difference(risco)
-    fr = [baga(-52, 24, 33, -14), baga(14, 30, 34, 6), baga(-19, -30, 33, 0)]
+    fr = [baga(-52, 24, 33, -14), baga(14, 30, 34, -62), baga(-19, -30, 33, 0)]
     fo = [folha(58, -30, 100, 40, 44)]
     fr = solta(fr)
-    fr[1] = fr[1].difference(fo[0].convex_hull.buffer(5))
+    fr[1] = fr[1].difference(fo[0].convex_hull.buffer(5)).buffer(-1.5).buffer(1.5)
     agua = pena([(-104, 164), (-62, 176), (-22, 168), (18, 180), (62, 168), (104, 172)], [2, 13, 11, 14, 11, 2], [2, 11, 10, 12, 10, 2])
     return [('roxo', U(h, *[b.difference(h.convex_hull.difference(P(topo+[(150, -300), (-150, -300)])).buffer(5)) for b in fr])),
             ('verde', U(*fo, agua))]

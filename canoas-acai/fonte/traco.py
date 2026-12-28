@@ -102,7 +102,7 @@ def _fit(p, t1, t2, err):
         u = np.clip(u-np.where(np.abs(den) > 1e-9, num/np.where(den == 0, 1, den), 0), 0, 1)
         u = np.maximum.accumulate(u)
     k = min(max(best[1], 1), len(p)-2)
-    tc = p[k-1]-p[k+1]; tc = tc/(np.hypot(*tc) or 1)
+    v = min(4, k, len(p)-1-k); tc = p[k-v]-p[k+v]; tc = tc/(np.hypot(*tc) or 1)
     return _fit(p[:k+1], t1, tc, err)+_fit(p[k:], -tc, t2, err)
 
 def _ring(r, err, canto):
@@ -129,14 +129,12 @@ def _ring(r, err, canto):
         p = c[idx]
         if len(p) == 2:
             s += f'L{f(p[1][0])} {f(p[1][1])}'; continue
-        q = [p[0]]                            # densifica segmentos longos
-        for a, b in zip(p[:-1], p[1:]):
-            m = max(1, int(np.hypot(*(b-a))/3))
-            q += [a+(b-a)*z/m for z in range(1, m+1)]
-        p = np.array(q)
+        L = np.r_[0, np.cumsum(np.hypot(*np.diff(p, axis=0).T))]   # passo uniforme: tangentes estáveis
+        z = np.linspace(0, L[-1], max(4, int(L[-1]/.8)+1))
+        p = np.c_[np.interp(z, L, p[:, 0]), np.interp(z, L, p[:, 1])]
         un = lambda v: v/(np.hypot(*v) or 1)
         if ang[k] <= canto and len(K) == 1:
-            t = un(c[(k+1) % n]-c[k-1]); t1, t2 = t, -t
+            t = un(p[1]-p[-2]); t1, t2 = t, -t
         else:
             t1, t2 = un(p[1]-p[0]), un(p[-2]-p[-1])
         for b in _fit(p, t1, t2, err):
