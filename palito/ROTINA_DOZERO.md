@@ -33,3 +33,9 @@ Horários iniciais, em Brasília: 8:41 (manhã), 11:41 (meio-dia) e 16:41 (tarde
    manhã 6:41, 7:41, 9:41; meio-dia 12:41, 13:41; tarde 15:41, 17:41, 18:41. Se um período inteiro for fraco, sugira a noite ao usuário.
 3. Troque um horário por vez e espere mais 5 vídeos no novo antes de comparar de novo. Se o novo for pior, volte ao anterior.
 4. Poucos dados ou diferença pequena: não mexa e diga "ainda testando". O tema do vídeo também muda o resultado.
+
+## Hashtags (sempre exatamente 5, pedido pelo usuário em 2026-12-28)
+- 2 amplas do nicho: #dinheiro, #empreendedorismo, #motivação, #sucesso ou #vendas.
+- 2 do público: #educaçãofinanceira, #finançaspessoais, #mentalidade, #empreender ou #vendedor.
+- 1 do assunto exato do vídeo (#salário, #dívidas, #cartãodecrédito...). Só use a que combina com a história; nada de #fyp ou #viral.
+- Toda semana compare os conjuntos dos vídeos mais e menos vistos e repita os melhores. A API não mede hashtag isolada: trate como pista, não como prova.

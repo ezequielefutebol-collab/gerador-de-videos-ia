@@ -87,7 +87,7 @@ O colega teve o mesmo aumento e não mudou de vida. Sobram 8 mil todo mês.
 
 👇 Se o seu salário dobrasse hoje, o que você faria primeiro?
 
-#dinheiro #educaçãofinanceira #mentalidade #finançaspessoais #salário
+#dinheiro #educaçãofinanceira #finançaspessoais #salário #mentalidade
 
 ## Vinte nãos
 Vinte portas. Vinte nãos. A família mandou desistir. 🚪
@@ -98,7 +98,7 @@ Na porta 21, ele parou de falar e começou a ouvir.
 
 👇 Em qual "não" você parou?
 
-#vendas #empreendedorismo #mentalidade #persistência #motivação
+#vendas #empreendedorismo #motivação #vendedor #sucesso
 
 ## O "só"
 Só 200 no celular. Só 150 no tênis. Só 300 na TV. 📦
@@ -109,4 +109,4 @@ Soma as suas hoje. O número assusta, mas ajuda.
 
 👇 Quanto do seu salário já tem dono?
 
-#parcelas #educaçãofinanceira #dinheiro #finançaspessoais #cartãodecrédito
+#dinheiro #educaçãofinanceira #finançaspessoais #cartãodecrédito #dívidas
