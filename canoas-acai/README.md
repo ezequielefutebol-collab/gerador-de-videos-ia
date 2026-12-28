@@ -12,3 +12,8 @@ Cada pasta traz `logo` e `simbolo` em SVG (vetor, sem fontes) e PNG de 2000 px d
 Cores: roxo polpa `#501050`, roxo noite `#2C0A2E`, verde mata `#2F7A34`, verde broto `#8CC04B`, creme tapioca `#F7EBD3`.
 
 `fonte/` contém o desenho das letras e símbolos. Para refazer os SVG: `pip install shapely numpy && python3 fonte/marca.py`.
+
+## Logomarca final
+
+`final/`: PNG 4096 x 4096 e SVG. Para refazer: `pip install shapely numpy fonttools brotli && python3 fonte/final.py`.
+Letras baseadas na Fraunces Black Italic (SIL OFL, licença em `fonte/fraunces-OFL.txt`).
