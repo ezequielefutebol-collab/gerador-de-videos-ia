@@ -20,3 +20,16 @@ A conta de destino está só na tarefa agendada, nunca neste repositório (é p�
 2. Mude para `publicando`, commit e push **antes** de chamar a publicação. Assim uma repetição nunca posta duas vezes.
 3. Confirme que o link `https://raw.githubusercontent.com/<repo>/<commit>/<arquivo>` responde 200 e publique uma vez, com `is_ai_generated` true.
 4. Deu certo: `publicado`, com data e hora. Deu erro ou resposta incerta: olhe o histórico de ações; não repita sem ter certeza de que não saiu.
+
+## Conferir (todo dia, antes de criar)
+1. Compare a fila com o histórico de ações do Windsor: os 3 de ontem saíram? Anote o que faltou e avise o usuário.
+2. Item preso em `publicando`: se o histórico mostra que saiu, marque `publicado`; se mostra que não saiu, volte para `pronto`. Na dúvida, não mexa e avise.
+3. Reserva: a fila deve ter sempre 3 vídeos prontos além dos do dia, para um problema na criação não deixar um dia sem post.
+
+## Ajustar horários (pedido pelo usuário em 2026-12-28)
+Horários iniciais, em Brasília: 8:41 (manhã), 11:41 (meio-dia) e 16:41 (tarde). Um vídeo em cada período, sempre.
+1. Leia as visualizações por vídeo no Windsor (`tiktok_organic`) e use só vídeos com 48 h ou mais. Compare pela mediana de cada horário.
+2. Com 5 vídeos ou mais em cada horário, troque o pior se ele render pelo menos 25% menos que o melhor. Fique no mesmo período:
+   manhã 6:41, 7:41, 9:41; meio-dia 12:41, 13:41; tarde 15:41, 17:41, 18:41. Se um período inteiro for fraco, sugira a noite ao usuário.
+3. Troque um horário por vez e espere mais 5 vídeos no novo antes de comparar de novo. Se o novo for pior, volte ao anterior.
+4. Poucos dados ou diferença pequena: não mexa e diga "ainda testando". O tema do vídeo também muda o resultado.
