@@ -17,3 +17,5 @@ Cores: roxo polpa `#501050`, roxo noite `#2C0A2E`, verde mata `#2F7A34`, verde b
 
 `final/`: PNG 4096 x 4096 e SVG. Para refazer: `pip install shapely numpy fonttools brotli && python3 fonte/final.py`.
 Letras baseadas na Fraunces Black Italic (SIL OFL, licença em `fonte/fraunces-OFL.txt`).
+
+Versão realista: `final/canoas-acai-realista-4k.png` (`python3 fonte/realista.py`, requer pillow). A canoa é uma imagem gerada por IA; letras e círculo são vetor.
