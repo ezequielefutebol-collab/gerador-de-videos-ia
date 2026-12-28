@@ -77,3 +77,36 @@ Dinheiro dá pra perder. O que você aprendeu, ninguém leva.
 👇 Se você perdesse tudo hoje, começaria por onde?
 
 #motivação #empreendedorismo #mentalidade #educaçãofinanceira #começardozero
+
+## O aumento
+Ele ganhava 2 mil e gastava 2 mil. Hoje ganha 10 mil... e gasta 10 mil. 💸
+
+O salário cresceu 5 vezes. O que sobra continua zero.
+
+O colega teve o mesmo aumento e não mudou de vida. Sobram 8 mil todo mês.
+
+👇 Se o seu salário dobrasse hoje, o que você faria primeiro?
+
+#dinheiro #educaçãofinanceira #mentalidade #finançaspessoais #salário
+
+## Vinte nãos
+Vinte portas. Vinte nãos. A família mandou desistir. 🚪
+
+O produto era bom. A pergunta é que estava errada.
+
+Na porta 21, ele parou de falar e começou a ouvir.
+
+👇 Em qual "não" você parou?
+
+#vendas #empreendedorismo #mentalidade #persistência #motivação
+
+## O "só"
+Só 200 no celular. Só 150 no tênis. Só 300 na TV. 📦
+
+Sozinha, cada parcela parece leve. Juntas, levaram o salário inteiro no mesmo dia.
+
+Soma as suas hoje. O número assusta, mas ajuda.
+
+👇 Quanto do seu salário já tem dono?
+
+#parcelas #educaçãofinanceira #dinheiro #finançaspessoais #cartãodecrédito

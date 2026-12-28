@@ -5,6 +5,8 @@
 - `chama.py` — "A chama" (33 s), só trilha e texto.
 - `relogio.py` — "O relógio" (26 s), narrado. `ferrugem.py` — "Ferrugem" (25 s), sem voz.
 - `moeda.py` — "A moeda" (24 s), narrado: o milionário que recomeça do zero.
+- `aumento.py`, `naos.py`, `so.py` — histórias de 40 s, narradas. `tempo.py` encaixa as cenas no ritmo da narração.
+- `ROTINA_DOZERO.md`, `PAUTA_DOZERO.md`, `FILA_DOZERO.json` — 3 vídeos por dia.
 - `legendas.md` — legendas e hashtags prontas. `videos/` — MP4 finais (1080x1920, 30 fps).
 
 ```bash

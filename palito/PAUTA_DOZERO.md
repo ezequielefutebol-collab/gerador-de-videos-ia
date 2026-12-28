@@ -1,0 +1,21 @@
+# Pauta "Do Zero"
+- [x] A moeda: perder tudo e recomeçar
+- [x] O aumento: ganhou mais, gastou mais
+- [x] Vinte nãos: mudar a pergunta
+- [x] O "só": parcelas pequenas
+- [ ] Trinta dias grátis: a assinatura esquecida
+- [ ] O primo rico: parecer e ser
+- [ ] A barraca de limonada: vender por hora ou montar processo
+- [ ] O balde do chefe: um único salário, um único cano
+- [ ] O preço baixo: trabalhou o dobro e ganhou metade
+- [ ] O presente do futuro: guardar primeiro, gastar depois
+- [ ] O sócio errado: combinar antes
+- [ ] O vizinho do carro novo: a conta que ninguém vê
+- [ ] A vaquinha do pão: gasto pequeno todo dia, somado no ano
+- [ ] O cliente que voltou: atender bem vende duas vezes
+- [ ] O medo de cobrar: fez de graça e perdeu o amigo
+- [ ] A escada quebrada: pular etapa
+- [ ] O cartão: dinheiro emprestado que parece seu
+- [ ] A ideia na gaveta: esperou ficar perfeita
+- [ ] Reserva: o pneu que furou em dois carros
+- [ ] O curso número dez: aprender sem fazer
