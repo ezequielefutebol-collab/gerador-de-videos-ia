@@ -32,7 +32,9 @@ Horários iniciais, em Brasília: 8:41 (manhã), 11:41 (meio-dia) e 16:41 (tarde
 2. Com 5 vídeos ou mais em cada horário, troque o pior se ele render pelo menos 25% menos que o melhor. Fique no mesmo período:
    manhã 6:41, 7:41, 9:41; meio-dia 12:41, 13:41; tarde 15:41, 17:41, 18:41. Se um período inteiro for fraco, sugira a noite ao usuário.
 3. Troque um horário por vez e espere mais 5 vídeos no novo antes de comparar de novo. Se o novo for pior, volte ao anterior.
-4. Poucos dados ou diferença pequena: não mexa e diga "ainda testando". O tema do vídeo também muda o resultado.
+4. Vídeo com visualizações impulsionadas não entra na comparação de horário, tema nem hashtag. O usuário avisou em 2026-12-28 que impulsionou um
+   (provavelmente "A moeda", o único no ar naquele dia). Se outro vídeo destoar muito dos demais, pergunte antes de usar.
+5. Poucos dados ou diferença pequena: não mexa e diga "ainda testando". O tema do vídeo também muda o resultado.
 
 ## Hashtags (sempre exatamente 5, pedido pelo usuário em 2026-12-28)
 - 2 amplas do nicho: #dinheiro, #empreendedorismo, #motivação, #sucesso ou #vendas.
