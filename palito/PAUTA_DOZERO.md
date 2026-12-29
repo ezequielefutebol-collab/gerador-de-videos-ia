@@ -3,9 +3,9 @@
 - [x] O aumento: ganhou mais, gastou mais
 - [x] Vinte nãos: mudar a pergunta
 - [x] O "só": parcelas pequenas
-- [ ] Trinta dias grátis: a assinatura esquecida
-- [ ] O primo rico: parecer e ser
-- [ ] A barraca de limonada: vender por hora ou montar processo
+- [x] Trinta dias grátis: a assinatura esquecida
+- [x] O primo rico: parecer e ser
+- [x] A barraca de limonada: vender por hora ou montar processo
 - [ ] O balde do chefe: um único salário, um único cano
 - [ ] O preço baixo: trabalhou o dobro e ganhou metade
 - [ ] O presente do futuro: guardar primeiro, gastar depois

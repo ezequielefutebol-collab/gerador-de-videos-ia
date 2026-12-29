@@ -56,7 +56,7 @@ def bubbles(c, x, y, t, a=1., n=14):
 def tag(c, s, x, y, rgb, k=1., size=44):
     if k <= 0: return
     font(c, size); w = c.text_extents(s).x_advance + 56; c.save(); c.translate(x, y); z = max(.01, back(k)); c.scale(z, z)
-    rr(c, -w/2, -44, w, 84, 22, (.05, .05, .07), rgb, 5); text(c, s, 0, size * .34, size, rgb); c.restore()
+    h = max(84, size * 1.5); rr(c, -w/2, -h/2 - 2, w, h, 22, (.05, .05, .07), rgb, 5); text(c, s, 0, size * .34, size, rgb); c.restore()
 
 def s1(c, t):  # perde tudo; sobra uma moeda
     lost = ease(seg(t, 1.45, 1.75)); floor(c, G); halo(c, 540, 1250, 640, GOLD, .34 * (1 - lost))

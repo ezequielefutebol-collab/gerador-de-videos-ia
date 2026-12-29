@@ -110,3 +110,36 @@ Soma as suas hoje. O número assusta, mas ajuda.
 👇 Quanto do seu salário já tem dono?
 
 #dinheiro #educaçãofinanceira #finançaspessoais #cartãodecrédito #dívidas
+
+## Trinta dias grátis
+30 dias grátis. Usou 2. Pagou 12 meses. 🎁
+
+40 reais por mês nem parecem muito. Em um ano, são 480 por uma coisa que ele nem lembrava que tinha.
+
+O grátis não era o presente. Era a isca. 🪝
+
+👇 Qual assinatura você já esqueceu de cancelar?
+
+#dinheiro #educaçãofinanceira #finançaspessoais #economizar #assinaturas
+
+## O primo rico
+Na festa, todo mundo só falava do primo rico. Carro novo, relógio caro. ⌚
+
+O que ninguém viu: 100 mil em coisas e 120 mil em dívidas.
+
+O outro primo chegou de ônibus. E tinha 60 mil guardados.
+
+👇 Parecer rico ou dormir tranquilo?
+
+#dinheiro #educaçãofinanceira #mentalidade #finançaspessoais #dívidas
+
+## A barraca de limonada
+Dois irmãos, a mesma limonada. 🍋
+
+Um fazia tudo sozinho. Ficou doente e vendeu zero.
+
+O outro anotou cada passo e ensinou mais gente. Ficou doente e as três barracas abriram.
+
+👇 Se você parar amanhã, o seu dinheiro para junto?
+
+#empreendedorismo #negócios #dinheiro #empreender #mentalidade
