@@ -143,3 +143,36 @@ O outro anotou cada passo e ensinou mais gente. Ficou doente e as três barracas
 👇 Se você parar amanhã, o seu dinheiro para junto?
 
 #empreendedorismo #negócios #dinheiro #empreender #mentalidade
+
+## O cano
+Um cano só enchia o balde inteiro. Até o dia em que secou. 🚰
+
+O vizinho tinha o mesmo salário, mas fazia bolo no sábado. No começo pingava: 50 reais por semana. Depois, 200.
+
+Quando o salário parou, o balde dele não secou.
+
+👇 Qual seria o seu segundo cano?
+
+#dinheiro #empreendedorismo #educaçãofinanceira #empreender #rendaextra
+
+## O preço baixo
+A mesma marmita. Um vendia por 12, o outro por 20. 🍱
+
+O de 12 vendia 100 por dia e lucrava 200. O de 20 vendia 40 e lucrava 400.
+
+Fila cheia não é bolso cheio.
+
+👇 Você cobra o que vale ou cobra com medo?
+
+#empreendedorismo #vendas #empreender #vendedor #precificação
+
+## A ordem
+Ele guardava o que sobrava. Nunca sobrava. 💸
+
+Aí mudou só a ordem: primeiro 300 para ele, depois o resto. Mesmo salário.
+
+Em um ano, 3.600 guardados.
+
+👇 Você se paga primeiro ou por último?
+
+#dinheiro #sucesso #educaçãofinanceira #finançaspessoais #guardardinheiro
