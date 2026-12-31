@@ -9,10 +9,10 @@
 - [x] O balde do chefe: um único salário, um único cano
 - [x] O preço baixo: trabalhou o dobro e ganhou metade
 - [x] O presente do futuro: guardar primeiro, gastar depois
-- [ ] O sócio errado: combinar antes
+- [x] O sócio errado: combinar antes
 - [ ] O vizinho do carro novo: a conta que ninguém vê
-- [ ] A vaquinha do pão: gasto pequeno todo dia, somado no ano
-- [ ] O cliente que voltou: atender bem vende duas vezes
+- [x] A vaquinha do pão: gasto pequeno todo dia, somado no ano
+- [x] O cliente que voltou: atender bem vende duas vezes
 - [ ] O medo de cobrar: fez de graça e perdeu o amigo
 - [ ] A escada quebrada: pular etapa
 - [ ] O cartão: dinheiro emprestado que parece seu

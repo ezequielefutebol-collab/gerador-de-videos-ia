@@ -176,3 +176,36 @@ Em um ano, 3.600 guardados.
 👇 Você se paga primeiro ou por último?
 
 #dinheiro #sucesso #educaçãofinanceira #finançaspessoais #guardardinheiro
+
+## O sócio
+Dois amigos, uma pizzaria e só um aperto de mão. 🍕
+
+No terceiro mês deu lucro. E deu briga. Ninguém tinha combinado nada.
+
+Os outros dois pegaram um papel antes: quem faz o quê, quem pôs quanto e como divide. Também brigaram. Mas leram o papel.
+
+👇 Você abriria um negócio só na palavra?
+
+#empreendedorismo #negócios #empreender #pequenosnegócios #sociedade
+
+## O café de 5 reais
+5 reais por dia parece nada, né? ☕
+
+Em um ano, são 1.825 reais.
+
+Ele não parou de tomar café. Só passou a fazer em casa por 2 e guardou os outros 3. No fim do ano: 1.095 no pote.
+
+👇 Qual gasto pequeno você faz todo dia?
+
+#dinheiro #educaçãofinanceira #finançaspessoais #economizar #café
+
+## Os dois mecânicos
+O mesmo barulho, dois mecânicos. 🔧
+
+Um trocou três peças e cobrou 600. O outro achou um parafuso solto e cobrou 20.
+
+Um ganhou uma venda. O outro ganhou um cliente, e 30 carros em um ano.
+
+👇 Qual lugar você sempre volta, e por quê?
+
+#empreendedorismo #vendas #empreender #atendimentoaocliente #mecânico
