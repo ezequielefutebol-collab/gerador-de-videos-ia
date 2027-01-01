@@ -9,9 +9,10 @@ A conta de destino está só na tarefa agendada, nunca neste repositório (é p�
 3. História original: não use corte, roteiro, nome ou marca de outra pessoa. Sem promessa de ganho e sem indicar investimento. Números só como exemplo, e a conta tem que fechar.
 4. Gancho no primeiro segundo, virada no meio, pergunta no final. Texto entre y=300 e y=560; nada importante abaixo de y=1700.
 5. Voz: ElevenLabs `creative_generate_speech`, `eleven_v4`, voice_id `ZXKUhnlfUSVLfD9wLfyd`, `generations_count` 1, uma chamada por vídeo.
-6. Música: `creative_generate_in_flow`, `node_type` music, `eleven_music_v2_5`, {"duration_seconds": 45, "instrumental": true}, uma por vídeo.
+6. Música: `creative_generate_in_flow`, `node_type` music, `eleven_music_v2_5`, {"duration_seconds": 45, "instrumental": true}, no máximo **uma nova por dia**.
+   Nos outros dois vídeos, reaproveite uma de `musicas/` (já com volume corrigido), sem repetir a mesma em menos de 4 dias.
    Estilos aprovados: trap escuro gótico, treino 120 BPM, hip hop cinematográfico. Nada lento, triste ou com eco. Diga em que segundo vem a virada.
-7. Custo: ~600 créditos por vídeo. Confira o saldo antes; com menos de 5.000, pare e avise o usuário.
+7. Custo desde 2027-01-01 (acabou o desconto de 50%): voz ~480 créditos, música 675. Com uma música nova por dia: ~2.100 por dia. O saldo renova por volta do dia 25. Confira o saldo antes; com menos de 5.000, pare e avise o usuário.
 8. Confira quadros de todas as cenas (texto cortado, rosto coberto, sobreposição), renderize, passe no `mixar.sh` e confira o MP4: 1080x1920, com áudio, 38 a 45 s.
 9. Legenda + 5 hashtags em português em `legendas.md`; item na fila; commit e push. Envie os MP4 ao usuário.
 

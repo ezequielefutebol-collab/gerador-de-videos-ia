@@ -13,9 +13,17 @@
 - [ ] O vizinho do carro novo: a conta que ninguém vê
 - [x] A vaquinha do pão: gasto pequeno todo dia, somado no ano
 - [x] O cliente que voltou: atender bem vende duas vezes
-- [ ] O medo de cobrar: fez de graça e perdeu o amigo
-- [ ] A escada quebrada: pular etapa
-- [ ] O cartão: dinheiro emprestado que parece seu
+- [x] O medo de cobrar: fez de graça e perdeu o amigo
+- [x] A escada quebrada: pular etapa
+- [x] O cartão: dinheiro emprestado que parece seu
 - [ ] A ideia na gaveta: esperou ficar perfeita
 - [ ] Reserva: o pneu que furou em dois carros
 - [ ] O curso número dez: aprender sem fazer
+- [ ] A promoção: comprou o que não precisava porque estava barato
+- [ ] O caderninho: anotou tudo por 30 dias e achou o vazamento
+- [ ] Os dois padeiros: um copiou o vizinho, o outro perguntou ao cliente
+- [ ] A geladeira velha: o barato que saía caro na conta de luz
+- [ ] O dinheiro emprestado: emprestou e perdeu o dinheiro e o primo
+- [ ] A hora vendida: descobriu quanto valia uma hora do seu trabalho
+- [ ] O estoque parado: dinheiro preso na prateleira
+- [ ] A primeira venda: a vergonha de oferecer

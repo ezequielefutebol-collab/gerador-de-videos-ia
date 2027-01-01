@@ -9,9 +9,9 @@ SHAKES = [(inv(q), a) for q, a in SHAKES]; FLASHES = [(inv(q), a) for q, a in FL
 BL = blocks([(None, x) for x in ('Todo dia cinco, | o salário dele +caía.', '+Três +mil | +reais.', 'Ele pagava | as contas.', 'Depois, | *gastava.', 'E guardava | o que sobrasse.', 'Só que | *nunca *sobrava.', 'Um dia, ele mudou | só +a +ordem.', 'O salário | caiu.', 'Primeiro, ele | separou +trezentos.', 'Como se fosse | uma conta.', 'A conta | +dele +mesmo.', 'Depois, viveu | com o resto.', 'No primeiro mês, | *apertou.', 'No terceiro, ele | +nem +sentia mais.', 'Em um ano: | +três +mil +e | +seiscentos +reais.',
     'O salário | era o mesmo.', 'O que mudou | foi +a +ordem.', 'Quem guarda só | o que *sobra,', 'quase nunca | *guarda.', 'Você se paga | +primeiro,', 'ou por | *último?')], WORDS)
 BL[0][0] = -1.; BL[0][2] = [[(w, ts - 3, q) for w, ts, q in r] for r in BL[0][2]]
-def nota(c, x, y, s=1., rgb=GREEN, a=1., rot=0.):
+def nota(c, x, y, s=1., rgb=GREEN, a=1., rot=0., v='300'):
     if a <= 0: return
-    c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s); rr(c, -56, -30, 112, 60, 9, mix(rgb, BLACK, .5), rgb, 5, a); text(c, '300', 0, 14, 40, WHITE, a); c.restore()
+    c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s); rr(c, -56, -30, 112, 60, 9, mix(rgb, BLACK, .5), rgb, 5, a); text(c, v, 0, 14, 40, WHITE, a); c.restore()
 def caixa(c, x, nome, rgb, on, valor, ka=1.):
     halo(c, x, G - 170, 260, rgb, .28 * on); rr(c, x - 125, G - 420, 250, 420, 18, (.055, .055, .075), mix(DIM, rgb, .35 + .65 * on), 7); text(c, nome, x, G - 446, 44, rgb, .55 + .45 * on)
     if ka > 0: tag(c, valor, x, 1605, rgb, ka, 43)

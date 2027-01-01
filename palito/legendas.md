@@ -209,3 +209,36 @@ Um ganhou uma venda. O outro ganhou um cliente, e 30 carros em um ano.
 👇 Qual lugar você sempre volta, e por quê?
 
 #empreendedorismo #vendas #empreender #atendimentoaocliente #mecânico
+
+## O medo de cobrar
+"Conserta pra mim? É rapidinho." 📱
+
+Ele consertou seis celulares de graça e tirou 360 do próprio bolso. Quando falou o preço, o amigo sumiu.
+
+Aí veio uma desconhecida, pagou 120 na hora e ainda indicou mais três pessoas.
+
+👇 Você tem vergonha de cobrar de amigo?
+
+#empreendedorismo #dinheiro #empreender #mentalidade #prestadordeserviço
+
+## A escada
+Dois caras, a mesma escada. 🪜
+
+Um pulou os degraus: não aprendeu, não testou, não guardou. Abriu em um mês e caiu em três.
+
+O outro subiu um por vez. Demorou um ano, mas a escada estava firme.
+
+👇 Em qual degrau você está hoje?
+
+#empreendedorismo #sucesso #empreender #mentalidade #negóciopróprio
+
+## O limite do cartão
+Ganha 2 mil, tem 3 mil de limite e acha que tem 5 mil. 💳
+
+Celular, jaqueta e jantar. Trinta dias se sentindo rico. Aí chegou a fatura: 3 mil. E o salário é 2.
+
+Limite não é salário. É dinheiro do banco, e ele quer de volta.
+
+👇 O seu cartão é ajuda ou armadilha?
+
+#dinheiro #motivação #educaçãofinanceira #finançaspessoais #cartãodecrédito
