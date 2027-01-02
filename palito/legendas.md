@@ -242,3 +242,36 @@ Limite não é salário. É dinheiro do banco, e ele quer de volta.
 👇 O seu cartão é ajuda ou armadilha?
 
 #dinheiro #motivação #educaçãofinanceira #finançaspessoais #cartãodecrédito
+
+## A ideia na gaveta
+Dois amigos, a mesma ideia: vender camiseta. 👕
+
+Um refez o logo, mudou o nome três vezes e guardou tudo na gaveta.
+
+O outro fez dez tortas, vendeu quatro e ouviu os clientes. Em seis meses, já eram trezentas.
+
+👇 Qual ideia está na sua gaveta?
+
+#empreendedorismo #motivação #empreender #mentalidade #tirardopapel
+
+## O pneu furado
+O mesmo buraco. Para um custou 900, para o outro 400. 🛵
+
+O primeiro não tinha reserva: ficou 5 dias parado e perdeu 100 por dia.
+
+O segundo guardava 50 por semana. Pagou na hora, voltou a trabalhar e ainda sobraram 100.
+
+👇 Se o seu pneu furar hoje, você tem reserva?
+
+#dinheiro #sucesso #educaçãofinanceira #finançaspessoais #reservadeemergência
+
+## O curso número dez
+Nove cursos na parede. Nenhum cliente. 📜
+
+A amiga dele fez só um, de cortar cabelo. O primeiro corte ficou torto. No número cem, tinha fila na porta.
+
+Ele sabia tudo. Ela sabia fazer.
+
+👇 O que você já aprendeu e ainda não usou?
+
+#motivação #sucesso #mentalidade #empreender #cursos

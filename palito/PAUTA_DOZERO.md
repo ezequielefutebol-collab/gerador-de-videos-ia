@@ -16,9 +16,9 @@
 - [x] O medo de cobrar: fez de graça e perdeu o amigo
 - [x] A escada quebrada: pular etapa
 - [x] O cartão: dinheiro emprestado que parece seu
-- [ ] A ideia na gaveta: esperou ficar perfeita
-- [ ] Reserva: o pneu que furou em dois carros
-- [ ] O curso número dez: aprender sem fazer
+- [x] A ideia na gaveta: esperou ficar perfeita
+- [x] Reserva: o pneu que furou em dois carros
+- [x] O curso número dez: aprender sem fazer
 - [ ] A promoção: comprou o que não precisava porque estava barato
 - [ ] O caderninho: anotou tudo por 30 dias e achou o vazamento
 - [ ] Os dois padeiros: um copiou o vizinho, o outro perguntou ao cliente
