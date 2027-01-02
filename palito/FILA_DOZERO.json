@@ -118,5 +118,29 @@
   "ia": true,
   "status": "pronto",
   "publicado_em": null
+ },
+ {
+  "arquivo": "palito/videos/gaveta.mp4",
+  "commit": "a0b759810a907d19141cb3e6c2360e133767fcc0",
+  "legenda": "Dois amigos, a mesma ideia: vender camiseta. 👕\n\nUm refez o logo, mudou o nome três vezes e guardou tudo na gaveta.\n\nO outro fez dez tortas, vendeu quatro e ouviu os clientes. Em seis meses, já eram trezentas.\n\n👇 Qual ideia está na sua gaveta?\n\n#empreendedorismo #motivação #empreender #mentalidade #tirardopapel",
+  "ia": true,
+  "status": "pronto",
+  "publicado_em": null
+ },
+ {
+  "arquivo": "palito/videos/pneu.mp4",
+  "commit": "a0b759810a907d19141cb3e6c2360e133767fcc0",
+  "legenda": "O mesmo buraco. Para um custou 900, para o outro 400. 🛵\n\nO primeiro não tinha reserva: ficou 5 dias parado e perdeu 100 por dia.\n\nO segundo guardava 50 por semana. Pagou na hora, voltou a trabalhar e ainda sobraram 100.\n\n👇 Se o seu pneu furar hoje, você tem reserva?\n\n#dinheiro #sucesso #educaçãofinanceira #finançaspessoais #reservadeemergência",
+  "ia": true,
+  "status": "pronto",
+  "publicado_em": null
+ },
+ {
+  "arquivo": "palito/videos/curso.mp4",
+  "commit": "a0b759810a907d19141cb3e6c2360e133767fcc0",
+  "legenda": "Nove cursos na parede. Nenhum cliente. 📜\n\nA amiga dele fez só um, de cortar cabelo. O primeiro corte ficou torto. No número cem, tinha fila na porta.\n\nEle sabia tudo. Ela sabia fazer.\n\n👇 O que você já aprendeu e ainda não usou?\n\n#motivação #sucesso #mentalidade #empreender #cursos",
+  "ia": true,
+  "status": "pronto",
+  "publicado_em": null
  }
 ]
